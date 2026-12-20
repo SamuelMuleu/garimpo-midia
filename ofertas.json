@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T22:57:08.590Z",
+  "updatedAt": "2026-12-20T23:37:57.416Z",
   "offers": [
+    {
+      "id": "shopee:18699254225",
+      "store": "shopee",
+      "title": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
+      "price": 39.9,
+      "originalPrice": 75.28,
+      "discount": 47,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
+      "link": "https://s.shopee.com.br/2LanjOzUvg",
+      "postedAt": 1797808865071
+    },
     {
       "id": "ml:MLB42978348",
       "store": "ml",
