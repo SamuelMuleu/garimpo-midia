@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T22:37:08.541Z",
+  "updatedAt": "2026-12-20T22:57:08.590Z",
   "offers": [
+    {
+      "id": "ml:MLB42978348",
+      "store": "ml",
+      "title": "Bicicleta Ergométrica Bike Spinning 6kg Sensação Inércia Fitness Preto E Vermelho Sevenfit Para Cardio",
+      "price": 449.99,
+      "originalPrice": 1094,
+      "discount": 59,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900031-MLA122490601711_112026-AB.webp",
+      "link": "https://meli.la/1BnNVbA",
+      "postedAt": 1797807048175
+    },
     {
       "id": "amazon:B0DVK166SV",
       "store": "amazon",
