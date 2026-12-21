@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T00:58:06.986Z",
+  "updatedAt": "2026-12-21T11:18:09.405Z",
   "offers": [
+    {
+      "id": "amazon:B00CFDL1S0",
+      "store": "amazon",
+      "title": "MOROCCANOIL - EXTRA VOLUME SHAMPOO FOR FINE HAIR - SHAMPOO EXTRA VOLUME PARA CABELOS FINOS, MOROCCANOIL",
+      "price": 63.16,
+      "originalPrice": 128.45,
+      "discount": 51,
+      "image": "https://m.media-amazon.com/images/I/4132CwBH1yL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B00CFDL1S0?tag=garimpodeo0b2-20",
+      "postedAt": 1797850812467
+    },
     {
       "id": "shopee:23594829559",
       "store": "shopee",
