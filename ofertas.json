@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T14:38:27.779Z",
+  "updatedAt": "2026-12-21T15:18:27.945Z",
   "offers": [
+    {
+      "id": "shopee:24298196846",
+      "store": "shopee",
+      "title": "10 Unidades de  Marmitas Potes 750ml Travas Laterais hermeticas Livres de BPA Alimentos organiza congelador - KAZIVA",
+      "price": 22.9,
+      "originalPrice": 41.64,
+      "discount": 45,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820le-muv4rb53u6m8fd",
+      "link": "https://s.shopee.com.br/50bZ5T4BNq",
+      "postedAt": 1797865467895,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB38650498",
       "store": "ml",
