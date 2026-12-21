@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T20:58:29.270Z",
+  "updatedAt": "2026-12-21T21:18:29.346Z",
   "offers": [
+    {
+      "id": "shopee:26095727849",
+      "store": "shopee",
+      "title": "Kit 2 Regata Top/cropped Femenina Canelada Forrada Basic Mod",
+      "price": 32,
+      "originalPrice": 50,
+      "discount": 36,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mslkfpuet0xx8a",
+      "link": "https://s.shopee.com.br/2Lan5gZDLL",
+      "postedAt": 1797887429322
+    },
     {
       "id": "ml:MLB27957442",
       "store": "ml",
