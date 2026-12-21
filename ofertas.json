@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T16:38:28.247Z",
+  "updatedAt": "2026-12-21T17:18:28.377Z",
   "offers": [
+    {
+      "id": "amazon:B0DGJ8P2MG",
+      "store": "amazon",
+      "title": "Galaxy Tab S10+, 256 GB, Tela 12.4\", Wifi, Cinza, Câmera Frontal 12 MP",
+      "price": 5099,
+      "originalPrice": 8999,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/61qtEBsh2KL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DGJ8P2MG?tag=garimpodeo0b2-20",
+      "postedAt": 1797872791184
+    },
     {
       "id": "shopee:56253387106",
       "store": "shopee",
