@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T13:18:27.502Z",
+  "updatedAt": "2026-12-21T13:38:27.565Z",
   "offers": [
+    {
+      "id": "shopee:58215800426",
+      "store": "shopee",
+      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
+      "price": 35,
+      "originalPrice": 64.81,
+      "discount": 46,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
+      "link": "https://s.shopee.com.br/6VQMh3jdSr",
+      "postedAt": 1797859978176
+    },
     {
       "id": "ml:MLB79105879",
       "store": "ml",
