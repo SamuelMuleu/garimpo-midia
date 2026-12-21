@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T18:38:28.722Z",
+  "updatedAt": "2026-12-21T19:18:28.872Z",
   "offers": [
+    {
+      "id": "ml:MLB55762063",
+      "store": "ml",
+      "title": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
+      "price": 872.1,
+      "originalPrice": 2299,
+      "discount": 62,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
+      "link": "https://meli.la/1efZwDs",
+      "postedAt": 1797880116827
+    },
     {
       "id": "amazon:B0DVT7GM9C",
       "store": "amazon",
