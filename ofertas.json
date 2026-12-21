@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T15:18:27.945Z",
+  "updatedAt": "2026-12-21T15:38:28.000Z",
   "offers": [
+    {
+      "id": "amazon:B0DXR6MKR8",
+      "store": "amazon",
+      "title": "Apple iPhone 16e de 128 GB — Branco",
+      "price": 3299,
+      "originalPrice": 5799,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=garimpodeo0b2-20",
+      "postedAt": 1797867297979
+    },
     {
       "id": "shopee:24298196846",
       "store": "shopee",
