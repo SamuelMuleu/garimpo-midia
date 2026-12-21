@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T22:18:29.573Z",
+  "updatedAt": "2026-12-21T23:18:29.813Z",
   "offers": [
+    {
+      "id": "shopee:22092998564",
+      "store": "shopee",
+      "title": "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab",
+      "price": 32.9,
+      "originalPrice": 78.33,
+      "discount": 58,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
+      "link": "https://s.shopee.com.br/4fyk8mAV1Z",
+      "postedAt": 1797894809802,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB52053098",
       "store": "ml",
