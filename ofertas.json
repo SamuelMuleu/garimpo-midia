@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T21:58:29.499Z",
+  "updatedAt": "2026-12-21T22:18:29.573Z",
   "offers": [
+    {
+      "id": "ml:MLB52053098",
+      "store": "ml",
+      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "price": 1035,
+      "originalPrice": 2707,
+      "discount": 62,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp",
+      "link": "https://meli.la/2H5Cq39",
+      "postedAt": 1797891097626
+    },
     {
       "id": "amazon:B0F2TPQVRX",
       "store": "amazon",
