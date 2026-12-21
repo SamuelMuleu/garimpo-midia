@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T14:18:27.733Z",
+  "updatedAt": "2026-12-21T14:38:27.779Z",
   "offers": [
+    {
+      "id": "ml:MLB38650498",
+      "store": "ml",
+      "title": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza",
+      "price": 1187,
+      "originalPrice": 2999,
+      "discount": 60,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_856396-MLA99996841071_112025-AB.webp",
+      "link": "https://meli.la/12LMRaf",
+      "postedAt": 1797863643134
+    },
     {
       "id": "amazon:B00RGKPDT0",
       "store": "amazon",
