@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T23:18:29.813Z",
+  "updatedAt": "2026-12-21T23:58:29.976Z",
   "offers": [
+    {
+      "id": "amazon:B0CP6CR795",
+      "store": "amazon",
+      "title": "Apple iPhone 15 (128 GB) — Azul",
+      "price": 3799,
+      "originalPrice": 5999,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=garimpodeo0b2-20",
+      "postedAt": 1797896643756
+    },
     {
       "id": "shopee:22092998564",
       "store": "shopee",
