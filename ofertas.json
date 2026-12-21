@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T11:38:09.485Z",
+  "updatedAt": "2026-12-21T12:18:09.626Z",
   "offers": [
+    {
+      "id": "shopee:22998819222",
+      "store": "shopee",
+      "title": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
+      "price": 32.99,
+      "originalPrice": 50.75,
+      "discount": 35,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
+      "link": "https://s.shopee.com.br/7KzTgagSmA",
+      "postedAt": 1797854500157,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB24673624",
       "store": "ml",
