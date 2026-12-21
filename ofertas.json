@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T17:38:28.488Z",
+  "updatedAt": "2026-12-21T18:18:28.633Z",
   "offers": [
+    {
+      "id": "shopee:23695057944",
+      "store": "shopee",
+      "title": "ADESIVO COLUNA DE PORTA CARRO, JESUS",
+      "price": 15.72,
+      "originalPrice": 19.9,
+      "discount": 21,
+      "image": "https://cf.shopee.com.br/file/br-11134201-820lp-mtv6rmyyf2f6e4",
+      "link": "https://s.shopee.com.br/2VuE6sDhSd",
+      "postedAt": 1797876448571
+    },
     {
       "id": "ml:MLB1599405",
       "store": "ml",
