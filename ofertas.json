@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T00:38:06.903Z",
+  "updatedAt": "2026-12-21T00:58:06.986Z",
   "offers": [
+    {
+      "id": "shopee:23594829559",
+      "store": "shopee",
+      "title": "Garrafa Térmica 550ml Sem Bpa Ideal Para Academia Aço Inox Base Silicone",
+      "price": 32.99,
+      "originalPrice": 56.88,
+      "discount": 42,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9turzwd1c2ae",
+      "link": "https://s.shopee.com.br/6L6wfuz6fz",
+      "postedAt": 1797814357628,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB84721396",
       "store": "ml",
