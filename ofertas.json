@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T23:58:06.763Z",
+  "updatedAt": "2026-12-21T00:38:06.903Z",
   "offers": [
+    {
+      "id": "ml:MLB84721396",
+      "store": "ml",
+      "title": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabilizer, Dynamic Action Sync, Preto -24U411B",
+      "price": 549,
+      "originalPrice": 1399,
+      "discount": 61,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_750767-MLA120880534596_112026-AB.webp",
+      "link": "https://meli.la/1kLcEuW",
+      "postedAt": 1797812536630
+    },
     {
       "id": "amazon:B0DXR7GNWJ",
       "store": "amazon",
