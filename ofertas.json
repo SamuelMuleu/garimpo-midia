@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T16:18:28.160Z",
+  "updatedAt": "2026-12-21T16:38:28.247Z",
   "offers": [
+    {
+      "id": "shopee:56253387106",
+      "store": "shopee",
+      "title": "Cinto de Segurança Infantil Almofada Anti-Estrangulamento Proteção para Carro Auxiliar de Sono",
+      "price": 71.94,
+      "originalPrice": 218,
+      "discount": 67,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-81zut-mihnznz3ztoo9b",
+      "link": "https://s.shopee.com.br/60U6HJ0NLt",
+      "postedAt": 1797870959551,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB54067306",
       "store": "ml",
