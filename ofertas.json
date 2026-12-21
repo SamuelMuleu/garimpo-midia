@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T20:18:29.118Z",
+  "updatedAt": "2026-12-21T20:58:29.270Z",
   "offers": [
+    {
+      "id": "ml:MLB27957442",
+      "store": "ml",
+      "title": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto",
+      "price": 359.1,
+      "originalPrice": 829.9,
+      "discount": 57,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_625724-MLA121683094663_112026-AB.webp",
+      "link": "https://meli.la/1r9FtC1",
+      "postedAt": 1797885606650
+    },
     {
       "id": "amazon:B07Z9SRGSK",
       "store": "amazon",
