@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T18:18:28.633Z",
+  "updatedAt": "2026-12-21T18:38:28.722Z",
   "offers": [
+    {
+      "id": "amazon:B0DVT7GM9C",
+      "store": "amazon",
+      "title": "Whisky Johnnie Walker Gold Label, 750ml",
+      "price": 198,
+      "originalPrice": 343.9,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/71-PlCSymhL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=garimpodeo0b2-20",
+      "postedAt": 1797878278722
+    },
     {
       "id": "shopee:23695057944",
       "store": "shopee",
