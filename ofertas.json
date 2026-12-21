@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T11:18:09.405Z",
+  "updatedAt": "2026-12-21T11:38:09.485Z",
   "offers": [
+    {
+      "id": "ml:MLB24673624",
+      "store": "ml",
+      "title": "Poltrona Inflável Comprateca com Pufe e Inflador 100 kg",
+      "price": 65.74,
+      "originalPrice": 199.99,
+      "discount": 67,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_719988-MLA118622812323_102026-AB.webp",
+      "link": "https://meli.la/334PD7w",
+      "postedAt": 1797852652645
+    },
     {
       "id": "amazon:B00CFDL1S0",
       "store": "amazon",
