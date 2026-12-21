@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T19:18:28.872Z",
+  "updatedAt": "2026-12-21T19:58:29.017Z",
   "offers": [
+    {
+      "id": "shopee:47816793229",
+      "store": "shopee",
+      "title": "Regata Top/cropped  Femenina Canelada Moda Gringa Gym Lisa",
+      "price": 18.9,
+      "originalPrice": 35,
+      "discount": 46,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82598-msd24o09f9q9da",
+      "link": "https://s.shopee.com.br/7pvli1j8o9",
+      "postedAt": 1797881939748,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB55762063",
       "store": "ml",
