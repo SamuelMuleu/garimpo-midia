@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T15:38:28.000Z",
+  "updatedAt": "2026-12-21T16:18:28.160Z",
   "offers": [
+    {
+      "id": "ml:MLB54067306",
+      "store": "ml",
+      "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google - 600Pa - Bateria 2600mAh até 70 Min - Sensores Antiqueda e Anticolisão - Volta à Base - Ideal para Pets - Bivolt Preto",
+      "price": 280.8,
+      "originalPrice": 934.29,
+      "discount": 70,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_908675-MLA122564004921_112026-AB.webp",
+      "link": "https://meli.la/2n6ujDf",
+      "postedAt": 1797869136285
+    },
     {
       "id": "amazon:B0DXR6MKR8",
       "store": "amazon",
