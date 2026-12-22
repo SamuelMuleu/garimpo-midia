@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T15:18:37.935Z",
+  "updatedAt": "2026-12-22T15:38:37.989Z",
   "offers": [
+    {
+      "id": "amazon:B004Q47N5G",
+      "store": "amazon",
+      "title": "Whisky Johnnie Walker Red Label, 1L",
+      "price": 74.2,
+      "originalPrice": 115.9,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B004Q47N5G?tag=garimpodeo0b2-20",
+      "postedAt": 1797953707988
+    },
     {
       "id": "shopee:22499247158",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=garimpodeo0b2-20",
       "postedAt": 1797810700043
-    },
-    {
-      "id": "shopee:18699254225",
-      "store": "shopee",
-      "title": "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura",
-      "price": 39.9,
-      "originalPrice": 75.28,
-      "discount": 47,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
-      "link": "https://s.shopee.com.br/2LanjOzUvg",
-      "postedAt": 1797808865071
     }
   ]
 }
