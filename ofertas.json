@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T00:58:30.320Z",
+  "updatedAt": "2026-12-22T11:18:36.987Z",
   "offers": [
+    {
+      "id": "amazon:B00E0EUP66",
+      "store": "amazon",
+      "title": "Whisky Old Parr 12 anos 750ml",
+      "price": 69.99,
+      "originalPrice": 126.9,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B00E0EUP66?tag=garimpodeo0b2-20",
+      "postedAt": 1797937211230
+    },
     {
       "id": "shopee:23998117702",
       "store": "shopee",
