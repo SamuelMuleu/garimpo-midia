@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T12:38:37.323Z",
+  "updatedAt": "2026-12-22T13:18:37.462Z",
   "offers": [
+    {
+      "id": "ml:MLB3193001046",
+      "store": "ml",
+      "title": "Colchão Pneumático Anti Escaras Airplus Dellamed Com Motor",
+      "price": 189.52,
+      "originalPrice": 399.9,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_898916-MLB53703622434_022023-AB-colcho-pneumatico-anti-escaras-airplus-dellamed-com-motor.webp",
+      "link": "https://meli.la/2XmFYAp",
+      "postedAt": 1797944562621
+    },
     {
       "id": "amazon:B0F7J35H7W",
       "store": "amazon",
