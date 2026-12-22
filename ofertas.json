@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T23:18:39.819Z",
+  "updatedAt": "2026-12-22T23:58:39.977Z",
   "offers": [
+    {
+      "id": "ml:MLB6720873674",
+      "store": "ml",
+      "title": "Tênis Asics Academia Corrida Treino Macio Garantia envio ja",
+      "price": 99.9,
+      "originalPrice": 333,
+      "discount": 70,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_918721-MLB105970763094_022026-AB-tnis-asics-academia-corrida-treino-macio-garantiaenvioja.webp",
+      "link": "https://meli.la/2W9bew5",
+      "postedAt": 1797983002981
+    },
     {
       "id": "amazon:B0BT4YZZKK",
       "store": "amazon",
@@ -433,18 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/61qtEBsh2KL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DGJ8P2MG?tag=garimpodeo0b2-20",
       "postedAt": 1797872791184
-    },
-    {
-      "id": "shopee:56253387106",
-      "store": "shopee",
-      "title": "Cinto de Segurança Infantil Almofada Anti-Estrangulamento Proteção para Carro Auxiliar de Sono",
-      "price": 71.94,
-      "originalPrice": 218,
-      "discount": 67,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-81zut-mihnznz3ztoo9b",
-      "link": "https://s.shopee.com.br/60U6HJ0NLt",
-      "postedAt": 1797870959551,
-      "priceFrom": true
     }
   ]
 }
