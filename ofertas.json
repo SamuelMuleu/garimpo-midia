@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T17:18:38.388Z",
+  "updatedAt": "2026-12-22T17:38:38.470Z",
   "offers": [
+    {
+      "id": "ml:MLB1599405",
+      "store": "ml",
+      "title": "Carabina De Pressão Vegas 5,5mm Cbc + Kit Completo Preto",
+      "price": 484,
+      "originalPrice": 1109,
+      "discount": 56,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871266-MLB119022146240_112026-AB--carabina-de-pressao-vegas-55mm-cbc-kit-completo.webp",
+      "link": "https://meli.la/32zRcPc",
+      "postedAt": 1797961036446
+    },
     {
       "id": "amazon:B07YL7P5XY",
       "store": "amazon",
@@ -289,17 +300,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134201-820lp-mtv6rmyyf2f6e4",
       "link": "https://s.shopee.com.br/2VuE6sDhSd",
       "postedAt": 1797876448571
-    },
-    {
-      "id": "ml:MLB1599405",
-      "store": "ml",
-      "title": "Ventilador De Coluna Pedestal 6 Pás Preto Altura Ajustável 40 Cm Preto 127v 6",
-      "price": 198.64,
-      "originalPrice": 529.9,
-      "discount": 63,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_812070-MLB120403479730_112026-AB--ventilador-de-coluna-pedestal-6-pas-preto-altura-ajustavel.webp",
-      "link": "https://meli.la/1CCWqAp",
-      "postedAt": 1797874624458
     },
     {
       "id": "amazon:B0DGJ8P2MG",
