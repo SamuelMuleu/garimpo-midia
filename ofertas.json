@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T16:38:38.218Z",
+  "updatedAt": "2026-12-22T17:18:38.388Z",
   "offers": [
+    {
+      "id": "amazon:B07YL7P5XY",
+      "store": "amazon",
+      "title": "MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 110V - VTX-40-8P",
+      "price": 169.9,
+      "originalPrice": 269.9,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/61rp7MzTOSL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07YL7P5XY?tag=garimpodeo0b2-20",
+      "postedAt": 1797959201178
+    },
     {
       "id": "shopee:22798317554",
       "store": "shopee",
@@ -435,18 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/4132CwBH1yL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B00CFDL1S0?tag=garimpodeo0b2-20",
       "postedAt": 1797850812467
-    },
-    {
-      "id": "shopee:23594829559",
-      "store": "shopee",
-      "title": "Garrafa Térmica 550ml Sem Bpa Ideal Para Academia Aço Inox Base Silicone",
-      "price": 32.99,
-      "originalPrice": 56.88,
-      "discount": 42,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9turzwd1c2ae",
-      "link": "https://s.shopee.com.br/6L6wfuz6fz",
-      "postedAt": 1797814357628,
-      "priceFrom": true
     }
   ]
 }
