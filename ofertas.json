@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T22:58:39.726Z",
+  "updatedAt": "2026-12-22T23:18:39.819Z",
   "offers": [
+    {
+      "id": "amazon:B0BT4YZZKK",
+      "store": "amazon",
+      "title": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
+      "price": 189.9,
+      "originalPrice": 349.9,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=garimpodeo0b2-20",
+      "postedAt": 1797981162678
+    },
     {
       "id": "shopee:12452220498",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "link": "https://s.shopee.com.br/60U6HJ0NLt",
       "postedAt": 1797870959551,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB54067306",
-      "store": "ml",
-      "title": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google - 600Pa - Bateria 2600mAh até 70 Min - Sensores Antiqueda e Anticolisão - Volta à Base - Ideal para Pets - Bivolt Preto",
-      "price": 280.8,
-      "originalPrice": 934.29,
-      "discount": 70,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_908675-MLA122564004921_112026-AB.webp",
-      "link": "https://meli.la/2n6ujDf",
-      "postedAt": 1797869136285
     }
   ]
 }
