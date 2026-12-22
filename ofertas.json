@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T21:58:39.491Z",
+  "updatedAt": "2026-12-22T22:18:39.589Z",
   "offers": [
+    {
+      "id": "ml:MLB37698352",
+      "store": "ml",
+      "title": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
+      "price": 139,
+      "originalPrice": 279,
+      "discount": 50,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_934030-MLA96422483181_102025-AB.webp",
+      "link": "https://meli.la/167FUgS",
+      "postedAt": 1797977505103
+    },
     {
       "id": "amazon:B0DYC5S7DK",
       "store": "amazon",
@@ -433,18 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=garimpodeo0b2-20",
       "postedAt": 1797867297979
-    },
-    {
-      "id": "shopee:24298196846",
-      "store": "shopee",
-      "title": "10 Unidades de  Marmitas Potes 750ml Travas Laterais hermeticas Livres de BPA Alimentos organiza congelador - KAZIVA",
-      "price": 22.9,
-      "originalPrice": 41.64,
-      "discount": 45,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820le-muv4rb53u6m8fd",
-      "link": "https://s.shopee.com.br/50bZ5T4BNq",
-      "postedAt": 1797865467895,
-      "priceFrom": true
     }
   ]
 }
