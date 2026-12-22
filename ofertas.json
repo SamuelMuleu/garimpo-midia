@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T11:38:37.090Z",
+  "updatedAt": "2026-12-22T12:18:37.212Z",
   "offers": [
+    {
+      "id": "shopee:23193689334",
+      "store": "shopee",
+      "title": "Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv400",
+      "price": 64.99,
+      "originalPrice": 151.14,
+      "discount": 57,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
+      "link": "https://s.shopee.com.br/20xyxsKeRJ",
+      "postedAt": 1797940897765
+    },
     {
       "id": "ml:MLB2124293289",
       "store": "ml",
