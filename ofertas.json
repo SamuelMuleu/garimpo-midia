@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T20:18:39.120Z",
+  "updatedAt": "2026-12-22T20:58:39.247Z",
   "offers": [
+    {
+      "id": "ml:MLB78270054",
+      "store": "ml",
+      "title": "Celular Samsung Galaxy A57 5g 128gb, 8gb Ram, Câmera 50mp, Ip68, Super Amoled 6.7 , Recursos Ai - Azul-escuro",
+      "price": 1780,
+      "originalPrice": 3799,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_621426-MLA117326270324_102026-AB.webp",
+      "link": "https://meli.la/1sPV5xv",
+      "postedAt": 1797972017546
+    },
     {
       "id": "amazon:B07XQR2WNZ",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/71sxEoLxCiL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B00RGKPDT0?tag=garimpodeo0b2-20",
       "postedAt": 1797861810559
-    },
-    {
-      "id": "shopee:58215800426",
-      "store": "shopee",
-      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
-      "price": 35,
-      "originalPrice": 64.81,
-      "discount": 46,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
-      "link": "https://s.shopee.com.br/6VQMh3jdSr",
-      "postedAt": 1797859978176
     }
   ]
 }
