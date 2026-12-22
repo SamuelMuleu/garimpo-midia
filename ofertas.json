@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T20:58:39.247Z",
+  "updatedAt": "2026-12-22T21:18:39.353Z",
   "offers": [
+    {
+      "id": "shopee:18996959926",
+      "store": "shopee",
+      "title": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre Espremedor De Alho",
+      "price": 22.99,
+      "originalPrice": 60.5,
+      "discount": 62,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mwjnuda3lmh8b6",
+      "link": "https://s.shopee.com.br/4qIAL59rga",
+      "postedAt": 1797973839990
+    },
     {
       "id": "ml:MLB78270054",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_856396-MLA99996841071_112025-AB.webp",
       "link": "https://meli.la/12LMRaf",
       "postedAt": 1797863643134
-    },
-    {
-      "id": "amazon:B00RGKPDT0",
-      "store": "amazon",
-      "title": "Salton Espumante Brut 750 Ml",
-      "price": 24.99,
-      "originalPrice": 54,
-      "discount": 54,
-      "image": "https://m.media-amazon.com/images/I/71sxEoLxCiL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B00RGKPDT0?tag=garimpodeo0b2-20",
-      "postedAt": 1797861810559
     }
   ]
 }
