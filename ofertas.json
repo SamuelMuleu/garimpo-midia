@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T18:18:38.602Z",
+  "updatedAt": "2026-12-22T18:38:38.708Z",
   "offers": [
+    {
+      "id": "amazon:B0CH3WBKN6",
+      "store": "amazon",
+      "title": "WAP Extratora Portátil Spot Cleaner W3, 3 em 1, Borrifa, Esfrega e Extrai, com Sistema de Autolimpeza, 1450W 127V",
+      "price": 549.9,
+      "originalPrice": 849.9,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/71YOp9GJX2L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0CH3WBKN6?tag=garimpodeo0b2-20",
+      "postedAt": 1797964688708
+    },
     {
       "id": "shopee:23293962531",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "link": "https://s.shopee.com.br/7KzTgagSmA",
       "postedAt": 1797854500157,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB24673624",
-      "store": "ml",
-      "title": "Poltrona Inflável Comprateca com Pufe e Inflador 100 kg",
-      "price": 65.74,
-      "originalPrice": 199.99,
-      "discount": 67,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_719988-MLA118622812323_102026-AB.webp",
-      "link": "https://meli.la/334PD7w",
-      "postedAt": 1797852652645
     }
   ]
 }
