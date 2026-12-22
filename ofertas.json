@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T14:18:37.696Z",
+  "updatedAt": "2026-12-22T14:38:37.771Z",
   "offers": [
+    {
+      "id": "ml:MLB2123172444",
+      "store": "ml",
+      "title": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
+      "price": 91.91,
+      "originalPrice": 199.9,
+      "discount": 54,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_896593-MLB122489407852_122026-AB.webp",
+      "link": "https://meli.la/2VQJgWB",
+      "postedAt": 1797950056022
+    },
     {
       "id": "amazon:B001QZ5GUW",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_900031-MLA122490601711_112026-AB.webp",
       "link": "https://meli.la/1BnNVbA",
       "postedAt": 1797807048175
-    },
-    {
-      "id": "amazon:B0DVK166SV",
-      "store": "amazon",
-      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simples e Acesso Antecipado à Alexa+",
-      "price": 269,
-      "originalPrice": 479,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/614YeT6MRAL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DVK166SV?tag=garimpodeo0b2-20",
-      "postedAt": 1797805811968
     }
   ]
 }
