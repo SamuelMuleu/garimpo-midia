@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T17:38:38.470Z",
+  "updatedAt": "2026-12-22T18:18:38.602Z",
   "offers": [
+    {
+      "id": "shopee:23293962531",
+      "store": "shopee",
+      "title": "Copo Térmico Grande 1200ML Com Alça Com Canudo Em Metal Garrafa Em Aço Inoxidável",
+      "price": 52.99,
+      "originalPrice": 80.29,
+      "discount": 34,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9fx32anh92x9e",
+      "link": "https://s.shopee.com.br/9pgqIGqpY2",
+      "postedAt": 1797962859158
+    },
     {
       "id": "ml:MLB1599405",
       "store": "ml",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_719988-MLA118622812323_102026-AB.webp",
       "link": "https://meli.la/334PD7w",
       "postedAt": 1797852652645
-    },
-    {
-      "id": "amazon:B00CFDL1S0",
-      "store": "amazon",
-      "title": "MOROCCANOIL - EXTRA VOLUME SHAMPOO FOR FINE HAIR - SHAMPOO EXTRA VOLUME PARA CABELOS FINOS, MOROCCANOIL",
-      "price": 63.16,
-      "originalPrice": 128.45,
-      "discount": 51,
-      "image": "https://m.media-amazon.com/images/I/4132CwBH1yL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B00CFDL1S0?tag=garimpodeo0b2-20",
-      "postedAt": 1797850812467
     }
   ]
 }
