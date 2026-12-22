@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T18:38:38.708Z",
+  "updatedAt": "2026-12-22T19:18:38.869Z",
   "offers": [
+    {
+      "id": "ml:MLB85134431",
+      "store": "ml",
+      "title": "Piscina Inflavel Retangular 2,60m Até 2330 Litros Piscina 260cm Grande Infantil Com Valvula de Drenagem Verão Calor Familia",
+      "price": 242.4,
+      "originalPrice": 516.5,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_627390-MLA121171333280_122026-AB.webp",
+      "link": "https://meli.la/2zn5Sv5",
+      "postedAt": 1797966523679
+    },
     {
       "id": "amazon:B0CH3WBKN6",
       "store": "amazon",
@@ -434,18 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/41R+fa1V8LL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FRBXPKZF?tag=garimpodeo0b2-20",
       "postedAt": 1797856329691
-    },
-    {
-      "id": "shopee:22998819222",
-      "store": "shopee",
-      "title": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
-      "price": 32.99,
-      "originalPrice": 50.75,
-      "discount": 35,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
-      "link": "https://s.shopee.com.br/7KzTgagSmA",
-      "postedAt": 1797854500157,
-      "priceFrom": true
     }
   ]
 }
