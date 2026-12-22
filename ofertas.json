@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T11:18:36.987Z",
+  "updatedAt": "2026-12-22T11:38:37.090Z",
   "offers": [
+    {
+      "id": "ml:MLB2124293289",
+      "store": "ml",
+      "title": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
+      "price": 188.2,
+      "originalPrice": 799.6,
+      "discount": 76,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_769268-MLB122211069577_112026-AB.webp",
+      "link": "https://meli.la/2pmej6M",
+      "postedAt": 1797939051019
+    },
     {
       "id": "amazon:B00E0EUP66",
       "store": "amazon",
