@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T15:38:37.989Z",
+  "updatedAt": "2026-12-22T16:18:38.162Z",
   "offers": [
+    {
+      "id": "ml:MLB55232692",
+      "store": "ml",
+      "title": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h",
+      "price": 100,
+      "originalPrice": 205.9,
+      "discount": 51,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_800625-MLA118013409895_092026-AB.webp",
+      "link": "https://meli.la/1iUrUjw",
+      "postedAt": 1797955542641
+    },
     {
       "id": "amazon:B004Q47N5G",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_750767-MLA120880534596_112026-AB.webp",
       "link": "https://meli.la/1kLcEuW",
       "postedAt": 1797812536630
-    },
-    {
-      "id": "amazon:B0DXR7GNWJ",
-      "store": "amazon",
-      "title": "Apple iPhone 16e de 128 GB — Preto",
-      "price": 3299,
-      "originalPrice": 5799,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=garimpodeo0b2-20",
-      "postedAt": 1797810700043
     }
   ]
 }
