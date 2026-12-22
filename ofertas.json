@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-22T22:18:39.589Z",
+  "updatedAt": "2026-12-22T22:58:39.726Z",
   "offers": [
+    {
+      "id": "shopee:12452220498",
+      "store": "shopee",
+      "title": "Bomba Elétrica De Galão Universal Com Carregamento USB Para Galão",
+      "price": 19.59,
+      "originalPrice": 39.18,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfd6gs57mrl02",
+      "link": "https://s.shopee.com.br/9fNQ5xrSt1",
+      "postedAt": 1797979329663,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB37698352",
       "store": "ml",
@@ -433,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_908675-MLA122564004921_112026-AB.webp",
       "link": "https://meli.la/2n6ujDf",
       "postedAt": 1797869136285
-    },
-    {
-      "id": "amazon:B0DXR6MKR8",
-      "store": "amazon",
-      "title": "Apple iPhone 16e de 128 GB — Branco",
-      "price": 3299,
-      "originalPrice": 5799,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=garimpodeo0b2-20",
-      "postedAt": 1797867297979
     }
   ]
 }
