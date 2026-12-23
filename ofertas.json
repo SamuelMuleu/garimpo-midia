@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T17:18:44.104Z",
+  "updatedAt": "2026-12-23T17:38:44.199Z",
   "offers": [
+    {
+      "id": "ml:MLB52027456",
+      "store": "ml",
+      "title": "Smart Tv Samsung 32'' Hd Tizen Hdr Wi-fi Hdmi Monitor Bivolt Preta Preto",
+      "price": 979,
+      "originalPrice": 2100,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_990428-MLA120708361838_112026-AB.webp",
+      "link": "https://meli.la/2KToHrW",
+      "postedAt": 1798047441797
+    },
     {
       "id": "amazon:B0918FHY6P",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
       "link": "https://s.shopee.com.br/20xyxsKeRJ",
       "postedAt": 1797940897765
-    },
-    {
-      "id": "ml:MLB2124293289",
-      "store": "ml",
-      "title": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
-      "price": 188.2,
-      "originalPrice": 799.6,
-      "discount": 76,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_769268-MLB122211069577_112026-AB.webp",
-      "link": "https://meli.la/2pmej6M",
-      "postedAt": 1797939051019
     }
   ]
 }
