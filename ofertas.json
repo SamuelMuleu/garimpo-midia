@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T15:18:43.627Z",
+  "updatedAt": "2026-12-23T15:38:43.723Z",
   "offers": [
+    {
+      "id": "amazon:B09GSQVV7G",
+      "store": "amazon",
+      "title": "L'Oréal Professionnel Máscara Capilar Absolut Repair, Tratamento Capilar Proteico Para Nutrição Profunda, Hidrata, Repara Danos e Acrescenta Brilho, Para Cabelos Secos e Danificados",
+      "price": 174,
+      "originalPrice": 286.9,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/618mUa2RjCL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09GSQVV7G?tag=garimpodeo0b2-20",
+      "postedAt": 1798040113707
+    },
     {
       "id": "shopee:22892833180",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_980851-MLA114915974381_072026-AB.webp",
       "link": "https://meli.la/2py5Rfk",
       "postedAt": 1797898475209
-    },
-    {
-      "id": "amazon:B0CP6CR795",
-      "store": "amazon",
-      "title": "Apple iPhone 15 (128 GB) — Azul",
-      "price": 3799,
-      "originalPrice": 5999,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=garimpodeo0b2-20",
-      "postedAt": 1797896643756
     }
   ]
 }
