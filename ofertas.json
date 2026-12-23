@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T12:38:43.007Z",
+  "updatedAt": "2026-12-23T13:18:43.178Z",
   "offers": [
+    {
+      "id": "ml:MLB48881738",
+      "store": "ml",
+      "title": "Perfume Jean Paul Gaultier Le Male Elixir Absolu Parfum Intense 125 ml Masculino",
+      "price": 493.05,
+      "originalPrice": 1019,
+      "discount": 52,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_641459-MLA95091233631_102025-AB.webp",
+      "link": "https://meli.la/1Ty1Lvn",
+      "postedAt": 1798030968575
+    },
     {
       "id": "shopee:58257922705",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mslkfpuet0xx8a",
       "link": "https://s.shopee.com.br/2Lan5gZDLL",
       "postedAt": 1797887429322
-    },
-    {
-      "id": "ml:MLB27957442",
-      "store": "ml",
-      "title": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto",
-      "price": 359.1,
-      "originalPrice": 829.9,
-      "discount": 57,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_625724-MLA121683094663_112026-AB.webp",
-      "link": "https://meli.la/1r9FtC1",
-      "postedAt": 1797885606650
     }
   ]
 }
