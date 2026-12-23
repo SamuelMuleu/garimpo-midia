@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T16:38:43.974Z",
+  "updatedAt": "2026-12-23T17:18:44.104Z",
   "offers": [
+    {
+      "id": "amazon:B0918FHY6P",
+      "store": "amazon",
+      "title": "L'Oréal Professionnel Óleo 10 em 1 Absolut Repair | Multi-benefícios para cabelos secos e danificados | Repara e Promove Brilho | Com Gold Quinoa e Proteínas",
+      "price": 138.6,
+      "originalPrice": 247.9,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0918FHY6P?tag=garimpodeo0b2-20",
+      "postedAt": 1798045605348
+    },
     {
       "id": "shopee:18098318420",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_769268-MLB122211069577_112026-AB.webp",
       "link": "https://meli.la/2pmej6M",
       "postedAt": 1797939051019
-    },
-    {
-      "id": "amazon:B00E0EUP66",
-      "store": "amazon",
-      "title": "Whisky Old Parr 12 anos 750ml",
-      "price": 69.99,
-      "originalPrice": 126.9,
-      "discount": 45,
-      "image": "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B00E0EUP66?tag=garimpodeo0b2-20",
-      "postedAt": 1797937211230
     }
   ]
 }
