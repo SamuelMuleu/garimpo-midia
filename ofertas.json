@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T13:38:43.223Z",
+  "updatedAt": "2026-12-23T14:18:43.406Z",
   "offers": [
+    {
+      "id": "amazon:B09B8W3KQP",
+      "store": "amazon",
+      "title": "Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
+      "price": 1899,
+      "originalPrice": 3159,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09B8W3KQP?tag=garimpodeo0b2-20",
+      "postedAt": 1798034624450
+    },
     {
       "id": "shopee:29535501772",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp",
       "link": "https://meli.la/2H5Cq39",
       "postedAt": 1797891097626
-    },
-    {
-      "id": "amazon:B0F2TPQVRX",
-      "store": "amazon",
-      "title": "Dyson Airwrap™ Multiestilizador de cabelo - Kit Completo 127v",
-      "price": 3999.99,
-      "originalPrice": 6999,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/6159qOn6gqL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0F2TPQVRX?tag=garimpodeo0b2-20",
-      "postedAt": 1797889259402
     }
   ]
 }
