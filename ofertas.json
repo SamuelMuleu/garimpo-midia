@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T18:18:44.341Z",
+  "updatedAt": "2026-12-23T18:38:44.440Z",
   "offers": [
+    {
+      "id": "amazon:B07HHSYDH5",
+      "store": "amazon",
+      "title": "Ar Condicionado Portátil Haier 12000 BTUs Frio 110V R32 HMPF-12FC1NBP | HMPF-12FC1NBP",
+      "price": 1846.54,
+      "originalPrice": 2777,
+      "discount": 34,
+      "image": "https://m.media-amazon.com/images/I/310SHfNHMcL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=garimpodeo0b2-20",
+      "postedAt": 1798051094441
+    },
     {
       "id": "shopee:49368850144",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_898916-MLB53703622434_022023-AB-colcho-pneumatico-anti-escaras-airplus-dellamed-com-motor.webp",
       "link": "https://meli.la/2XmFYAp",
       "postedAt": 1797944562621
-    },
-    {
-      "id": "amazon:B0F7J35H7W",
-      "store": "amazon",
-      "title": "Smartphone Motorola Edge 60 PRO 5G - 256GB 12GB RAM+12GB Ram Boost Tela Quad-Curve moto AI 50MP Sony Camera ultrarresistencia militar IP68 + IP69 - Azul Marinho",
-      "price": 2698,
-      "originalPrice": 4299,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/610ZS136aKL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0F7J35H7W?tag=garimpodeo0b2-20",
-      "postedAt": 1797942727292
     }
   ]
 }
