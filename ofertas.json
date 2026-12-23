@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T20:18:44.843Z",
+  "updatedAt": "2026-12-23T20:58:44.972Z",
   "offers": [
+    {
+      "id": "ml:MLB1599405",
+      "store": "ml",
+      "title": "Carregador Fonte Apple iPhone iPad Turbo Original Usb-c 20w",
+      "price": 84.99,
+      "originalPrice": 247,
+      "discount": 66,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_999423-MLB116618944515_082026-AB-carregador-fonte-apple-iphone-ipad-turbo-original-usb-c-20w-branco.webp",
+      "link": "https://meli.la/1rsvnzu",
+      "postedAt": 1798058423042
+    },
     {
       "id": "amazon:B0GWCCBDRR",
       "store": "amazon",
@@ -370,17 +381,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9fx32anh92x9e",
       "link": "https://s.shopee.com.br/9pgqIGqpY2",
       "postedAt": 1797962859158
-    },
-    {
-      "id": "ml:MLB1599405",
-      "store": "ml",
-      "title": "Carabina De Pressão Vegas 5,5mm Cbc + Kit Completo Preto",
-      "price": 484,
-      "originalPrice": 1109,
-      "discount": 56,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871266-MLB119022146240_112026-AB--carabina-de-pressao-vegas-55mm-cbc-kit-completo.webp",
-      "link": "https://meli.la/32zRcPc",
-      "postedAt": 1797961036446
     },
     {
       "id": "amazon:B07YL7P5XY",
