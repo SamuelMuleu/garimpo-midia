@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T13:18:43.178Z",
+  "updatedAt": "2026-12-23T13:38:43.223Z",
   "offers": [
+    {
+      "id": "shopee:29535501772",
+      "store": "shopee",
+      "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
+      "price": 30.99,
+      "originalPrice": 134.74,
+      "discount": 77,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwv5o6ey7g9h3c",
+      "link": "https://s.shopee.com.br/A00GUZqCD7",
+      "postedAt": 1798032793214,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB48881738",
       "store": "ml",
@@ -434,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/6159qOn6gqL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0F2TPQVRX?tag=garimpodeo0b2-20",
       "postedAt": 1797889259402
-    },
-    {
-      "id": "shopee:26095727849",
-      "store": "shopee",
-      "title": "Kit 2 Regata Top/cropped Femenina Canelada Forrada Basic Mod",
-      "price": 32,
-      "originalPrice": 50,
-      "discount": 36,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mslkfpuet0xx8a",
-      "link": "https://s.shopee.com.br/2Lan5gZDLL",
-      "postedAt": 1797887429322
     }
   ]
 }
