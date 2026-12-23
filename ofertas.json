@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:58:45.469Z",
+  "updatedAt": "2026-12-23T23:18:45.560Z",
   "offers": [
+    {
+      "id": "amazon:B0HCWX9FZX",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
+      "price": 1384.28,
+      "originalPrice": 2166,
+      "discount": 36,
+      "image": "https://m.media-amazon.com/images/I/61WEmg4XpBL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HCWX9FZX?tag=garimpodeo0b2-20",
+      "postedAt": 1798067566874
+    },
     {
       "id": "shopee:19425514427",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/61rp7MzTOSL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07YL7P5XY?tag=garimpodeo0b2-20",
       "postedAt": 1797959201178
-    },
-    {
-      "id": "shopee:22798317554",
-      "store": "shopee",
-      "title": "Conjunto Cortador De Legumes 14/15/16 Em 1 Multifuncional Fatiador De Vegetais",
-      "price": 46.99,
-      "originalPrice": 79.64,
-      "discount": 41,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mau0bpvh8nm79c",
-      "link": "https://s.shopee.com.br/1gL8Mh6cKP",
-      "postedAt": 1797957368204
     }
   ]
 }
