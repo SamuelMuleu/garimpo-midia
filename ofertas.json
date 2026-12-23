@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T20:58:44.972Z",
+  "updatedAt": "2026-12-23T21:18:45.077Z",
   "offers": [
+    {
+      "id": "shopee:16530748210",
+      "store": "shopee",
+      "title": "Espelho Redondo Adnet Moderno Lavabo Quarto Sala Banheiro Alça Em Couro 60cm C/ Pino Suporte",
+      "price": 31.9,
+      "originalPrice": 52.3,
+      "discount": 39,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsv53wx62o3d6",
+      "link": "https://s.shopee.com.br/BWNs1Mvsv",
+      "postedAt": 1798060245643,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB1599405",
       "store": "ml",
@@ -437,17 +449,6 @@
       "link": "https://s.shopee.com.br/115Rm2OST1",
       "postedAt": 1797951878463,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB2123172444",
-      "store": "ml",
-      "title": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
-      "price": 91.91,
-      "originalPrice": 199.9,
-      "discount": 54,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_896593-MLB122489407852_122026-AB.webp",
-      "link": "https://meli.la/2VQJgWB",
-      "postedAt": 1797950056022
     }
   ]
 }
