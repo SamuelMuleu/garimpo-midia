@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T16:18:43.857Z",
+  "updatedAt": "2026-12-23T16:38:43.974Z",
   "offers": [
+    {
+      "id": "shopee:18098318420",
+      "store": "shopee",
+      "title": "Prateleira de Canto 3D Nichos, Livros, Estante, Decoração.",
+      "price": 47,
+      "originalPrice": 134.29,
+      "discount": 65,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9qim1eyif5lda",
+      "link": "https://s.shopee.com.br/8poLmoPFYj",
+      "postedAt": 1798043773968,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB72199854",
       "store": "ml",
@@ -435,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B00E0EUP66?tag=garimpodeo0b2-20",
       "postedAt": 1797937211230
-    },
-    {
-      "id": "shopee:23998117702",
-      "store": "shopee",
-      "title": "Escova Elétrica Rotativa Para Limpeza 5 em 1 Sem Fio Recarregável Multiuso",
-      "price": 34.99,
-      "originalPrice": 69.98,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5a9amm17miac3",
-      "link": "https://s.shopee.com.br/gSbNQPj8v",
-      "postedAt": 1797900300276
     }
   ]
 }
