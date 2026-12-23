@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T00:58:40.215Z",
+  "updatedAt": "2026-12-23T11:18:42.709Z",
   "offers": [
+    {
+      "id": "ml:MLB80789642",
+      "store": "ml",
+      "title": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
+      "price": 271.93,
+      "originalPrice": 799,
+      "discount": 66,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_608236-MLA119977361669_102026-AB.webp",
+      "link": "https://meli.la/25BNjxD",
+      "postedAt": 1798023621193
+    },
     {
       "id": "amazon:B0FHGDL31P",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
       "link": "https://meli.la/1efZwDs",
       "postedAt": 1797880116827
-    },
-    {
-      "id": "amazon:B0DVT7GM9C",
-      "store": "amazon",
-      "title": "Whisky Johnnie Walker Gold Label, 750ml",
-      "price": 198,
-      "originalPrice": 343.9,
-      "discount": 42,
-      "image": "https://m.media-amazon.com/images/I/71-PlCSymhL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DVT7GM9C?tag=garimpodeo0b2-20",
-      "postedAt": 1797878278722
     }
   ]
 }
