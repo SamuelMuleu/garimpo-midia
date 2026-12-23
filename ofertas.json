@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:18:45.317Z",
+  "updatedAt": "2026-12-23T22:58:45.469Z",
   "offers": [
+    {
+      "id": "shopee:19425514427",
+      "store": "shopee",
+      "title": "Kit Tapete Banheiro 3 Peças Pelo Baixo 100 Algodão Antiderrapante Felpudo",
+      "price": 26.99,
+      "originalPrice": 51.9,
+      "discount": 48,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820me-mrkdjril5ddxaa",
+      "link": "https://s.shopee.com.br/4fynEI5nki",
+      "postedAt": 1798065735374
+    },
     {
       "id": "ml:MLB68213841",
       "store": "ml",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mau0bpvh8nm79c",
       "link": "https://s.shopee.com.br/1gL8Mh6cKP",
       "postedAt": 1797957368204
-    },
-    {
-      "id": "ml:MLB55232692",
-      "store": "ml",
-      "title": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h",
-      "price": 100,
-      "originalPrice": 205.9,
-      "discount": 51,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_800625-MLA118013409895_092026-AB.webp",
-      "link": "https://meli.la/1iUrUjw",
-      "postedAt": 1797955542641
     }
   ]
 }
