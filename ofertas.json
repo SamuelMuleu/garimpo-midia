@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T17:38:44.199Z",
+  "updatedAt": "2026-12-23T18:18:44.341Z",
   "offers": [
+    {
+      "id": "shopee:49368850144",
+      "store": "shopee",
+      "title": "Copo Térmico 473ml GTA VI",
+      "price": 49.95,
+      "originalPrice": 131.45,
+      "discount": 62,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
+      "link": "https://s.shopee.com.br/6L70oDYld0",
+      "postedAt": 1798049264902,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB52027456",
       "store": "ml",
@@ -436,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/610ZS136aKL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0F7J35H7W?tag=garimpodeo0b2-20",
       "postedAt": 1797942727292
-    },
-    {
-      "id": "shopee:23193689334",
-      "store": "shopee",
-      "title": "Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv400",
-      "price": 64.99,
-      "originalPrice": 151.14,
-      "discount": 57,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
-      "link": "https://s.shopee.com.br/20xyxsKeRJ",
-      "postedAt": 1797940897765
     }
   ]
 }
