@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T11:18:42.709Z",
+  "updatedAt": "2026-12-23T11:38:42.766Z",
   "offers": [
+    {
+      "id": "shopee:53310729249",
+      "store": "shopee",
+      "title": "Unidades de Marmitas PotesTravas Laterais hermeticas - Livres de BPA Alimentos organiza congelador - KAZIVA",
+      "price": 22.9,
+      "originalPrice": 45.8,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-motpgsu8s45i43",
+      "link": "https://s.shopee.com.br/9V3ztes6Dw",
+      "postedAt": 1798025443295,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB80789642",
       "store": "ml",
@@ -434,17 +446,6 @@
       "link": "https://s.shopee.com.br/7pvli1j8o9",
       "postedAt": 1797881939748,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB55762063",
-      "store": "ml",
-      "title": "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege",
-      "price": 872.1,
-      "originalPrice": 2299,
-      "discount": 62,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
-      "link": "https://meli.la/1efZwDs",
-      "postedAt": 1797880116827
     }
   ]
 }
