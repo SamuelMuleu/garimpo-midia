@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T14:18:43.406Z",
+  "updatedAt": "2026-12-23T14:38:43.464Z",
   "offers": [
+    {
+      "id": "ml:MLB72199856",
+      "store": "ml",
+      "title": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
+      "price": 59.99,
+      "originalPrice": 257.99,
+      "discount": 77,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784288-MLA111667925646_062026-AB.webp",
+      "link": "https://meli.la/2urVviJ",
+      "postedAt": 1798036466356
+    },
     {
       "id": "amazon:B09B8W3KQP",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "link": "https://s.shopee.com.br/4fyk8mAV1Z",
       "postedAt": 1797894809802,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB52053098",
-      "store": "ml",
-      "title": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "price": 1035,
-      "originalPrice": 2707,
-      "discount": 62,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_783024-MLA110125232386_042026-AB.webp",
-      "link": "https://meli.la/2H5Cq39",
-      "postedAt": 1797891097626
     }
   ]
 }
