@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T21:58:45.225Z",
+  "updatedAt": "2026-12-23T22:18:45.317Z",
   "offers": [
+    {
+      "id": "ml:MLB68213841",
+      "store": "ml",
+      "title": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI - Lilás",
+      "price": 1998,
+      "originalPrice": 3799,
+      "discount": 47,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_953261-MLA114603178675_072026-AB.webp",
+      "link": "https://meli.la/1ttoJpu",
+      "postedAt": 1798063910966
+    },
     {
       "id": "amazon:B0F8JB3YC2",
       "store": "amazon",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_800625-MLA118013409895_092026-AB.webp",
       "link": "https://meli.la/1iUrUjw",
       "postedAt": 1797955542641
-    },
-    {
-      "id": "amazon:B004Q47N5G",
-      "store": "amazon",
-      "title": "Whisky Johnnie Walker Red Label, 1L",
-      "price": 74.2,
-      "originalPrice": 115.9,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/51zNcnEgdFL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B004Q47N5G?tag=garimpodeo0b2-20",
-      "postedAt": 1797953707988
     }
   ]
 }
