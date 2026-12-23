@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-23T14:38:43.464Z",
+  "updatedAt": "2026-12-23T15:18:43.627Z",
   "offers": [
+    {
+      "id": "shopee:22892833180",
+      "store": "shopee",
+      "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "price": 28.99,
+      "originalPrice": 87.85,
+      "discount": 67,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+      "link": "https://s.shopee.com.br/60UAPba2Iu",
+      "postedAt": 1798038284210,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB72199856",
       "store": "ml",
@@ -434,18 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=garimpodeo0b2-20",
       "postedAt": 1797896643756
-    },
-    {
-      "id": "shopee:22092998564",
-      "store": "shopee",
-      "title": "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab",
-      "price": 32.9,
-      "originalPrice": 78.33,
-      "discount": 58,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
-      "link": "https://s.shopee.com.br/4fyk8mAV1Z",
-      "postedAt": 1797894809802,
-      "priceFrom": true
     }
   ]
 }
