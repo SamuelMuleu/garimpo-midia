@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T22:58:51.145Z",
+  "updatedAt": "2026-12-24T23:18:51.211Z",
   "offers": [
+    {
+      "id": "ml:MLB78889321",
+      "store": "ml",
+      "title": "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Azul Nautico",
+      "price": 989.1,
+      "originalPrice": 2399,
+      "discount": 59,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_701453-MLA115696737028_092026-AB.webp",
+      "link": "https://meli.la/1jL45Xp",
+      "postedAt": 1798153984823
+    },
     {
       "id": "amazon:B0FY6Y9WZT",
       "store": "amazon",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/61wfwHNv-NL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0918FHY6P?tag=garimpodeo0b2-20",
       "postedAt": 1798045605348
-    },
-    {
-      "id": "shopee:18098318420",
-      "store": "shopee",
-      "title": "Prateleira de Canto 3D Nichos, Livros, Estante, Decoração.",
-      "price": 47,
-      "originalPrice": 134.29,
-      "discount": 65,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9qim1eyif5lda",
-      "link": "https://s.shopee.com.br/8poLmoPFYj",
-      "postedAt": 1798043773968,
-      "priceFrom": true
     }
   ]
 }
