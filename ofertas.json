@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T19:58:50.444Z",
+  "updatedAt": "2026-12-24T20:18:50.536Z",
   "offers": [
+    {
+      "id": "ml:MLB79106111",
+      "store": "ml",
+      "title": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8572 com 2 Baterias",
+      "price": 67.12,
+      "originalPrice": 159.9,
+      "discount": 58,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871828-MLA116834063374_092026-AB.webp",
+      "link": "https://meli.la/1aBVupZ",
+      "postedAt": 1798142998313
+    },
     {
       "id": "amazon:B0BT524YQB",
       "store": "amazon",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B09B8W3KQP?tag=garimpodeo0b2-20",
       "postedAt": 1798034624450
-    },
-    {
-      "id": "shopee:29535501772",
-      "store": "shopee",
-      "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
-      "price": 30.99,
-      "originalPrice": 134.74,
-      "discount": 77,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwv5o6ey7g9h3c",
-      "link": "https://s.shopee.com.br/A00GUZqCD7",
-      "postedAt": 1798032793214,
-      "priceFrom": true
     }
   ]
 }
