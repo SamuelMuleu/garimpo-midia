@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T17:38:49.926Z",
+  "updatedAt": "2026-12-24T18:18:50.093Z",
   "offers": [
+    {
+      "id": "amazon:B0F8C48153",
+      "store": "amazon",
+      "title": "MONDIAL, Ventilador de Mesa 30cm Super Power II,127V - NVSP-30-B2",
+      "price": 114,
+      "originalPrice": 159.9,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/61ERQnMjzeL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0F8C48153?tag=garimpodeo0b2-20",
+      "postedAt": 1798135674181
+    },
     {
       "id": "shopee:19899320839",
       "store": "shopee",
@@ -437,18 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_960337-MLA111724818522_062026-AB.webp",
       "link": "https://meli.la/1gpdzc9",
       "postedAt": 1798027308777
-    },
-    {
-      "id": "shopee:53310729249",
-      "store": "shopee",
-      "title": "Unidades de Marmitas PotesTravas Laterais hermeticas - Livres de BPA Alimentos organiza congelador - KAZIVA",
-      "price": 22.9,
-      "originalPrice": 45.8,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-motpgsu8s45i43",
-      "link": "https://s.shopee.com.br/9V3ztes6Dw",
-      "postedAt": 1798025443295,
-      "priceFrom": true
     }
   ]
 }
