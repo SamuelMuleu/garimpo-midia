@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:18:49.369Z",
+  "updatedAt": "2026-12-24T15:38:49.470Z",
   "offers": [
+    {
+      "id": "ml:MLB5186467460",
+      "store": "ml",
+      "title": "Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original",
+      "price": 58.48,
+      "originalPrice": 165.05,
+      "discount": 65,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_740481-MLB121578983686_122026-AB-kit-4-cuecas-boxer-mash-poliamida-sem-costura-box-original.webp",
+      "link": "https://meli.la/2kRYmQA",
+      "postedAt": 1798126524020
+    },
     {
       "id": "amazon:B006FUTYX8",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_918721-MLB105970763094_022026-AB-tnis-asics-academia-corrida-treino-macio-garantiaenvioja.webp",
       "link": "https://meli.la/2W9bew5",
       "postedAt": 1797983002981
-    },
-    {
-      "id": "amazon:B0BT4YZZKK",
-      "store": "amazon",
-      "title": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
-      "price": 189.9,
-      "originalPrice": 349.9,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=garimpodeo0b2-20",
-      "postedAt": 1797981162678
     }
   ]
 }
