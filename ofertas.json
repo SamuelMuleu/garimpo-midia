@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T16:18:49.611Z",
+  "updatedAt": "2026-12-24T16:38:49.693Z",
   "offers": [
+    {
+      "id": "amazon:B0HFT2DNZL",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Hi-efficiency Hisense 24000 Btus Frio As-24tw2rbwhb01 Inverter Wi-fi 220v",
+      "price": 3527.88,
+      "originalPrice": 4554.44,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/71yEg0FS7ZL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HFT2DNZL?tag=garimpodeo0b2-20",
+      "postedAt": 1798130179690
+    },
     {
       "id": "shopee:53750943172",
       "store": "shopee",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/61iC47nPfOL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FHGDL31P?tag=garimpodeo0b2-20",
       "postedAt": 1797986650148
-    },
-    {
-      "id": "shopee:23892929787",
-      "store": "shopee",
-      "title": "Saco de Lixo 100 unidades Resistentes - Tamanhos 15/20/30/40/50/60/100 Litros",
-      "price": 24.61,
-      "originalPrice": 41.02,
-      "discount": 40,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ls8mmitcd0zf2a",
-      "link": "https://s.shopee.com.br/2LapMUJNlP",
-      "postedAt": 1797984820591,
-      "priceFrom": true
     }
   ]
 }
