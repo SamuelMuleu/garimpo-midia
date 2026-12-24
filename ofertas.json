@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T11:18:48.493Z",
+  "updatedAt": "2026-12-24T11:38:48.542Z",
   "offers": [
+    {
+      "id": "shopee:58217601055",
+      "store": "shopee",
+      "title": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
+      "price": 95.99,
+      "originalPrice": 299.97,
+      "discount": 68,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
+      "link": "https://s.shopee.com.br/8poN90oqoK",
+      "postedAt": 1798111849085
+    },
     {
       "id": "ml:MLB1599405",
       "store": "ml",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m72datd30p4gdb",
       "link": "https://s.shopee.com.br/AUwX5UoICE",
       "postedAt": 1797968348967
-    },
-    {
-      "id": "ml:MLB85134431",
-      "store": "ml",
-      "title": "Piscina Inflavel Retangular 2,60m Até 2330 Litros Piscina 260cm Grande Infantil Com Valvula de Drenagem Verão Calor Familia",
-      "price": 242.4,
-      "originalPrice": 516.5,
-      "discount": 53,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_627390-MLA121171333280_122026-AB.webp",
-      "link": "https://meli.la/2zn5Sv5",
-      "postedAt": 1797966523679
     }
   ]
 }
