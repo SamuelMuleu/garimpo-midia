@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T22:18:50.992Z",
+  "updatedAt": "2026-12-24T22:58:51.145Z",
   "offers": [
+    {
+      "id": "amazon:B0FY6Y9WZT",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense™ – Midnight Black",
+      "price": 388.68,
+      "originalPrice": 499.9,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=garimpodeo0b2-20",
+      "postedAt": 1798152141067
+    },
     {
       "id": "shopee:58216601427",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/8poLmoPFYj",
       "postedAt": 1798043773968,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB72199854",
-      "store": "ml",
-      "title": "Lixeira Inteligente Automática 14L Sensor de Movimento Tampa Sem Toque USB Recarregável Anti Cheiro",
-      "price": 59.99,
-      "originalPrice": 257.99,
-      "discount": 77,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_790483-MLA112747303745_062026-AB.webp",
-      "link": "https://meli.la/1XfZtvS",
-      "postedAt": 1798041949099
     }
   ]
 }
