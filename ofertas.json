@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T19:18:50.307Z",
+  "updatedAt": "2026-12-24T19:58:50.444Z",
   "offers": [
+    {
+      "id": "amazon:B0BT524YQB",
+      "store": "amazon",
+      "title": "WAP Ventilador de Torre Air Silence, 4 Velocidades, Timer 15h, 127V | 4 níveis de velocidade, timer de até 15h",
+      "price": 439.9,
+      "originalPrice": 599.9,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/61+rCTOwewL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BT524YQB?tag=garimpodeo0b2-20",
+      "postedAt": 1798141160378
+    },
     {
       "id": "shopee:58251614409",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/A00GUZqCD7",
       "postedAt": 1798032793214,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB48881738",
-      "store": "ml",
-      "title": "Perfume Jean Paul Gaultier Le Male Elixir Absolu Parfum Intense 125 ml Masculino",
-      "price": 493.05,
-      "originalPrice": 1019,
-      "discount": 52,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_641459-MLA95091233631_102025-AB.webp",
-      "link": "https://meli.la/1Ty1Lvn",
-      "postedAt": 1798030968575
     }
   ]
 }
