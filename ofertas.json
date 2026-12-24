@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T20:58:50.680Z",
+  "updatedAt": "2026-12-24T21:18:50.764Z",
   "offers": [
+    {
+      "id": "amazon:B0HPR9J2RD",
+      "store": "amazon",
+      "title": "Acer Notebook Gamer Nitro V16 Core 7 240H RTX 5060 16GB SSD 512GB | Tela 16 pol WUXGA IPS 165Hz, GPU 8GB GDDR7, Wi-Fi 6, Thunderbolt 4, Linux, Preto, ANV16-I31-791T",
+      "price": 8299,
+      "originalPrice": 10999,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51B0zB2pkrL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=garimpodeo0b2-20",
+      "postedAt": 1798146653230
+    },
     {
       "id": "shopee:45963749827",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/60UAPba2Iu",
       "postedAt": 1798038284210,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB72199856",
-      "store": "ml",
-      "title": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
-      "price": 59.99,
-      "originalPrice": 257.99,
-      "discount": 77,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784288-MLA111667925646_062026-AB.webp",
-      "link": "https://meli.la/2urVviJ",
-      "postedAt": 1798036466356
     }
   ]
 }
