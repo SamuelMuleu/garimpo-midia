@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T21:58:50.923Z",
+  "updatedAt": "2026-12-24T22:18:50.992Z",
   "offers": [
+    {
+      "id": "shopee:58216601427",
+      "store": "shopee",
+      "title": "Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora",
+      "price": 27.99,
+      "originalPrice": 79.97,
+      "discount": 65,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe",
+      "link": "https://s.shopee.com.br/8fUwwhpU9J",
+      "postedAt": 1798150310982,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB1027172673",
       "store": "ml",
@@ -437,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_790483-MLA112747303745_062026-AB.webp",
       "link": "https://meli.la/1XfZtvS",
       "postedAt": 1798041949099
-    },
-    {
-      "id": "amazon:B09GSQVV7G",
-      "store": "amazon",
-      "title": "L'Oréal Professionnel Máscara Capilar Absolut Repair, Tratamento Capilar Proteico Para Nutrição Profunda, Hidrata, Repara Danos e Acrescenta Brilho, Para Cabelos Secos e Danificados",
-      "price": 174,
-      "originalPrice": 286.9,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/618mUa2RjCL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B09GSQVV7G?tag=garimpodeo0b2-20",
-      "postedAt": 1798040113707
     }
   ]
 }
