@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T18:18:50.093Z",
+  "updatedAt": "2026-12-24T18:38:50.163Z",
   "offers": [
+    {
+      "id": "ml:MLB28065890",
+      "store": "ml",
+      "title": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
+      "price": 3199,
+      "originalPrice": 5899,
+      "discount": 46,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_993199-MLA99451678190_112025-AB.webp",
+      "link": "https://meli.la/214B5p2",
+      "postedAt": 1798137505138
+    },
     {
       "id": "amazon:B0F8C48153",
       "store": "amazon",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mu0mxb1ju6m849",
       "link": "https://s.shopee.com.br/2VuFYnIkQQ",
       "postedAt": 1798029132997
-    },
-    {
-      "id": "ml:MLB6087974",
-      "store": "ml",
-      "title": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-      "price": 77.33,
-      "originalPrice": 179.84,
-      "discount": 57,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_960337-MLA111724818522_062026-AB.webp",
-      "link": "https://meli.la/1gpdzc9",
-      "postedAt": 1798027308777
     }
   ]
 }
