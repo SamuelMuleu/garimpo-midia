@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T18:38:50.163Z",
+  "updatedAt": "2026-12-24T19:18:50.307Z",
   "offers": [
+    {
+      "id": "shopee:58251614409",
+      "store": "shopee",
+      "title": "ROMANTIC CROWN Copo Térmico Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável À prova de vazamentos",
+      "price": 39.99,
+      "originalPrice": 79.98,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l7-msdnnzmmtpfp25",
+      "link": "https://s.shopee.com.br/8Ks6Y5qkpL",
+      "postedAt": 1798139330268,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB28065890",
       "store": "ml",
@@ -437,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_641459-MLA95091233631_102025-AB.webp",
       "link": "https://meli.la/1Ty1Lvn",
       "postedAt": 1798030968575
-    },
-    {
-      "id": "shopee:58257922705",
-      "store": "shopee",
-      "title": "Copo Térmico Personalizado 473ml One Piece Laser Gravação Tampa Abridor",
-      "price": 49.89,
-      "originalPrice": 70.27,
-      "discount": 29,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mu0mxb1ju6m849",
-      "link": "https://s.shopee.com.br/2VuFYnIkQQ",
-      "postedAt": 1798029132997
     }
   ]
 }
