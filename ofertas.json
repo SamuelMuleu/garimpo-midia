@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T21:18:50.764Z",
+  "updatedAt": "2026-12-24T21:58:50.923Z",
   "offers": [
+    {
+      "id": "ml:MLB1027172673",
+      "store": "ml",
+      "title": "Apple iPhone 15 (256 GB) - Azul - Distribuidor Autorizado",
+      "price": 4220,
+      "originalPrice": 8095,
+      "discount": 48,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_972898-MLA95936460027_102025-AB.webp",
+      "link": "https://meli.la/1Cy1Tgi",
+      "postedAt": 1798148485164
+    },
     {
       "id": "amazon:B0HPR9J2RD",
       "store": "amazon",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/618mUa2RjCL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B09GSQVV7G?tag=garimpodeo0b2-20",
       "postedAt": 1798040113707
-    },
-    {
-      "id": "shopee:22892833180",
-      "store": "shopee",
-      "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
-      "price": 28.99,
-      "originalPrice": 87.85,
-      "discount": 67,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-      "link": "https://s.shopee.com.br/60UAPba2Iu",
-      "postedAt": 1798038284210,
-      "priceFrom": true
     }
   ]
 }
