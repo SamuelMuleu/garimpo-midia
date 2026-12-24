@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T00:18:45.787Z",
+  "updatedAt": "2026-12-24T00:58:45.959Z",
   "offers": [
+    {
+      "id": "amazon:B0FR6PC1FB",
+      "store": "amazon",
+      "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "price": 1849.9,
+      "originalPrice": 2699.9,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/61JwTVae3+L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FR6PC1FB?tag=garimpodeo0b2-20",
+      "postedAt": 1798073055898
+    },
     {
       "id": "shopee:22391796514",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_627390-MLA121171333280_122026-AB.webp",
       "link": "https://meli.la/2zn5Sv5",
       "postedAt": 1797966523679
-    },
-    {
-      "id": "amazon:B0CH3WBKN6",
-      "store": "amazon",
-      "title": "WAP Extratora Portátil Spot Cleaner W3, 3 em 1, Borrifa, Esfrega e Extrai, com Sistema de Autolimpeza, 1450W 127V",
-      "price": 549.9,
-      "originalPrice": 849.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/71YOp9GJX2L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0CH3WBKN6?tag=garimpodeo0b2-20",
-      "postedAt": 1797964688708
     }
   ]
 }
