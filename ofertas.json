@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T13:38:48.999Z",
+  "updatedAt": "2026-12-24T14:18:49.140Z",
   "offers": [
+    {
+      "id": "ml:MLB25799077",
+      "store": "ml",
+      "title": "Batedeira Planetária Black 12 Velocidade Obat640 Oster 850w Cor Preto/Inox",
+      "price": 202.5,
+      "originalPrice": 599.9,
+      "discount": 66,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_724372-MLA99503362964_112025-AB.webp",
+      "link": "https://meli.la/2xb5jxv",
+      "postedAt": 1798121037086
+    },
     {
       "id": "amazon:B0FY6X2XXY",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_934030-MLA96422483181_102025-AB.webp",
       "link": "https://meli.la/167FUgS",
       "postedAt": 1797977505103
-    },
-    {
-      "id": "amazon:B0DYC5S7DK",
-      "store": "amazon",
-      "title": "Amazon Echo Show 11 - Smart display Full HD de 11\" redesenhado com mais área de visualização, áudio espacial e Alexa, Cor Grafite, com Acesso Antecipado à Alexa+",
-      "price": 1649,
-      "originalPrice": 2499,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/61lYD7lLDXL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DYC5S7DK?tag=garimpodeo0b2-20",
-      "postedAt": 1797975669436
     }
   ]
 }
