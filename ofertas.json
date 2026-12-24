@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T14:38:49.240Z",
+  "updatedAt": "2026-12-24T15:18:49.369Z",
   "offers": [
+    {
+      "id": "amazon:B006FUTYX8",
+      "store": "amazon",
+      "title": "Calculadora Financeira HP 12C Gold - Display LCD Com mais de 120 Funções Sistema de entrada RPN (notação reserva Polonesa)",
+      "price": 215.79,
+      "originalPrice": 429.9,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/610pIXPTk6L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B006FUTYX8?tag=garimpodeo0b2-20",
+      "postedAt": 1798124692526
+    },
     {
       "id": "shopee:23198865297",
       "store": "shopee",
@@ -438,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BT4YZZKK?tag=garimpodeo0b2-20",
       "postedAt": 1797981162678
-    },
-    {
-      "id": "shopee:12452220498",
-      "store": "shopee",
-      "title": "Bomba Elétrica De Galão Universal Com Carregamento USB Para Galão",
-      "price": 19.59,
-      "originalPrice": 39.18,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfd6gs57mrl02",
-      "link": "https://s.shopee.com.br/9fNQ5xrSt1",
-      "postedAt": 1797979329663,
-      "priceFrom": true
     }
   ]
 }
