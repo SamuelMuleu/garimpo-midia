@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T17:18:49.849Z",
+  "updatedAt": "2026-12-24T17:38:49.926Z",
   "offers": [
+    {
+      "id": "shopee:19899320839",
+      "store": "shopee",
+      "title": "Pijama Baby Doll Sensual Top Doll Curtinho Sensual Confortável Sem Bojo Completo Oferta Envio 24H",
+      "price": 29.99,
+      "originalPrice": 69.74,
+      "discount": 57,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mwqf38qer475bf",
+      "link": "https://s.shopee.com.br/6fjsZ1x6Cr",
+      "postedAt": 1798133840509,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB15307381",
       "store": "ml",
@@ -437,17 +449,6 @@
       "link": "https://s.shopee.com.br/9V3ztes6Dw",
       "postedAt": 1798025443295,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB80789642",
-      "store": "ml",
-      "title": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
-      "price": 271.93,
-      "originalPrice": 799,
-      "discount": 66,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_608236-MLA119977361669_102026-AB.webp",
-      "link": "https://meli.la/25BNjxD",
-      "postedAt": 1798023621193
     }
   ]
 }
