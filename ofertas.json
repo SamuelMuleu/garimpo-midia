@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T23:58:45.716Z",
+  "updatedAt": "2026-12-24T00:18:45.787Z",
   "offers": [
+    {
+      "id": "shopee:22391796514",
+      "store": "shopee",
+      "title": "Frigideira Antiaderente 3 Divisórias Multiuso para Ovos Hambúrgueres e Panquecas Cinza",
+      "price": 49.45,
+      "originalPrice": 89.91,
+      "discount": 45,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98p-lmmic3dlzj0652",
+      "link": "https://s.shopee.com.br/8poMOW5F6x",
+      "postedAt": 1798071226367
+    },
     {
       "id": "ml:MLB60940335",
       "store": "ml",
@@ -437,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/71YOp9GJX2L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CH3WBKN6?tag=garimpodeo0b2-20",
       "postedAt": 1797964688708
-    },
-    {
-      "id": "shopee:23293962531",
-      "store": "shopee",
-      "title": "Copo Térmico Grande 1200ML Com Alça Com Canudo Em Metal Garrafa Em Aço Inoxidável",
-      "price": 52.99,
-      "originalPrice": 80.29,
-      "discount": 34,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9fx32anh92x9e",
-      "link": "https://s.shopee.com.br/9pgqIGqpY2",
-      "postedAt": 1797962859158
     }
   ]
 }
