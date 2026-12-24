@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T12:38:48.759Z",
+  "updatedAt": "2026-12-24T13:18:48.922Z",
   "offers": [
+    {
+      "id": "shopee:20598100036",
+      "store": "shopee",
+      "title": "Copo Caneca Térmica 1200 ML com Canudo Copo Da Virgínia Garrafa de Àgua",
+      "price": 54.9,
+      "originalPrice": 79.57,
+      "discount": 31,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mujbb092sete37",
+      "link": "https://s.shopee.com.br/6L72APyMsd",
+      "postedAt": 1798117368883,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB58590205",
       "store": "ml",
@@ -437,17 +449,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mwjnuda3lmh8b6",
       "link": "https://s.shopee.com.br/4qIAL59rga",
       "postedAt": 1797973839990
-    },
-    {
-      "id": "ml:MLB78270054",
-      "store": "ml",
-      "title": "Celular Samsung Galaxy A57 5g 128gb, 8gb Ram, Câmera 50mp, Ip68, Super Amoled 6.7 , Recursos Ai - Azul-escuro",
-      "price": 1780,
-      "originalPrice": 3799,
-      "discount": 53,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_621426-MLA117326270324_102026-AB.webp",
-      "link": "https://meli.la/1sPV5xv",
-      "postedAt": 1797972017546
     }
   ]
 }
