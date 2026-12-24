@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T20:18:50.536Z",
+  "updatedAt": "2026-12-24T20:58:50.680Z",
   "offers": [
+    {
+      "id": "shopee:45963749827",
+      "store": "shopee",
+      "title": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "price": 39.99,
+      "originalPrice": 79.98,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "link": "https://s.shopee.com.br/1qedDJnptu",
+      "postedAt": 1798144821464,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB79106111",
       "store": "ml",
@@ -437,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_784288-MLA111667925646_062026-AB.webp",
       "link": "https://meli.la/2urVviJ",
       "postedAt": 1798036466356
-    },
-    {
-      "id": "amazon:B09B8W3KQP",
-      "store": "amazon",
-      "title": "Máquina de Lavar Electrolux 15kg Branca Essential Care com Cesto Inox e Jet&Clean (LED15) - 127V",
-      "price": 1899,
-      "originalPrice": 3159,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/41pS08Q7EoL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B09B8W3KQP?tag=garimpodeo0b2-20",
-      "postedAt": 1798034624450
     }
   ]
 }
