@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T13:18:48.922Z",
+  "updatedAt": "2026-12-24T13:38:48.999Z",
   "offers": [
+    {
+      "id": "amazon:B0FY6X2XXY",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense™ – Branco",
+      "price": 372.89,
+      "originalPrice": 499.9,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/51zRVFcqMLL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FY6X2XXY?tag=garimpodeo0b2-20",
+      "postedAt": 1798119198971
+    },
     {
       "id": "shopee:20598100036",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/61lYD7lLDXL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DYC5S7DK?tag=garimpodeo0b2-20",
       "postedAt": 1797975669436
-    },
-    {
-      "id": "shopee:18996959926",
-      "store": "shopee",
-      "title": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre Espremedor De Alho",
-      "price": 22.99,
-      "originalPrice": 60.5,
-      "discount": 62,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mwjnuda3lmh8b6",
-      "link": "https://s.shopee.com.br/4qIAL59rga",
-      "postedAt": 1797973839990
     }
   ]
 }
