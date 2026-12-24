@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T14:18:49.140Z",
+  "updatedAt": "2026-12-24T14:38:49.240Z",
   "offers": [
+    {
+      "id": "shopee:23198865297",
+      "store": "shopee",
+      "title": "Fatiador de cozinha multifuncional profissional em aço inoxidável 16 em 1/3 em 1  fatiador de vegetais/frutas/legumes",
+      "price": 36.99,
+      "originalPrice": 99.97,
+      "discount": 63,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mei0j64uiwoy0c",
+      "link": "https://s.shopee.com.br/3qPhBp7sxu",
+      "postedAt": 1798122859902,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB25799077",
       "store": "ml",
@@ -438,17 +450,6 @@
       "link": "https://s.shopee.com.br/9fNQ5xrSt1",
       "postedAt": 1797979329663,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB37698352",
-      "store": "ml",
-      "title": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
-      "price": 139,
-      "originalPrice": 279,
-      "discount": 50,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_934030-MLA96422483181_102025-AB.webp",
-      "link": "https://meli.la/167FUgS",
-      "postedAt": 1797977505103
     }
   ]
 }
