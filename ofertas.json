@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T11:38:48.542Z",
+  "updatedAt": "2026-12-24T12:18:48.716Z",
   "offers": [
+    {
+      "id": "amazon:B0FCYPQ91Q",
+      "store": "amazon",
+      "title": "Smartphone Motorola Moto g86 5G - 256GB 8GB RAM+16GB Ram Boost Tela 1.5K pOLED, 50MP Sony camera OIS Moto AI, videos em 4K, IP68 + IP69 - Vermelho",
+      "price": 1799,
+      "originalPrice": 2499,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/61tDdp-xIYL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FCYPQ91Q?tag=garimpodeo0b2-20",
+      "postedAt": 1798113712116
+    },
     {
       "id": "shopee:58217601055",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/71tgspfZK8L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07XQR2WNZ?tag=garimpodeo0b2-20",
       "postedAt": 1797970181757
-    },
-    {
-      "id": "shopee:23998275880",
-      "store": "shopee",
-      "title": "Copo Garrafa Térmica Grande Em Aço Inox Com Alça E Canudo Metal 1200ML",
-      "price": 52.99,
-      "originalPrice": 80.29,
-      "discount": 34,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m72datd30p4gdb",
-      "link": "https://s.shopee.com.br/AUwX5UoICE",
-      "postedAt": 1797968348967
     }
   ]
 }
