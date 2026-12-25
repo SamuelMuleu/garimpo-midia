@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:18:59.499Z",
+  "updatedAt": "2026-12-25T20:58:59.678Z",
   "offers": [
+    {
+      "id": "amazon:B0DHW82LKL",
+      "store": "amazon",
+      "title": "Ar-condicionado Portátil 10000 Btus Eos Ultra Slim Eap10f 220V",
+      "price": 2199.89,
+      "originalPrice": 3885.25,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/51-qNTSaK4L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DHW82LKL?tag=garimpodeo0b2-20",
+      "postedAt": 1798231232298
+    },
     {
       "id": "shopee:23299143621",
       "store": "shopee",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/610pIXPTk6L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B006FUTYX8?tag=garimpodeo0b2-20",
       "postedAt": 1798124692526
-    },
-    {
-      "id": "shopee:23198865297",
-      "store": "shopee",
-      "title": "Fatiador de cozinha multifuncional profissional em aço inoxidável 16 em 1/3 em 1  fatiador de vegetais/frutas/legumes",
-      "price": 36.99,
-      "originalPrice": 99.97,
-      "discount": 63,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mei0j64uiwoy0c",
-      "link": "https://s.shopee.com.br/3qPhBp7sxu",
-      "postedAt": 1798122859902,
-      "priceFrom": true
     }
   ]
 }
