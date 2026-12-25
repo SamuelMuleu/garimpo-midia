@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:58:59.678Z",
+  "updatedAt": "2026-12-25T21:18:59.750Z",
   "offers": [
+    {
+      "id": "ml:MLB80581648",
+      "store": "ml",
+      "title": "Caixa De Som Bluetooth6.0 Sabala Dr500 46H 500w 81000mah Tws 3 Mais Estéreo Portátil App ipx6 Potente Hifi EQ 35hz - 20khz cor preto",
+      "price": 2287,
+      "originalPrice": 3999,
+      "discount": 43,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_954903-MLA117929295066_102026-AB.webp",
+      "link": "https://meli.la/2Z8wiDT",
+      "postedAt": 1798233068258
+    },
     {
       "id": "amazon:B0DHW82LKL",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_740481-MLB121578983686_122026-AB-kit-4-cuecas-boxer-mash-poliamida-sem-costura-box-original.webp",
       "link": "https://meli.la/2kRYmQA",
       "postedAt": 1798126524020
-    },
-    {
-      "id": "amazon:B006FUTYX8",
-      "store": "amazon",
-      "title": "Calculadora Financeira HP 12C Gold - Display LCD Com mais de 120 Funções Sistema de entrada RPN (notação reserva Polonesa)",
-      "price": 215.79,
-      "originalPrice": 429.9,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/610pIXPTk6L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B006FUTYX8?tag=garimpodeo0b2-20",
-      "postedAt": 1798124692526
     }
   ]
 }
