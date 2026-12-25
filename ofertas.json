@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T17:18:58.799Z",
+  "updatedAt": "2026-12-25T17:38:58.869Z",
   "offers": [
+    {
+      "id": "amazon:B08LBQWQV4",
+      "store": "amazon",
+      "title": "MONDIAL Ventilador de mesa 30cm, 110V, Branco/Azul - V-30-6P",
+      "price": 90.08,
+      "originalPrice": 277.25,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/81P0r5+MpdL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B08LBQWQV4?tag=garimpodeo0b2-20",
+      "postedAt": 1798220251676
+    },
     {
       "id": "shopee:21598313618",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/61tDdp-xIYL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FCYPQ91Q?tag=garimpodeo0b2-20",
       "postedAt": 1798113712116
-    },
-    {
-      "id": "shopee:58217601055",
-      "store": "shopee",
-      "title": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-      "price": 95.99,
-      "originalPrice": 299.97,
-      "discount": 68,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
-      "link": "https://s.shopee.com.br/8poN90oqoK",
-      "postedAt": 1798111849085
     }
   ]
 }
