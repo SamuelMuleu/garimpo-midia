@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T21:58:59.912Z",
+  "updatedAt": "2026-12-25T22:18:59.996Z",
   "offers": [
+    {
+      "id": "amazon:B0BZZJWGPQ",
+      "store": "amazon",
+      "title": "Sérum Capilar Noturno Kérastase Nutritive 8H Magic Night, 90ml | Para Cabelos Secos, Nutrição Profunda, Proteção Contra a Fricção do Travesseiro",
+      "price": 290.02,
+      "originalPrice": 399,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/61VyR1o6oOL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BZZJWGPQ?tag=garimpodeo0b2-20",
+      "postedAt": 1798236719965
+    },
     {
       "id": "shopee:58214510741",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/71yEg0FS7ZL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HFT2DNZL?tag=garimpodeo0b2-20",
       "postedAt": 1798130179690
-    },
-    {
-      "id": "shopee:53750943172",
-      "store": "shopee",
-      "title": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
-      "price": 209.9,
-      "originalPrice": 308.68,
-      "discount": 32,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
-      "link": "https://s.shopee.com.br/gSfQ0JwO1",
-      "postedAt": 1798128349552
     }
   ]
 }
