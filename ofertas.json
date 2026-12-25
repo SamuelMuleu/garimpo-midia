@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-25T15:18:58.309Z",
+  "updatedAt": "2026-12-25T15:38:58.413Z",
   "offers": [
+    {
+      "id": "shopee:22892929307",
+      "store": "shopee",
+      "title": "Vestido Femino Longo Empina Bumbum Vestido Cruzado Casual Tecido Elegante Festa",
+      "price": 49.99,
+      "originalPrice": 89.27,
+      "discount": 44,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mlsg9ad98n443a",
+      "link": "https://s.shopee.com.br/6AncZqmZhr",
+      "postedAt": 1798212928399,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB54083752",
       "store": "ml",
@@ -435,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98p-lmmic3dlzj0652",
       "link": "https://s.shopee.com.br/8poMOW5F6x",
       "postedAt": 1798071226367
-    },
-    {
-      "id": "ml:MLB60940335",
-      "store": "ml",
-      "title": "Ômega 3 Epa Dha 240 Cápsulas - Dark Lab",
-      "price": 78.9,
-      "originalPrice": 249.9,
-      "discount": 68,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_876329-MLA99502619184_112025-AB.webp",
-      "link": "https://meli.la/2NmpSX3",
-      "postedAt": 1798069403334
     }
   ]
 }
