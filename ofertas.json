@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T00:18:51.444Z",
+  "updatedAt": "2026-12-25T00:58:51.638Z",
   "offers": [
+    {
+      "id": "ml:MLB65952157",
+      "store": "ml",
+      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
+      "price": 1399,
+      "originalPrice": 2538,
+      "discount": 45,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-AB.webp",
+      "link": "https://meli.la/1CMrTub",
+      "postedAt": 1798159466485
+    },
     {
       "id": "amazon:B0DJFRYWK8",
       "store": "amazon",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/310SHfNHMcL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=garimpodeo0b2-20",
       "postedAt": 1798051094441
-    },
-    {
-      "id": "shopee:49368850144",
-      "store": "shopee",
-      "title": "Copo Térmico 473ml GTA VI",
-      "price": 49.95,
-      "originalPrice": 131.45,
-      "discount": 62,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
-      "link": "https://s.shopee.com.br/6L70oDYld0",
-      "postedAt": 1798049264902,
-      "priceFrom": true
     }
   ]
 }
