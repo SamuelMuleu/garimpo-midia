@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T13:38:57.906Z",
+  "updatedAt": "2026-12-25T14:18:58.087Z",
   "offers": [
+    {
+      "id": "shopee:18499853587",
+      "store": "shopee",
+      "title": "Carregador Sem Fio 5000/10000mAh iPhone",
+      "price": 31.86,
+      "originalPrice": 57.93,
+      "discount": 45,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
+      "link": "https://s.shopee.com.br/7VJ0AIhUzz",
+      "postedAt": 1798207438624
+    },
     {
       "id": "ml:MLB80331394",
       "store": "ml",
@@ -435,17 +446,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820me-mrkdjril5ddxaa",
       "link": "https://s.shopee.com.br/4fynEI5nki",
       "postedAt": 1798065735374
-    },
-    {
-      "id": "ml:MLB68213841",
-      "store": "ml",
-      "title": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI - Lilás",
-      "price": 1998,
-      "originalPrice": 3799,
-      "discount": 47,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_953261-MLA114603178675_072026-AB.webp",
-      "link": "https://meli.la/1ttoJpu",
-      "postedAt": 1798063910966
     }
   ]
 }
