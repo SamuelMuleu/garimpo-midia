@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T12:38:57.684Z",
+  "updatedAt": "2026-12-25T13:18:57.854Z",
   "offers": [
+    {
+      "id": "amazon:B0BTQY3GMZ",
+      "store": "amazon",
+      "title": "Ventilador de Coluna Mallory Chronos 140W, Silencioso, Com Controle Remoto, Hélice de 6 pás, Auto Desligamento Programável de até 7 Horas- PR – GR - 220V",
+      "price": 229.9,
+      "originalPrice": 399.99,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/71VRFzPsVIL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BTQY3GMZ?tag=garimpodeo0b2-20",
+      "postedAt": 1798203777791
+    },
     {
       "id": "shopee:58203357350",
       "store": "shopee",
@@ -435,18 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/41pNQGvdmDL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0F8JB3YC2?tag=garimpodeo0b2-20",
       "postedAt": 1798062075150
-    },
-    {
-      "id": "shopee:16530748210",
-      "store": "shopee",
-      "title": "Espelho Redondo Adnet Moderno Lavabo Quarto Sala Banheiro Alça Em Couro 60cm C/ Pino Suporte",
-      "price": 31.9,
-      "originalPrice": 52.3,
-      "discount": 39,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsv53wx62o3d6",
-      "link": "https://s.shopee.com.br/BWNs1Mvsv",
-      "postedAt": 1798060245643,
-      "priceFrom": true
     }
   ]
 }
