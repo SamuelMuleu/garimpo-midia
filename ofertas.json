@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-25T16:38:58.647Z",
+  "updatedAt": "2026-12-25T17:18:58.799Z",
   "offers": [
+    {
+      "id": "shopee:21598313618",
+      "store": "shopee",
+      "title": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
+      "price": 79.9,
+      "originalPrice": 109.45,
+      "discount": 27,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24",
+      "link": "https://s.shopee.com.br/9pguKql2mk",
+      "postedAt": 1798218419326,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB51435621",
       "store": "ml",
@@ -436,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
       "link": "https://s.shopee.com.br/8poN90oqoK",
       "postedAt": 1798111849085
-    },
-    {
-      "id": "ml:MLB1599405",
-      "store": "ml",
-      "title": "Triciclo Drift Elétrico Infantil Bluetooth 100kg + Brinde",
-      "price": 1198,
-      "originalPrice": 2899,
-      "discount": 59,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_844058-MLB122266242062_122026-AB-triciclo-drift-eletrico-infantil-bluetooth-100kg-brinde-rosa.webp",
-      "link": "https://meli.la/33Z2Ces",
-      "postedAt": 1798110031809
     }
   ]
 }
