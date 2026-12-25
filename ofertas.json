@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T21:18:59.750Z",
+  "updatedAt": "2026-12-25T21:58:59.912Z",
   "offers": [
+    {
+      "id": "shopee:58214510741",
+      "store": "shopee",
+      "title": "Conjunto Fitness Feminino Cós Alto Top com Bojo Sem Transparência Academia",
+      "price": 66.9,
+      "originalPrice": 99.85,
+      "discount": 33,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mvxb9el7pb7n04",
+      "link": "https://s.shopee.com.br/70Ml1u8ha7",
+      "postedAt": 1798234891455
+    },
     {
       "id": "ml:MLB80581648",
       "store": "ml",
@@ -436,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
       "link": "https://s.shopee.com.br/gSfQ0JwO1",
       "postedAt": 1798128349552
-    },
-    {
-      "id": "ml:MLB5186467460",
-      "store": "ml",
-      "title": "Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original",
-      "price": 58.48,
-      "originalPrice": 165.05,
-      "discount": 65,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_740481-MLB121578983686_122026-AB-kit-4-cuecas-boxer-mash-poliamida-sem-costura-box-original.webp",
-      "link": "https://meli.la/2kRYmQA",
-      "postedAt": 1798126524020
     }
   ]
 }
