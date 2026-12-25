@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T14:18:58.087Z",
+  "updatedAt": "2026-12-25T14:38:58.170Z",
   "offers": [
+    {
+      "id": "amazon:B0HJ6KZ7WM",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Samsung Windfree AI Pro Ar60H09D1 9000 BTUs Inverter",
+      "price": 2142.9,
+      "originalPrice": 3819,
+      "discount": 44,
+      "image": "https://m.media-amazon.com/images/I/71XpLsM961L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?tag=garimpodeo0b2-20",
+      "postedAt": 1798209271478
+    },
     {
       "id": "shopee:18499853587",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/61WEmg4XpBL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HCWX9FZX?tag=garimpodeo0b2-20",
       "postedAt": 1798067566874
-    },
-    {
-      "id": "shopee:19425514427",
-      "store": "shopee",
-      "title": "Kit Tapete Banheiro 3 Peças Pelo Baixo 100 Algodão Antiderrapante Felpudo",
-      "price": 26.99,
-      "originalPrice": 51.9,
-      "discount": 48,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820me-mrkdjril5ddxaa",
-      "link": "https://s.shopee.com.br/4fynEI5nki",
-      "postedAt": 1798065735374
     }
   ]
 }
