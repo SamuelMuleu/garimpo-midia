@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T00:58:51.638Z",
+  "updatedAt": "2026-12-25T11:18:57.386Z",
   "offers": [
+    {
+      "id": "shopee:19899586753",
+      "store": "shopee",
+      "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+      "price": 59.99,
+      "originalPrice": 199.97,
+      "discount": 70,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+      "link": "https://s.shopee.com.br/7Ag99wvCBy",
+      "postedAt": 1798196427978
+    },
     {
       "id": "ml:MLB65952157",
       "store": "ml",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_833529-MLA99522251584_122025-AB.webp",
       "link": "https://meli.la/1HQCb7s",
       "postedAt": 1798052930115
-    },
-    {
-      "id": "amazon:B07HHSYDH5",
-      "store": "amazon",
-      "title": "Ar Condicionado Portátil Haier 12000 BTUs Frio 110V R32 HMPF-12FC1NBP | HMPF-12FC1NBP",
-      "price": 1846.54,
-      "originalPrice": 2777,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/310SHfNHMcL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B07HHSYDH5?tag=garimpodeo0b2-20",
-      "postedAt": 1798051094441
     }
   ]
 }
