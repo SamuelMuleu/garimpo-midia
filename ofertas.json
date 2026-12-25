@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T16:18:58.563Z",
+  "updatedAt": "2026-12-25T16:38:58.647Z",
   "offers": [
+    {
+      "id": "ml:MLB51435621",
+      "store": "ml",
+      "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+      "price": 491.28,
+      "originalPrice": 899,
+      "discount": 45,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_652104-MLA96195278152_102025-AB.webp",
+      "link": "https://meli.la/2HwpPzj",
+      "postedAt": 1798216593455
+    },
     {
       "id": "amazon:B0HMX2T2L2",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_844058-MLB122266242062_122026-AB-triciclo-drift-eletrico-infantil-bluetooth-100kg-brinde-rosa.webp",
       "link": "https://meli.la/33Z2Ces",
       "postedAt": 1798110031809
-    },
-    {
-      "id": "amazon:B0FR6PC1FB",
-      "store": "amazon",
-      "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "price": 1849.9,
-      "originalPrice": 2699.9,
-      "discount": 31,
-      "image": "https://m.media-amazon.com/images/I/61JwTVae3+L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FR6PC1FB?tag=garimpodeo0b2-20",
-      "postedAt": 1798073055898
     }
   ]
 }
