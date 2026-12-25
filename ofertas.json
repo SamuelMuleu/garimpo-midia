@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T11:38:57.472Z",
+  "updatedAt": "2026-12-25T12:18:57.622Z",
   "offers": [
+    {
+      "id": "ml:MLB74127052",
+      "store": "ml",
+      "title": "Caixa De Som Sabala DR-909200w bluetooth 5.4 39000mah 36H Ipx6 Tws Preto",
+      "price": 1051,
+      "originalPrice": 1999,
+      "discount": 47,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_870749-MLA123693957751_122026-AB.webp",
+      "link": "https://meli.la/2uuoKcQ",
+      "postedAt": 1798200132901
+    },
     {
       "id": "amazon:B0DMXFCF9W",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/81HieNgPHTL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0GWCCBDRR?tag=garimpodeo0b2-20",
       "postedAt": 1798056585924
-    },
-    {
-      "id": "shopee:23597767441",
-      "store": "shopee",
-      "title": "Lavadora De Alta Pressão Vonder C/ Rodas, 1.600 lbf/pol² 1400w Super Potente - Original Vonder",
-      "price": 379.99,
-      "originalPrice": 603.16,
-      "discount": 37,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m86573g91ngx80",
-      "link": "https://s.shopee.com.br/LpnfBvboJ",
-      "postedAt": 1798054754691
     }
   ]
 }
