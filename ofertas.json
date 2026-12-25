@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-25T18:18:59.035Z",
+  "updatedAt": "2026-12-25T18:38:59.089Z",
   "offers": [
+    {
+      "id": "shopee:22293667458",
+      "store": "shopee",
+      "title": "Kit calças jeans masculina skinny com elastano original direto da fabrica NF",
+      "price": 135.99,
+      "originalPrice": 230.49,
+      "discount": 41,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8k6ynton21d33",
+      "link": "https://s.shopee.com.br/5frNRSDmHj",
+      "postedAt": 1798223910252,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB56654849",
       "store": "ml",
@@ -437,17 +449,6 @@
       "link": "https://s.shopee.com.br/6L72APyMsd",
       "postedAt": 1798117368883,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB58590205",
-      "store": "ml",
-      "title": "Smartphone Motorola Edge 60 Neo 5g - 512gb 12gb Ram + 12gb Ram Boost, 50mp Sony Camera Moto Ai E Tela 1.5k Super Hd - Cinza",
-      "price": 2159,
-      "originalPrice": 3999,
-      "discount": 46,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_865556-MLA100068634689_122025-AB.webp",
-      "link": "https://meli.la/2Kbozds",
-      "postedAt": 1798115544384
     }
   ]
 }
