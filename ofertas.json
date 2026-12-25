@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T17:38:58.869Z",
+  "updatedAt": "2026-12-25T18:18:59.035Z",
   "offers": [
+    {
+      "id": "ml:MLB56654849",
+      "store": "ml",
+      "title": "Fritadeira Air Fryer 11 Litros 8 Funções 1800w Philco PAF11B 220v",
+      "price": 296.1,
+      "originalPrice": 530.34,
+      "discount": 44,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_660936-MLA92716452059_092025-AB.webp",
+      "link": "https://meli.la/2PSeV6R",
+      "postedAt": 1798222088647
+    },
     {
       "id": "amazon:B08LBQWQV4",
       "store": "amazon",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_865556-MLA100068634689_122025-AB.webp",
       "link": "https://meli.la/2Kbozds",
       "postedAt": 1798115544384
-    },
-    {
-      "id": "amazon:B0FCYPQ91Q",
-      "store": "amazon",
-      "title": "Smartphone Motorola Moto g86 5G - 256GB 8GB RAM+16GB Ram Boost Tela 1.5K pOLED, 50MP Sony camera OIS Moto AI, videos em 4K, IP68 + IP69 - Vermelho",
-      "price": 1799,
-      "originalPrice": 2499,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/61tDdp-xIYL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FCYPQ91Q?tag=garimpodeo0b2-20",
-      "postedAt": 1798113712116
     }
   ]
 }
