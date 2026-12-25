@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T11:18:57.386Z",
+  "updatedAt": "2026-12-25T11:38:57.472Z",
   "offers": [
+    {
+      "id": "amazon:B0DMXFCF9W",
+      "store": "amazon",
+      "title": "Samsonite Mala de Viagem Fiero 3.0",
+      "price": 498.9,
+      "originalPrice": 1000,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/417ak69+jxL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DMXFCF9W?tag=garimpodeo0b2-20",
+      "postedAt": 1798198260438
+    },
     {
       "id": "shopee:19899586753",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m86573g91ngx80",
       "link": "https://s.shopee.com.br/LpnfBvboJ",
       "postedAt": 1798054754691
-    },
-    {
-      "id": "ml:MLB21961481",
-      "store": "ml",
-      "title": "Ômega 3 Omegafor Plus 240 Cápsulas Óleo de peixe - Vitafor",
-      "price": 221.85,
-      "originalPrice": 416,
-      "discount": 47,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_833529-MLA99522251584_122025-AB.webp",
-      "link": "https://meli.la/1HQCb7s",
-      "postedAt": 1798052930115
     }
   ]
 }
