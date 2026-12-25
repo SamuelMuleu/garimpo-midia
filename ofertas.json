@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T18:38:59.089Z",
+  "updatedAt": "2026-12-25T19:18:59.267Z",
   "offers": [
+    {
+      "id": "amazon:B09B16MNQQ",
+      "store": "amazon",
+      "title": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
+      "price": 99.9,
+      "originalPrice": 134.9,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/61BL5923FGL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09B16MNQQ?tag=garimpodeo0b2-20",
+      "postedAt": 1798225739245
+    },
     {
       "id": "shopee:22293667458",
       "store": "shopee",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/51zRVFcqMLL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FY6X2XXY?tag=garimpodeo0b2-20",
       "postedAt": 1798119198971
-    },
-    {
-      "id": "shopee:20598100036",
-      "store": "shopee",
-      "title": "Copo Caneca Térmica 1200 ML com Canudo Copo Da Virgínia Garrafa de Àgua",
-      "price": 54.9,
-      "originalPrice": 79.57,
-      "discount": 31,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mujbb092sete37",
-      "link": "https://s.shopee.com.br/6L72APyMsd",
-      "postedAt": 1798117368883,
-      "priceFrom": true
     }
   ]
 }
