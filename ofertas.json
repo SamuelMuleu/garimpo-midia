@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T13:18:57.854Z",
+  "updatedAt": "2026-12-25T13:38:57.906Z",
   "offers": [
+    {
+      "id": "ml:MLB80331394",
+      "store": "ml",
+      "title": "Ar Condicionado Portátil 3 em 1 com Controle Remoto 9000BTU Branco - Kian",
+      "price": 2107,
+      "originalPrice": 3799,
+      "discount": 45,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_980362-MLA119038603021_102026-AB.webp",
+      "link": "https://meli.la/17mwgA5",
+      "postedAt": 1798205612224
+    },
     {
       "id": "amazon:B0BTQY3GMZ",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_953261-MLA114603178675_072026-AB.webp",
       "link": "https://meli.la/1ttoJpu",
       "postedAt": 1798063910966
-    },
-    {
-      "id": "amazon:B0F8JB3YC2",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Philco Hi Wall Eco Inverter 30.000 BTU/h Frio Monofásico Branco PAC30FC 220V",
-      "price": 4046.97,
-      "originalPrice": 6149,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/41pNQGvdmDL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0F8JB3YC2?tag=garimpodeo0b2-20",
-      "postedAt": 1798062075150
     }
   ]
 }
