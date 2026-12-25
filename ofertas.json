@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T12:18:57.622Z",
+  "updatedAt": "2026-12-25T12:38:57.684Z",
   "offers": [
+    {
+      "id": "shopee:58203357350",
+      "store": "shopee",
+      "title": "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB",
+      "price": 20.98,
+      "originalPrice": 49.95,
+      "discount": 58,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mnqfxvmmdwjo82",
+      "link": "https://s.shopee.com.br/60UCNXnD2o",
+      "postedAt": 1798201947672
+    },
     {
       "id": "ml:MLB74127052",
       "store": "ml",
@@ -436,17 +447,6 @@
       "link": "https://s.shopee.com.br/BWNs1Mvsv",
       "postedAt": 1798060245643,
       "priceFrom": true
-    },
-    {
-      "id": "amazon:B0GWCCBDRR",
-      "store": "amazon",
-      "title": "Marvel's Wolverine - PlayStation 5",
-      "price": 176.35,
-      "originalPrice": 399.9,
-      "discount": 56,
-      "image": "https://m.media-amazon.com/images/I/81HieNgPHTL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0GWCCBDRR?tag=garimpodeo0b2-20",
-      "postedAt": 1798056585924
     }
   ]
 }
