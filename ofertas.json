@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T22:59:00.211Z",
+  "updatedAt": "2026-12-25T23:19:00.319Z",
   "offers": [
+    {
+      "id": "shopee:20297921812",
+      "store": "shopee",
+      "title": "{ORIGINAL} KIT Carregador Cabo E Fonte Tipo C Lightning XR,11,12,13,14 LACRADO lehmox",
+      "price": 59.98,
+      "originalPrice": 78.92,
+      "discount": 24,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820li-mvbxuesz3s3k30",
+      "link": "https://s.shopee.com.br/3qPjG5Kl0B",
+      "postedAt": 1798240380294
+    },
     {
       "id": "ml:MLB63335606",
       "store": "ml",
@@ -436,17 +447,6 @@
       "link": "https://s.shopee.com.br/6fjsZ1x6Cr",
       "postedAt": 1798133840509,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB15307381",
-      "store": "ml",
-      "title": "Circulador de Ar Britânia C50 Oscillation 200W Cor Prata 3 Pás",
-      "price": 370.19,
-      "originalPrice": 699,
-      "discount": 47,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_753777-MLA84836068465_052025-AB.webp",
-      "link": "https://meli.la/2Q4FmXn",
-      "postedAt": 1798132017767
     }
   ]
 }
