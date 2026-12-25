@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T14:38:58.170Z",
+  "updatedAt": "2026-12-25T15:18:58.309Z",
   "offers": [
+    {
+      "id": "ml:MLB54083752",
+      "store": "ml",
+      "title": "Piscina Estrutural Mor Estampada 5200 L",
+      "price": 651.93,
+      "originalPrice": 1499,
+      "discount": 57,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_786651-MLA92638699171_092025-AB.webp",
+      "link": "https://meli.la/2v8x5B5",
+      "postedAt": 1798211107362
+    },
     {
       "id": "amazon:B0HJ6KZ7WM",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_876329-MLA99502619184_112025-AB.webp",
       "link": "https://meli.la/2NmpSX3",
       "postedAt": 1798069403334
-    },
-    {
-      "id": "amazon:B0HCWX9FZX",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
-      "price": 1384.28,
-      "originalPrice": 2166,
-      "discount": 36,
-      "image": "https://m.media-amazon.com/images/I/61WEmg4XpBL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HCWX9FZX?tag=garimpodeo0b2-20",
-      "postedAt": 1798067566874
     }
   ]
 }
