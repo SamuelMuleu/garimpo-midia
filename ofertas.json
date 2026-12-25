@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T22:18:59.996Z",
+  "updatedAt": "2026-12-25T22:59:00.211Z",
   "offers": [
+    {
+      "id": "ml:MLB63335606",
+      "store": "ml",
+      "title": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
+      "price": 1059,
+      "originalPrice": 1855,
+      "discount": 43,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_864503-MLA118251143201_092026-AB.webp",
+      "link": "https://meli.la/2BmuHsB",
+      "postedAt": 1798238555137
+    },
     {
       "id": "amazon:B0BZZJWGPQ",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_753777-MLA84836068465_052025-AB.webp",
       "link": "https://meli.la/2Q4FmXn",
       "postedAt": 1798132017767
-    },
-    {
-      "id": "amazon:B0HFT2DNZL",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Hi-efficiency Hisense 24000 Btus Frio As-24tw2rbwhb01 Inverter Wi-fi 220v",
-      "price": 3527.88,
-      "originalPrice": 4554.44,
-      "discount": 23,
-      "image": "https://m.media-amazon.com/images/I/71yEg0FS7ZL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HFT2DNZL?tag=garimpodeo0b2-20",
-      "postedAt": 1798130179690
     }
   ]
 }
