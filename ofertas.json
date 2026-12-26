@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T20:59:05.927Z",
+  "updatedAt": "2026-12-26T21:19:05.974Z",
   "offers": [
+    {
+      "id": "ml:MLB24591748",
+      "store": "ml",
+      "title": "Sofirn SP35T 3800 lm 280 m Cor Preto 6000 K luz",
+      "price": 174.99,
+      "originalPrice": 339,
+      "discount": 48,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_618675-MLA113240189753_062026-AB.webp",
+      "link": "https://meli.la/2uP8JhE",
+      "postedAt": 1798319410459
+    },
     {
       "id": "amazon:B07L4VJV1G",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "link": "https://s.shopee.com.br/6AncZqmZhr",
       "postedAt": 1798212928399,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB54083752",
-      "store": "ml",
-      "title": "Piscina Estrutural Mor Estampada 5200 L",
-      "price": 651.93,
-      "originalPrice": 1499,
-      "discount": 57,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_786651-MLA92638699171_092025-AB.webp",
-      "link": "https://meli.la/2v8x5B5",
-      "postedAt": 1798211107362
     }
   ]
 }
