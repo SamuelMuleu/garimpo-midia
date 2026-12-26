@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T13:39:04.194Z",
+  "updatedAt": "2026-12-26T14:19:04.326Z",
   "offers": [
+    {
+      "id": "ml:MLB22569962",
+      "store": "ml",
+      "title": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
+      "price": 194.92,
+      "originalPrice": 339.9,
+      "discount": 43,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_990761-MLA99963806517_112025-AB.webp",
+      "link": "https://meli.la/2nTNTyt",
+      "postedAt": 1798293788759
+    },
     {
       "id": "amazon:B008S5ICJ0",
       "store": "amazon",
@@ -432,18 +443,6 @@
       "image": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=garimpodeo0b2-20",
       "postedAt": 1798152141067
-    },
-    {
-      "id": "shopee:58216601427",
-      "store": "shopee",
-      "title": "Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora",
-      "price": 27.99,
-      "originalPrice": 79.97,
-      "discount": 65,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe",
-      "link": "https://s.shopee.com.br/8fUwwhpU9J",
-      "postedAt": 1798150310982,
-      "priceFrom": true
     }
   ]
 }
