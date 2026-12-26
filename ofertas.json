@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T00:19:00.569Z",
+  "updatedAt": "2026-12-26T00:59:00.729Z",
   "offers": [
+    {
+      "id": "shopee:58206143243",
+      "store": "shopee",
+      "title": "Garrafa 1200ml Térmica Estampa Floral Capinha Silicone Na Base + Tampa Para Canudo",
+      "price": 46.99,
+      "originalPrice": 79.64,
+      "discount": 41,
+      "image": "https://cf.shopee.com.br/file/br-11134201-820la-mqyn4d7l95ac0a",
+      "link": "https://s.shopee.com.br/3VmsrTM1g5",
+      "postedAt": 1798245872195
+    },
     {
       "id": "ml:MLB59660744",
       "store": "ml",
@@ -435,17 +446,6 @@
       "link": "https://s.shopee.com.br/8Ks6Y5qkpL",
       "postedAt": 1798139330268,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB28065890",
-      "store": "ml",
-      "title": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
-      "price": 3199,
-      "originalPrice": 5899,
-      "discount": 46,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_993199-MLA99451678190_112025-AB.webp",
-      "link": "https://meli.la/214B5p2",
-      "postedAt": 1798137505138
     }
   ]
 }
