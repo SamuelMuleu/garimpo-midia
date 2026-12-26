@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T18:19:05.283Z",
+  "updatedAt": "2026-12-26T18:39:05.331Z",
   "offers": [
+    {
+      "id": "shopee:23996045145",
+      "store": "shopee",
+      "title": "2 Spray Pulverizador Vidro Borrifador Azeite Vinagreessenciais De Cozinha Promoções",
+      "price": 17.99,
+      "originalPrice": 35.98,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259n-mx0j9a1ukkr6c3",
+      "link": "https://s.shopee.com.br/4qIGRvGwyT",
+      "postedAt": 1798310255333
+    },
     {
       "id": "ml:MLB4689433023",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/71VRFzPsVIL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BTQY3GMZ?tag=garimpodeo0b2-20",
       "postedAt": 1798203777791
-    },
-    {
-      "id": "shopee:58203357350",
-      "store": "shopee",
-      "title": "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB",
-      "price": 20.98,
-      "originalPrice": 49.95,
-      "discount": 58,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mnqfxvmmdwjo82",
-      "link": "https://s.shopee.com.br/60UCNXnD2o",
-      "postedAt": 1798201947672
     }
   ]
 }
