@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T22:59:31.011Z",
+  "updatedAt": "2026-12-26T23:19:31.084Z",
   "offers": [
+    {
+      "id": "amazon:B0HJTHSTWH",
+      "store": "amazon",
+      "title": "Máquina de Lavar Colormaq 13kg com Turbo Lavagem e 16 Programas Branca Lca13abranac 127v",
+      "price": 1316.47,
+      "originalPrice": 2199,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/41W+6ympVgL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HJTHSTWH?tag=garimpodeo0b2-20",
+      "postedAt": 1798326721080
+    },
     {
       "id": "shopee:48865600019",
       "store": "shopee",
@@ -433,18 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/81P0r5+MpdL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B08LBQWQV4?tag=garimpodeo0b2-20",
       "postedAt": 1798220251676
-    },
-    {
-      "id": "shopee:21598313618",
-      "store": "shopee",
-      "title": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
-      "price": 79.9,
-      "originalPrice": 109.45,
-      "discount": 27,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24",
-      "link": "https://s.shopee.com.br/9pguKql2mk",
-      "postedAt": 1798218419326,
-      "priceFrom": true
     }
   ]
 }
