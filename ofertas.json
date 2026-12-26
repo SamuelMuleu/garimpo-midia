@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T18:39:05.331Z",
+  "updatedAt": "2026-12-26T19:19:05.518Z",
   "offers": [
+    {
+      "id": "amazon:B0GY4H64Y1",
+      "store": "amazon",
+      "title": "DREAME H60 GT Aspirador Vertical Sem Fio Seco e Úmido, 21kPa, Reclinável 180°, TangleCut Antienrosco, Borda Dupla, Autolimpeza com Lavagem e Secagem a 90°C, Água Fresca Contínua, 35 min, 127V",
+      "price": 2474,
+      "originalPrice": 3299,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/61xF9EnxyoL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0GY4H64Y1?tag=garimpodeo0b2-20",
+      "postedAt": 1798312088198
+    },
     {
       "id": "shopee:23996045145",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_980362-MLA119038603021_102026-AB.webp",
       "link": "https://meli.la/17mwgA5",
       "postedAt": 1798205612224
-    },
-    {
-      "id": "amazon:B0BTQY3GMZ",
-      "store": "amazon",
-      "title": "Ventilador de Coluna Mallory Chronos 140W, Silencioso, Com Controle Remoto, Hélice de 6 pás, Auto Desligamento Programável de até 7 Horas- PR – GR - 220V",
-      "price": 229.9,
-      "originalPrice": 399.99,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/71VRFzPsVIL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0BTQY3GMZ?tag=garimpodeo0b2-20",
-      "postedAt": 1798203777791
     }
   ]
 }
