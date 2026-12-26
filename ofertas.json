@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T16:19:04.818Z",
+  "updatedAt": "2026-12-26T16:39:04.886Z",
   "offers": [
+    {
+      "id": "ml:MLB53658747",
+      "store": "ml",
+      "title": "Caixa de som bluetooth 5.4 sabala 200w 36H Portátil app eq ipx6 tws Potente DR-909 39000mAh Hifi EQ Estéreo 35hz - 20khz cor preto",
+      "price": 1051,
+      "originalPrice": 1995,
+      "discount": 47,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_677836-MLA121982996719_112026-AB.webp",
+      "link": "https://meli.la/2pspjcP",
+      "postedAt": 1798302939736
+    },
     {
       "id": "amazon:B096KDKNNQ",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
       "link": "https://s.shopee.com.br/7Ag99wvCBy",
       "postedAt": 1798196427978
-    },
-    {
-      "id": "ml:MLB65952157",
-      "store": "ml",
-      "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto",
-      "price": 1399,
-      "originalPrice": 2538,
-      "discount": 45,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-AB.webp",
-      "link": "https://meli.la/1CMrTub",
-      "postedAt": 1798159466485
     }
   ]
 }
