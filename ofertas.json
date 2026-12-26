@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T15:39:04.658Z",
+  "updatedAt": "2026-12-26T16:19:04.818Z",
   "offers": [
+    {
+      "id": "amazon:B096KDKNNQ",
+      "store": "amazon",
+      "title": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Sem fragrâncias, corantes e conservantes",
+      "price": 37.49,
+      "originalPrice": 55.97,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/713euw7uVZL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B096KDKNNQ?tag=garimpodeo0b2-20",
+      "postedAt": 1798301106627
+    },
     {
       "id": "ml:MLB60416809",
       "store": "ml",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_944288-MLA116511342948_092026-AB.webp",
       "link": "https://meli.la/1CMrTub",
       "postedAt": 1798159466485
-    },
-    {
-      "id": "amazon:B0DJFRYWK8",
-      "store": "amazon",
-      "title": "Apple iPhone 16 (128 GB) – Ultramarino",
-      "price": 4883.77,
-      "originalPrice": 6799,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/71Q3GA4-J9L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DJFRYWK8?tag=garimpodeo0b2-20",
-      "postedAt": 1798157634115
     }
   ]
 }
