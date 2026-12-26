@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-26T22:19:30.858Z",
+  "updatedAt": "2026-12-26T22:59:31.011Z",
   "offers": [
+    {
+      "id": "shopee:48865600019",
+      "store": "shopee",
+      "title": "Caixa Caixinha De Som Bluetooth Pendrive Fm Sd Portátil 50w Preto Ipx4",
+      "price": 59.9,
+      "originalPrice": 89.4,
+      "discount": 33,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mrkjuicep53b42",
+      "link": "https://s.shopee.com.br/BWSgjq0QL",
+      "postedAt": 1798324890920,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB31541424",
       "store": "ml",
@@ -433,17 +445,6 @@
       "link": "https://s.shopee.com.br/9pguKql2mk",
       "postedAt": 1798218419326,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB51435621",
-      "store": "ml",
-      "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-      "price": 491.28,
-      "originalPrice": 899,
-      "discount": 45,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_652104-MLA96195278152_102025-AB.webp",
-      "link": "https://meli.la/2HwpPzj",
-      "postedAt": 1798216593455
     }
   ]
 }
