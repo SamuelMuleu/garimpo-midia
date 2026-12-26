@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T21:59:30.778Z",
+  "updatedAt": "2026-12-26T22:19:30.858Z",
   "offers": [
+    {
+      "id": "ml:MLB31541424",
+      "store": "ml",
+      "title": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full Lamination - Preto",
+      "price": 873,
+      "originalPrice": 1475,
+      "discount": 41,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_748310-MLA119940540003_102026-AB.webp",
+      "link": "https://meli.la/2yfVAWG",
+      "postedAt": 1798323071037
+    },
     {
       "id": "amazon:B07D38HKCS",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_652104-MLA96195278152_102025-AB.webp",
       "link": "https://meli.la/2HwpPzj",
       "postedAt": 1798216593455
-    },
-    {
-      "id": "amazon:B0HMX2T2L2",
-      "store": "amazon",
-      "title": "Haier - Geladeira French Door 630L AI Cooling Inox 127V | HFD650A 127V",
-      "price": 5856.08,
-      "originalPrice": 9709,
-      "discount": 40,
-      "image": "https://m.media-amazon.com/images/I/51RXu0yZzKL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HMX2T2L2?tag=garimpodeo0b2-20",
-      "postedAt": 1798214758494
     }
   ]
 }
