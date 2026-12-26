@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T23:59:00.476Z",
+  "updatedAt": "2026-12-26T00:19:00.569Z",
   "offers": [
+    {
+      "id": "ml:MLB59660744",
+      "store": "ml",
+      "title": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
+      "price": 208.9,
+      "originalPrice": 365.99,
+      "discount": 43,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784663-MLA117801956087_092026-AB.webp",
+      "link": "https://meli.la/1Z5tJYm",
+      "postedAt": 1798244055093
+    },
     {
       "id": "amazon:B0DRPMCBTD",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_993199-MLA99451678190_112025-AB.webp",
       "link": "https://meli.la/214B5p2",
       "postedAt": 1798137505138
-    },
-    {
-      "id": "amazon:B0F8C48153",
-      "store": "amazon",
-      "title": "MONDIAL, Ventilador de Mesa 30cm Super Power II,127V - NVSP-30-B2",
-      "price": 114,
-      "originalPrice": 159.9,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/61ERQnMjzeL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0F8C48153?tag=garimpodeo0b2-20",
-      "postedAt": 1798135674181
     }
   ]
 }
