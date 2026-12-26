@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-26T14:19:04.326Z",
+  "updatedAt": "2026-12-26T14:39:04.421Z",
   "offers": [
+    {
+      "id": "shopee:20897680699",
+      "store": "shopee",
+      "title": "46 Peças Verde Kit Chaves Jogo Catraca Reversível Soquetes Maleta Promoção",
+      "price": 29.9,
+      "originalPrice": 72.93,
+      "discount": 59,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257y-muvlboenobnrb3",
+      "link": "https://s.shopee.com.br/4VfQ3JIDeN",
+      "postedAt": 1798295614404,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB22569962",
       "store": "ml",
@@ -432,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_701453-MLA115696737028_092026-AB.webp",
       "link": "https://meli.la/1jL45Xp",
       "postedAt": 1798153984823
-    },
-    {
-      "id": "amazon:B0FY6Y9WZT",
-      "store": "amazon",
-      "title": "Controle sem fio PlayStation DualSense™ – Midnight Black",
-      "price": 388.68,
-      "originalPrice": 499.9,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=garimpodeo0b2-20",
-      "postedAt": 1798152141067
     }
   ]
 }
