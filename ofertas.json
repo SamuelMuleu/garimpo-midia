@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T14:39:04.421Z",
+  "updatedAt": "2026-12-26T15:19:04.574Z",
   "offers": [
+    {
+      "id": "amazon:B07FGYQCKM",
+      "store": "amazon",
+      "title": "Secante para Lava-Louças Finish, 250ml",
+      "price": 28.79,
+      "originalPrice": 59.42,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/71isXr-TNuL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=garimpodeo0b2-20",
+      "postedAt": 1798297448282
+    },
     {
       "id": "shopee:20897680699",
       "store": "shopee",
@@ -433,17 +444,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-may7srwp8l8v25",
       "link": "https://s.shopee.com.br/8VBWkOq7UM",
       "postedAt": 1798155801923
-    },
-    {
-      "id": "ml:MLB78889321",
-      "store": "ml",
-      "title": "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7\" 120Hz, NFC - Azul Nautico",
-      "price": 989.1,
-      "originalPrice": 2399,
-      "discount": 59,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_701453-MLA115696737028_092026-AB.webp",
-      "link": "https://meli.la/1jL45Xp",
-      "postedAt": 1798153984823
     }
   ]
 }
