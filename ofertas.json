@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T17:19:05.042Z",
+  "updatedAt": "2026-12-26T17:39:05.105Z",
   "offers": [
+    {
+      "id": "amazon:B0HGMW3GCK",
+      "store": "amazon",
+      "title": "Haier Ar Condicionado Portátil 12.000 BTU/h Frio Gás R32 Desumidificação 3 Velocidades Controle Remoto HMPF-12FC1NBP Branco 127V",
+      "price": 1790.33,
+      "originalPrice": 2301,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/41cCOxNDd3L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HGMW3GCK?tag=garimpodeo0b2-20",
+      "postedAt": 1798306595106
+    },
     {
       "id": "shopee:23297493497",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_870749-MLA123693957751_122026-AB.webp",
       "link": "https://meli.la/2uuoKcQ",
       "postedAt": 1798200132901
-    },
-    {
-      "id": "amazon:B0DMXFCF9W",
-      "store": "amazon",
-      "title": "Samsonite Mala de Viagem Fiero 3.0",
-      "price": 498.9,
-      "originalPrice": 1000,
-      "discount": 50,
-      "image": "https://m.media-amazon.com/images/I/417ak69+jxL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DMXFCF9W?tag=garimpodeo0b2-20",
-      "postedAt": 1798198260438
     }
   ]
 }
