@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T20:19:05.751Z",
+  "updatedAt": "2026-12-26T20:59:05.927Z",
   "offers": [
+    {
+      "id": "amazon:B07L4VJV1G",
+      "store": "amazon",
+      "title": "Britânia Bebedouro, Acqua, Preto, Bivolt, Estilo moderno e elegante Plástico",
+      "price": 290.25,
+      "originalPrice": 371.9,
+      "discount": 22,
+      "image": "https://m.media-amazon.com/images/I/51eCGAT1e6L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07L4VJV1G?tag=garimpodeo0b2-20",
+      "postedAt": 1798317575846
+    },
     {
       "id": "shopee:22194468461",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_786651-MLA92638699171_092025-AB.webp",
       "link": "https://meli.la/2v8x5B5",
       "postedAt": 1798211107362
-    },
-    {
-      "id": "amazon:B0HJ6KZ7WM",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Samsung Windfree AI Pro Ar60H09D1 9000 BTUs Inverter",
-      "price": 2142.9,
-      "originalPrice": 3819,
-      "discount": 44,
-      "image": "https://m.media-amazon.com/images/I/71XpLsM961L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?tag=garimpodeo0b2-20",
-      "postedAt": 1798209271478
     }
   ]
 }
