@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T13:19:04.083Z",
+  "updatedAt": "2026-12-26T13:39:04.194Z",
   "offers": [
+    {
+      "id": "amazon:B008S5ICJ0",
+      "store": "amazon",
+      "title": "Lacta Sonho de Valsa - Wafer Recheado Sabor Chocolate Pacote 1kg",
+      "price": 65.69,
+      "originalPrice": 94.5,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/71VrdcxqTXL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B008S5ICJ0?tag=garimpodeo0b2-20",
+      "postedAt": 1798291954173
+    },
     {
       "id": "shopee:22094301885",
       "store": "shopee",
@@ -433,17 +444,6 @@
       "link": "https://s.shopee.com.br/8fUwwhpU9J",
       "postedAt": 1798150310982,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB1027172673",
-      "store": "ml",
-      "title": "Apple iPhone 15 (256 GB) - Azul - Distribuidor Autorizado",
-      "price": 4220,
-      "originalPrice": 8095,
-      "discount": 48,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_972898-MLA95936460027_102025-AB.webp",
-      "link": "https://meli.la/1Cy1Tgi",
-      "postedAt": 1798148485164
     }
   ]
 }
