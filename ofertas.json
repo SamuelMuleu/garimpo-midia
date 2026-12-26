@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T19:39:05.582Z",
+  "updatedAt": "2026-12-26T20:19:05.751Z",
   "offers": [
+    {
+      "id": "shopee:22194468461",
+      "store": "shopee",
+      "title": "jogo de 15 potes herméticos acrílico 4GRANDES 8MÉDIOS e 3PEQUENOS",
+      "price": 160.93,
+      "originalPrice": 229.9,
+      "discount": 30,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf5mmi1k1n9g03",
+      "link": "https://s.shopee.com.br/2LavTKQT2k",
+      "postedAt": 1798315746434
+    },
     {
       "id": "ml:MLB67530059",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/71XpLsM961L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HJ6KZ7WM?tag=garimpodeo0b2-20",
       "postedAt": 1798209271478
-    },
-    {
-      "id": "shopee:18499853587",
-      "store": "shopee",
-      "title": "Carregador Sem Fio 5000/10000mAh iPhone",
-      "price": 31.86,
-      "originalPrice": 57.93,
-      "discount": 45,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
-      "link": "https://s.shopee.com.br/7VJ0AIhUzz",
-      "postedAt": 1798207438624
     }
   ]
 }
