@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T11:39:03.708Z",
+  "updatedAt": "2026-12-26T12:19:03.858Z",
   "offers": [
+    {
+      "id": "amazon:B08WKMBDN9",
+      "store": "amazon",
+      "title": "Cartucho HP 667XL Preto Original (3YM81AB) Para HP Deskjet 2376, 2776, 6476, 5076, 52765076, Impressora HP 5276",
+      "price": 128,
+      "originalPrice": 209.9,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/71MA8D+grtL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B08WKMBDN9?tag=garimpodeo0b2-20",
+      "postedAt": 1798286465430
+    },
     {
       "id": "ml:MLB54014512",
       "store": "ml",
@@ -434,17 +445,6 @@
       "link": "https://s.shopee.com.br/1qedDJnptu",
       "postedAt": 1798144821464,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB79106111",
-      "store": "ml",
-      "title": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8572 com 2 Baterias",
-      "price": 67.12,
-      "originalPrice": 159.9,
-      "discount": 58,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871828-MLA116834063374_092026-AB.webp",
-      "link": "https://meli.la/1aBVupZ",
-      "postedAt": 1798142998313
     }
   ]
 }
