@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T11:19:03.631Z",
+  "updatedAt": "2026-12-26T11:39:03.708Z",
   "offers": [
+    {
+      "id": "ml:MLB54014512",
+      "store": "ml",
+      "title": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+      "price": 246.9,
+      "originalPrice": 499.9,
+      "discount": 51,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_947612-MLA99369632726_112025-AB.webp",
+      "link": "https://meli.la/1iNNVBb",
+      "postedAt": 1798284641720
+    },
     {
       "id": "amazon:B08FXYKYLW",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_871828-MLA116834063374_092026-AB.webp",
       "link": "https://meli.la/1aBVupZ",
       "postedAt": 1798142998313
-    },
-    {
-      "id": "amazon:B0BT524YQB",
-      "store": "amazon",
-      "title": "WAP Ventilador de Torre Air Silence, 4 Velocidades, Timer 15h, 127V | 4 níveis de velocidade, timer de até 15h",
-      "price": 439.9,
-      "originalPrice": 599.9,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/61+rCTOwewL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0BT524YQB?tag=garimpodeo0b2-20",
-      "postedAt": 1798141160378
     }
   ]
 }
