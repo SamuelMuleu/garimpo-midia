@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T12:39:03.956Z",
+  "updatedAt": "2026-12-26T13:19:04.083Z",
   "offers": [
+    {
+      "id": "shopee:22094301885",
+      "store": "shopee",
+      "title": "Macaquinho Fitness Alcinha Costas Abertas Zero Transparencia",
+      "price": 29.99,
+      "originalPrice": 230.69,
+      "discount": 87,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mmj2atq4ltdz52",
+      "link": "https://s.shopee.com.br/7KzbQW7QuD",
+      "postedAt": 1798290124054
+    },
     {
       "id": "ml:MLB7032649362",
       "store": "ml",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_972898-MLA95936460027_102025-AB.webp",
       "link": "https://meli.la/1Cy1Tgi",
       "postedAt": 1798148485164
-    },
-    {
-      "id": "amazon:B0HPR9J2RD",
-      "store": "amazon",
-      "title": "Acer Notebook Gamer Nitro V16 Core 7 240H RTX 5060 16GB SSD 512GB | Tela 16 pol WUXGA IPS 165Hz, GPU 8GB GDDR7, Wi-Fi 6, Thunderbolt 4, Linux, Preto, ANV16-I31-791T",
-      "price": 8299,
-      "originalPrice": 10999,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/51B0zB2pkrL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=garimpodeo0b2-20",
-      "postedAt": 1798146653230
     }
   ]
 }
