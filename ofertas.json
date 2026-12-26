@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-26T16:39:04.886Z",
+  "updatedAt": "2026-12-26T17:19:05.042Z",
   "offers": [
+    {
+      "id": "shopee:23297493497",
+      "store": "shopee",
+      "title": "Branco/Azul/Rosa/Roxo/Verde Bomba Elétrica Filtro 20L Para Galão De Água Bebedor Eletrico De Agua Com Carregamento Usb",
+      "price": 19.59,
+      "originalPrice": 39.98,
+      "discount": 51,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825bc-mx1wl875lxy565",
+      "link": "https://s.shopee.com.br/6q3Kpb9Kv2",
+      "postedAt": 1798304764991,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB53658747",
       "store": "ml",
@@ -433,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/417ak69+jxL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DMXFCF9W?tag=garimpodeo0b2-20",
       "postedAt": 1798198260438
-    },
-    {
-      "id": "shopee:19899586753",
-      "store": "shopee",
-      "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
-      "price": 59.99,
-      "originalPrice": 199.97,
-      "discount": 70,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
-      "link": "https://s.shopee.com.br/7Ag99wvCBy",
-      "postedAt": 1798196427978
     }
   ]
 }
