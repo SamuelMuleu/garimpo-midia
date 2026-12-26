@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T15:19:04.574Z",
+  "updatedAt": "2026-12-26T15:39:04.658Z",
   "offers": [
+    {
+      "id": "ml:MLB60416809",
+      "store": "ml",
+      "title": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
+      "price": 28.11,
+      "originalPrice": 59.9,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_820427-MLA124290231767_122026-AB.webp",
+      "link": "https://meli.la/2XrHC1B",
+      "postedAt": 1798299287756
+    },
     {
       "id": "amazon:B07FGYQCKM",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/71Q3GA4-J9L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DJFRYWK8?tag=garimpodeo0b2-20",
       "postedAt": 1798157634115
-    },
-    {
-      "id": "shopee:22598557664",
-      "store": "shopee",
-      "title": "Motocicleta Sem Fio Bluetooth 5.3 Fone de Ouvido Capacete Kit de Chamadas Mãos Livres À Prova D'Água",
-      "price": 35.54,
-      "originalPrice": 148.08,
-      "discount": 76,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-may7srwp8l8v25",
-      "link": "https://s.shopee.com.br/8VBWkOq7UM",
-      "postedAt": 1798155801923
     }
   ]
 }
