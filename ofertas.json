@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T19:19:05.518Z",
+  "updatedAt": "2026-12-26T19:39:05.582Z",
   "offers": [
+    {
+      "id": "ml:MLB67530059",
+      "store": "ml",
+      "title": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 45 Litros Climatizador Evaporativo Silencioso E Econômico Para Ambientes 127v Branco/cinza - Softinox",
+      "price": 1115,
+      "originalPrice": 2500,
+      "discount": 55,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_989452-MLA112545096292_062026-AB.webp",
+      "link": "https://meli.la/1d1ABvA",
+      "postedAt": 1798313923077
+    },
     {
       "id": "amazon:B0GY4H64Y1",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308",
       "link": "https://s.shopee.com.br/7VJ0AIhUzz",
       "postedAt": 1798207438624
-    },
-    {
-      "id": "ml:MLB80331394",
-      "store": "ml",
-      "title": "Ar Condicionado Portátil 3 em 1 com Controle Remoto 9000BTU Branco - Kian",
-      "price": 2107,
-      "originalPrice": 3799,
-      "discount": 45,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_980362-MLA119038603021_102026-AB.webp",
-      "link": "https://meli.la/17mwgA5",
-      "postedAt": 1798205612224
     }
   ]
 }
