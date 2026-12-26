@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T17:39:05.105Z",
+  "updatedAt": "2026-12-26T18:19:05.283Z",
   "offers": [
+    {
+      "id": "ml:MLB4689433023",
+      "store": "ml",
+      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+      "price": 58.53,
+      "originalPrice": 99.99,
+      "discount": 41,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
+      "link": "https://meli.la/1VZ3BJa",
+      "postedAt": 1798308429504
+    },
     {
       "id": "amazon:B0HGMW3GCK",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mnqfxvmmdwjo82",
       "link": "https://s.shopee.com.br/60UCNXnD2o",
       "postedAt": 1798201947672
-    },
-    {
-      "id": "ml:MLB74127052",
-      "store": "ml",
-      "title": "Caixa De Som Sabala DR-909200w bluetooth 5.4 39000mah 36H Ipx6 Tws Preto",
-      "price": 1051,
-      "originalPrice": 1999,
-      "discount": 47,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_870749-MLA123693957751_122026-AB.webp",
-      "link": "https://meli.la/2uuoKcQ",
-      "postedAt": 1798200132901
     }
   ]
 }
