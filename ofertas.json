@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T00:59:00.729Z",
+  "updatedAt": "2026-12-26T11:19:03.631Z",
   "offers": [
+    {
+      "id": "amazon:B08FXYKYLW",
+      "store": "amazon",
+      "title": "WAP Umidificador de Ar AIR FLOW com Luminária e Difusor de Aromas, 4 Litros, Autonomia de até 12 horas, 20W Bivolt",
+      "price": 129.9,
+      "originalPrice": 229.9,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/71a+5LPb9EL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B08FXYKYLW?tag=garimpodeo0b2-20",
+      "postedAt": 1798282807774
+    },
     {
       "id": "shopee:58206143243",
       "store": "shopee",
@@ -434,18 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/61+rCTOwewL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BT524YQB?tag=garimpodeo0b2-20",
       "postedAt": 1798141160378
-    },
-    {
-      "id": "shopee:58251614409",
-      "store": "shopee",
-      "title": "ROMANTIC CROWN Copo Térmico Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável À prova de vazamentos",
-      "price": 39.99,
-      "originalPrice": 79.98,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l7-msdnnzmmtpfp25",
-      "link": "https://s.shopee.com.br/8Ks6Y5qkpL",
-      "postedAt": 1798139330268,
-      "priceFrom": true
     }
   ]
 }
