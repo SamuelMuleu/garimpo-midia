@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T12:19:03.858Z",
+  "updatedAt": "2026-12-26T12:39:03.956Z",
   "offers": [
+    {
+      "id": "ml:MLB7032649362",
+      "store": "ml",
+      "title": "Ventilador De Teto 42 Luz Led Controle Remoto 6 Velocidades",
+      "price": 216.19,
+      "originalPrice": 398,
+      "discount": 46,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_919212-MLB117999423311_092026-AB-ventilador-de-teto-42-luz-led-controle-remoto-6-velocidades.webp",
+      "link": "https://meli.la/2PkZ6i4",
+      "postedAt": 1798288298248
+    },
     {
       "id": "amazon:B08WKMBDN9",
       "store": "amazon",
@@ -433,18 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/51B0zB2pkrL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HPR9J2RD?tag=garimpodeo0b2-20",
       "postedAt": 1798146653230
-    },
-    {
-      "id": "shopee:45963749827",
-      "store": "shopee",
-      "title": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "price": 39.99,
-      "originalPrice": 79.98,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-      "link": "https://s.shopee.com.br/1qedDJnptu",
-      "postedAt": 1798144821464,
-      "priceFrom": true
     }
   ]
 }
