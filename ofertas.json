@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T19:19:36.486Z",
+  "updatedAt": "2026-12-27T19:39:36.569Z",
   "offers": [
+    {
+      "id": "ml:MLB37700507",
+      "store": "ml",
+      "title": "Liquidificador Pratic Turbo, Mondial, 550W - L-98-B",
+      "price": 85.54,
+      "originalPrice": 154.9,
+      "discount": 45,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_929681-MLA99450771766_112025-AB.webp",
+      "link": "https://meli.la/1Nbo8Wp",
+      "postedAt": 1798400321381
+    },
     {
       "id": "amazon:B0050J4DOU",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_990761-MLA99963806517_112025-AB.webp",
       "link": "https://meli.la/2nTNTyt",
       "postedAt": 1798293788759
-    },
-    {
-      "id": "amazon:B008S5ICJ0",
-      "store": "amazon",
-      "title": "Lacta Sonho de Valsa - Wafer Recheado Sabor Chocolate Pacote 1kg",
-      "price": 65.69,
-      "originalPrice": 94.5,
-      "discount": 30,
-      "image": "https://m.media-amazon.com/images/I/71VrdcxqTXL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B008S5ICJ0?tag=garimpodeo0b2-20",
-      "postedAt": 1798291954173
     }
   ]
 }
