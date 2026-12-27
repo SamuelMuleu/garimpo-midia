@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T00:19:31.368Z",
+  "updatedAt": "2026-12-27T00:59:31.653Z",
   "offers": [
+    {
+      "id": "amazon:B0DMTQYWW8",
+      "store": "amazon",
+      "title": "Oster Passadeira a Vapor Portátil Power 127V",
+      "price": 144.3,
+      "originalPrice": 299.9,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/61NrhHoVFgL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DMTQYWW8?tag=garimpodeo0b2-20",
+      "postedAt": 1798332217106
+    },
     {
       "id": "shopee:23694320879",
       "store": "shopee",
@@ -432,18 +443,6 @@
       "image": "https://m.media-amazon.com/images/I/61BL5923FGL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B09B16MNQQ?tag=garimpodeo0b2-20",
       "postedAt": 1798225739245
-    },
-    {
-      "id": "shopee:22293667458",
-      "store": "shopee",
-      "title": "Kit calças jeans masculina skinny com elastano original direto da fabrica NF",
-      "price": 135.99,
-      "originalPrice": 230.49,
-      "discount": 41,
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8k6ynton21d33",
-      "link": "https://s.shopee.com.br/5frNRSDmHj",
-      "postedAt": 1798223910252,
-      "priceFrom": true
     }
   ]
 }
