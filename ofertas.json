@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:39:42.491Z",
+  "updatedAt": "2026-12-27T21:20:06.974Z",
   "offers": [
+    {
+      "id": "ml:MLB26797988",
+      "store": "ml",
+      "title": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
+      "price": 505.91,
+      "originalPrice": 948.57,
+      "discount": 47,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_945436-MLA100025553119_122025-AB.webp",
+      "link": "https://meli.la/2nFPQ9q",
+      "postedAt": 1798405814533
+    },
     {
       "id": "amazon:B07SN4BQTB",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_820427-MLA124290231767_122026-AB.webp",
       "link": "https://meli.la/2XrHC1B",
       "postedAt": 1798299287756
-    },
-    {
-      "id": "amazon:B07FGYQCKM",
-      "store": "amazon",
-      "title": "Secante para Lava-Louças Finish, 250ml",
-      "price": 28.79,
-      "originalPrice": 59.42,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/71isXr-TNuL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B07FGYQCKM?tag=garimpodeo0b2-20",
-      "postedAt": 1798297448282
     }
   ]
 }
