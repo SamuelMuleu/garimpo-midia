@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T13:19:35.038Z",
+  "updatedAt": "2026-12-27T13:39:35.092Z",
   "offers": [
+    {
+      "id": "ml:MLB23520454",
+      "store": "ml",
+      "title": "Ombrelone Guarda Sol Star C/ Base 3x3m Metros Piscina Jardim Cor Bege",
+      "price": 749.99,
+      "originalPrice": 1462,
+      "discount": 49,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_896439-MLB122292202547_112026-AB.webp",
+      "link": "https://meli.la/27bTaWy",
+      "postedAt": 1798378359769
+    },
     {
       "id": "amazon:B0F1HLLKSL",
       "store": "amazon",
@@ -432,17 +443,6 @@
       "image": "https://m.media-amazon.com/images/I/61VyR1o6oOL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BZZJWGPQ?tag=garimpodeo0b2-20",
       "postedAt": 1798236719965
-    },
-    {
-      "id": "shopee:58214510741",
-      "store": "shopee",
-      "title": "Conjunto Fitness Feminino Cós Alto Top com Bojo Sem Transparência Academia",
-      "price": 66.9,
-      "originalPrice": 99.85,
-      "discount": 33,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mvxb9el7pb7n04",
-      "link": "https://s.shopee.com.br/70Ml1u8ha7",
-      "postedAt": 1798234891455
     }
   ]
 }
