@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T14:19:35.262Z",
+  "updatedAt": "2026-12-27T14:39:35.358Z",
   "offers": [
+    {
+      "id": "amazon:B0FLDZMBHY",
+      "store": "amazon",
+      "title": "Aliança Casamento Noivado Ouro 18K Banhada Original - Avulsa",
+      "price": 19,
+      "originalPrice": 59,
+      "discount": 68,
+      "image": "https://m.media-amazon.com/images/I/51kr+yi-4lL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FLDZMBHY?tag=garimpodeo0b2-20",
+      "postedAt": 1798382018043
+    },
     {
       "id": "shopee:9212570285",
       "store": "shopee",
@@ -433,17 +444,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820li-mvbxuesz3s3k30",
       "link": "https://s.shopee.com.br/3qPjG5Kl0B",
       "postedAt": 1798240380294
-    },
-    {
-      "id": "ml:MLB63335606",
-      "store": "ml",
-      "title": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
-      "price": 1059,
-      "originalPrice": 1855,
-      "discount": 43,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_864503-MLA118251143201_092026-AB.webp",
-      "link": "https://meli.la/2BmuHsB",
-      "postedAt": 1798238555137
     }
   ]
 }
