@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T17:19:36.009Z",
+  "updatedAt": "2026-12-27T17:39:36.077Z",
   "offers": [
+    {
+      "id": "amazon:B0FF676FXT",
+      "store": "amazon",
+      "title": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
+      "price": 1649,
+      "originalPrice": 2079,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/61XR0F6v9xL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FF676FXT?tag=garimpodeo0b2-20",
+      "postedAt": 1798392998964
+    },
     {
       "id": "shopee:23892744687",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/71MA8D+grtL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B08WKMBDN9?tag=garimpodeo0b2-20",
       "postedAt": 1798286465430
-    },
-    {
-      "id": "ml:MLB54014512",
-      "store": "ml",
-      "title": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
-      "price": 246.9,
-      "originalPrice": 499.9,
-      "discount": 51,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_947612-MLA99369632726_112025-AB.webp",
-      "link": "https://meli.la/1iNNVBb",
-      "postedAt": 1798284641720
     }
   ]
 }
