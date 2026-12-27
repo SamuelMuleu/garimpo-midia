@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T17:39:36.077Z",
+  "updatedAt": "2026-12-27T18:19:36.255Z",
   "offers": [
+    {
+      "id": "ml:MLB62101338",
+      "store": "ml",
+      "title": "Kit Amend Seca Sem Frizz + Acidificante O Queridinho",
+      "price": 59.99,
+      "originalPrice": 125.27,
+      "discount": 52,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_692277-MLA97684426532_112025-AB.webp",
+      "link": "https://meli.la/2KzemEz",
+      "postedAt": 1798394833460
+    },
     {
       "id": "amazon:B0FF676FXT",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_919212-MLB117999423311_092026-AB-ventilador-de-teto-42-luz-led-controle-remoto-6-velocidades.webp",
       "link": "https://meli.la/2PkZ6i4",
       "postedAt": 1798288298248
-    },
-    {
-      "id": "amazon:B08WKMBDN9",
-      "store": "amazon",
-      "title": "Cartucho HP 667XL Preto Original (3YM81AB) Para HP Deskjet 2376, 2776, 6476, 5076, 52765076, Impressora HP 5276",
-      "price": 128,
-      "originalPrice": 209.9,
-      "discount": 39,
-      "image": "https://m.media-amazon.com/images/I/71MA8D+grtL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B08WKMBDN9?tag=garimpodeo0b2-20",
-      "postedAt": 1798286465430
     }
   ]
 }
