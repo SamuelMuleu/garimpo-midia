@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T21:20:06.974Z",
+  "updatedAt": "2026-12-27T22:02:10.961Z",
   "offers": [
+    {
+      "id": "shopee:58269172813",
+      "store": "shopee",
+      "title": "MACAQUINHO FEMININO FITNESS ACADEMIA BLOGUERA CURTO POLIAMIDA ZERO TRANSPARENCIA MODA FASHION TREINO CORRIDA BLOGUEIRA",
+      "price": 44.99,
+      "originalPrice": 93.73,
+      "discount": 52,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mth2f7uwg3yb35",
+      "link": "https://s.shopee.com.br/4qIJddsEJN",
+      "postedAt": 1798407637770
+    },
     {
       "id": "ml:MLB26797988",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/713euw7uVZL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B096KDKNNQ?tag=garimpodeo0b2-20",
       "postedAt": 1798301106627
-    },
-    {
-      "id": "ml:MLB60416809",
-      "store": "ml",
-      "title": "Hidrabene Protetor facial Solar FPS 70 Toque Seco Antissinais Clareia a pele 50g",
-      "price": 28.11,
-      "originalPrice": 59.9,
-      "discount": 53,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_820427-MLA124290231767_122026-AB.webp",
-      "link": "https://meli.la/2XrHC1B",
-      "postedAt": 1798299287756
     }
   ]
 }
