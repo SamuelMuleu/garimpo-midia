@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T15:39:35.603Z",
+  "updatedAt": "2026-12-27T16:19:35.754Z",
   "offers": [
+    {
+      "id": "amazon:B098JNR2PD",
+      "store": "amazon",
+      "title": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica, Kit 5 Unidades 120g | Kit 5un 120g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testado, Barreira protetora, Sem fragrâncias e corantes",
+      "price": 171,
+      "originalPrice": 270,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/61I1g04-sKL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B098JNR2PD?tag=garimpodeo0b2-20",
+      "postedAt": 1798387505689
+    },
     {
       "id": "shopee:19099590678",
       "store": "shopee",
@@ -433,17 +444,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134201-820la-mqyn4d7l95ac0a",
       "link": "https://s.shopee.com.br/3VmsrTM1g5",
       "postedAt": 1798245872195
-    },
-    {
-      "id": "ml:MLB59660744",
-      "store": "ml",
-      "title": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante Com Controle Remoto Bivolt Portátil Mini Casa Filmes Jogos",
-      "price": 208.9,
-      "originalPrice": 365.99,
-      "discount": 43,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784663-MLA117801956087_092026-AB.webp",
-      "link": "https://meli.la/1Z5tJYm",
-      "postedAt": 1798244055093
     }
   ]
 }
