@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-27T18:19:36.255Z",
+  "updatedAt": "2026-12-27T18:39:36.299Z",
   "offers": [
+    {
+      "id": "shopee:58268341942",
+      "store": "shopee",
+      "title": "Brinquedo Squishy Dumpling Bolinho Fidget Sensorial Antiestresse - Modelos Clássico, Glitter, Bolinhas e Led, de Gel",
+      "price": 33.9,
+      "originalPrice": 47.08,
+      "discount": 28,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mtlipl366olc4d",
+      "link": "https://s.shopee.com.br/8AYlblfXYT",
+      "postedAt": 1798396656854,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB62101338",
       "store": "ml",
@@ -434,17 +446,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mmj2atq4ltdz52",
       "link": "https://s.shopee.com.br/7KzbQW7QuD",
       "postedAt": 1798290124054
-    },
-    {
-      "id": "ml:MLB7032649362",
-      "store": "ml",
-      "title": "Ventilador De Teto 42 Luz Led Controle Remoto 6 Velocidades",
-      "price": 216.19,
-      "originalPrice": 398,
-      "discount": 46,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_919212-MLB117999423311_092026-AB-ventilador-de-teto-42-luz-led-controle-remoto-6-velocidades.webp",
-      "link": "https://meli.la/2PkZ6i4",
-      "postedAt": 1798288298248
     }
   ]
 }
