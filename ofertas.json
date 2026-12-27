@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T11:39:34.645Z",
+  "updatedAt": "2026-12-27T12:19:34.804Z",
   "offers": [
+    {
+      "id": "ml:MLB68609492",
+      "store": "ml",
+      "title": "Cadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico Com Apoio De Pes Cor Preta Vincere Brasil",
+      "price": 409.06,
+      "originalPrice": 886.8,
+      "discount": 54,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_772208-MLA109984612452_042026-AB.webp",
+      "link": "https://meli.la/2oo3BUb",
+      "postedAt": 1798372869782
+    },
     {
       "id": "amazon:B0DQR35QBH",
       "store": "amazon",
@@ -432,17 +443,6 @@
       "image": "https://m.media-amazon.com/images/I/51-qNTSaK4L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DHW82LKL?tag=garimpodeo0b2-20",
       "postedAt": 1798231232298
-    },
-    {
-      "id": "shopee:23299143621",
-      "store": "shopee",
-      "title": "Kit 3 Camiseta Dry Fit Feminina Academia Fitness Treino Corrida Caminhada Esportiva Envio Rápido",
-      "price": 65.9,
-      "originalPrice": 168.97,
-      "discount": 61,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mq459amssoox5e",
-      "link": "https://s.shopee.com.br/A00MbPxHUz",
-      "postedAt": 1798229399484
     }
   ]
 }
