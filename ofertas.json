@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T11:19:34.560Z",
+  "updatedAt": "2026-12-27T11:39:34.645Z",
   "offers": [
+    {
+      "id": "amazon:B0DQR35QBH",
+      "store": "amazon",
+      "title": "Gopro Hero Bundle - Kit Câmera de Ação Compacta 4K Com Acessórios, 12Mp, Estabilização Hypersmooth, À Prova D'Água",
+      "price": 1499,
+      "originalPrice": 2299.9,
+      "discount": 35,
+      "image": "https://m.media-amazon.com/images/I/81C5cBDBPqL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DQR35QBH?tag=garimpodeo0b2-20",
+      "postedAt": 1798371039667
+    },
     {
       "id": "ml:MLB73186589",
       "store": "ml",
@@ -432,17 +443,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mq459amssoox5e",
       "link": "https://s.shopee.com.br/A00MbPxHUz",
       "postedAt": 1798229399484
-    },
-    {
-      "id": "ml:MLB23974519",
-      "store": "ml",
-      "title": "Ventilador De Coluna Mallory Chronos Preto E Dourado 40cm 127 Volts",
-      "price": 221.15,
-      "originalPrice": 392.04,
-      "discount": 44,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_734291-MLA114796752027_072026-AB.webp",
-      "link": "https://meli.la/1VNmJRF",
-      "postedAt": 1798227573659
     }
   ]
 }
