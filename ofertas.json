@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-27T13:39:35.092Z",
+  "updatedAt": "2026-12-27T14:19:35.262Z",
   "offers": [
+    {
+      "id": "shopee:9212570285",
+      "store": "shopee",
+      "title": "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition",
+      "price": 33.9,
+      "originalPrice": 130.38,
+      "discount": 74,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
+      "link": "https://s.shopee.com.br/gSjHeo6PU",
+      "postedAt": 1798380185217,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB23520454",
       "store": "ml",
@@ -432,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_864503-MLA118251143201_092026-AB.webp",
       "link": "https://meli.la/2BmuHsB",
       "postedAt": 1798238555137
-    },
-    {
-      "id": "amazon:B0BZZJWGPQ",
-      "store": "amazon",
-      "title": "Sérum Capilar Noturno Kérastase Nutritive 8H Magic Night, 90ml | Para Cabelos Secos, Nutrição Profunda, Proteção Contra a Fricção do Travesseiro",
-      "price": 290.02,
-      "originalPrice": 399,
-      "discount": 27,
-      "image": "https://m.media-amazon.com/images/I/61VyR1o6oOL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0BZZJWGPQ?tag=garimpodeo0b2-20",
-      "postedAt": 1798236719965
     }
   ]
 }
