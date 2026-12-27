@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T14:39:35.358Z",
+  "updatedAt": "2026-12-27T15:19:35.492Z",
   "offers": [
+    {
+      "id": "ml:MLB5408593708",
+      "store": "ml",
+      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+      "price": 78.9,
+      "originalPrice": 229.99,
+      "discount": 66,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
+      "link": "https://meli.la/1SESZu4",
+      "postedAt": 1798383853079
+    },
     {
       "id": "amazon:B0FLDZMBHY",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/51GBs8JmtsL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DRPMCBTD?tag=garimpodeo0b2-20",
       "postedAt": 1798242213072
-    },
-    {
-      "id": "shopee:20297921812",
-      "store": "shopee",
-      "title": "{ORIGINAL} KIT Carregador Cabo E Fonte Tipo C Lightning XR,11,12,13,14 LACRADO lehmox",
-      "price": 59.98,
-      "originalPrice": 78.92,
-      "discount": 24,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820li-mvbxuesz3s3k30",
-      "link": "https://s.shopee.com.br/3qPjG5Kl0B",
-      "postedAt": 1798240380294
     }
   ]
 }
