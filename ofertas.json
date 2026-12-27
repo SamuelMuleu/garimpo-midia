@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T23:22:37.493Z",
+  "updatedAt": "2026-12-27T23:42:40.194Z",
   "offers": [
+    {
+      "id": "amazon:B08JXHPBTX",
+      "store": "amazon",
+      "title": "Buba Garrafinha De Aluminio Animal Fun Leão Colorido",
+      "price": 33.8,
+      "originalPrice": 70.9,
+      "discount": 52,
+      "image": "https://m.media-amazon.com/images/I/41Z-lBJNJJL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B08JXHPBTX?tag=garimpodeo0b2-20",
+      "postedAt": 1798414957546
+    },
     {
       "id": "shopee:58267719064",
       "store": "shopee",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
       "link": "https://meli.la/1VZ3BJa",
       "postedAt": 1798308429504
-    },
-    {
-      "id": "amazon:B0HGMW3GCK",
-      "store": "amazon",
-      "title": "Haier Ar Condicionado Portátil 12.000 BTU/h Frio Gás R32 Desumidificação 3 Velocidades Controle Remoto HMPF-12FC1NBP Branco 127V",
-      "price": 1790.33,
-      "originalPrice": 2301,
-      "discount": 22,
-      "image": "https://m.media-amazon.com/images/I/41cCOxNDd3L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HGMW3GCK?tag=garimpodeo0b2-20",
-      "postedAt": 1798306595106
     }
   ]
 }
