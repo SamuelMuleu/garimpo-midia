@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T23:59:31.267Z",
+  "updatedAt": "2026-12-27T00:19:31.368Z",
   "offers": [
+    {
+      "id": "shopee:23694320879",
+      "store": "shopee",
+      "title": "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025",
+      "price": 51.9,
+      "originalPrice": 70.14,
+      "discount": 26,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhd3gtgx6o322",
+      "link": "https://s.shopee.com.br/115ZgGmpja",
+      "postedAt": 1798330381364
+    },
     {
       "id": "ml:MLB65114795",
       "store": "ml",
@@ -433,17 +444,6 @@
       "link": "https://s.shopee.com.br/5frNRSDmHj",
       "postedAt": 1798223910252,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB56654849",
-      "store": "ml",
-      "title": "Fritadeira Air Fryer 11 Litros 8 Funções 1800w Philco PAF11B 220v",
-      "price": 296.1,
-      "originalPrice": 530.34,
-      "discount": 44,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_660936-MLA92716452059_092025-AB.webp",
-      "link": "https://meli.la/2PSeV6R",
-      "postedAt": 1798222088647
     }
   ]
 }
