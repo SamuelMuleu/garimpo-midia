@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T22:22:37.249Z",
+  "updatedAt": "2026-12-27T22:42:37.323Z",
   "offers": [
+    {
+      "id": "ml:MLB37866637",
+      "store": "ml",
+      "title": "Guarda Sol Ombrelone Capri Piscina E Jardim 3m X 3m Chalesco Cor Bege Lisa",
+      "price": 451,
+      "originalPrice": 808.42,
+      "discount": 44,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_823026-MLA109460078637_032026-AB.webp",
+      "link": "https://meli.la/1s7z7V4",
+      "postedAt": 1798411302231
+    },
     {
       "id": "amazon:B096ZSTRJC",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "link": "https://s.shopee.com.br/6q3Kpb9Kv2",
       "postedAt": 1798304764991,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB53658747",
-      "store": "ml",
-      "title": "Caixa de som bluetooth 5.4 sabala 200w 36H Portátil app eq ipx6 tws Potente DR-909 39000mAh Hifi EQ Estéreo 35hz - 20khz cor preto",
-      "price": 1051,
-      "originalPrice": 1995,
-      "discount": 47,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_677836-MLA121982996719_112026-AB.webp",
-      "link": "https://meli.la/2pspjcP",
-      "postedAt": 1798302939736
     }
   ]
 }
