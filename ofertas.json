@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-27T16:39:35.840Z",
+  "updatedAt": "2026-12-27T17:19:36.009Z",
   "offers": [
+    {
+      "id": "shopee:23892744687",
+      "store": "shopee",
+      "title": "Almofada Apoio de Pescoço Para Criança e Adulto Ideal Para Carro e Passeios",
+      "price": 48.99,
+      "originalPrice": 79.02,
+      "discount": 38,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81zuj-mkmhsb379u6bcd",
+      "link": "https://s.shopee.com.br/9pgzOGOI5h",
+      "postedAt": 1798391165941,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB4277171251",
       "store": "ml",
@@ -433,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_947612-MLA99369632726_112025-AB.webp",
       "link": "https://meli.la/1iNNVBb",
       "postedAt": 1798284641720
-    },
-    {
-      "id": "amazon:B08FXYKYLW",
-      "store": "amazon",
-      "title": "WAP Umidificador de Ar AIR FLOW com Luminária e Difusor de Aromas, 4 Litros, Autonomia de até 12 horas, 20W Bivolt",
-      "price": 129.9,
-      "originalPrice": 229.9,
-      "discount": 43,
-      "image": "https://m.media-amazon.com/images/I/71a+5LPb9EL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B08FXYKYLW?tag=garimpodeo0b2-20",
-      "postedAt": 1798282807774
     }
   ]
 }
