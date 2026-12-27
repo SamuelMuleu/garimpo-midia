@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T12:39:34.867Z",
+  "updatedAt": "2026-12-27T13:19:35.038Z",
   "offers": [
+    {
+      "id": "amazon:B0F1HLLKSL",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Hi Wall Inverter Samsung WindFree AI 12000 BTU/h Frio AR12DYFAAWKNAZ – 220 Volts",
+      "price": 2159.46,
+      "originalPrice": 2999,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/51sXdJFcJgL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0F1HLLKSL?tag=garimpodeo0b2-20",
+      "postedAt": 1798376524974
+    },
     {
       "id": "shopee:23497309877",
       "store": "shopee",
@@ -432,17 +443,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mvxb9el7pb7n04",
       "link": "https://s.shopee.com.br/70Ml1u8ha7",
       "postedAt": 1798234891455
-    },
-    {
-      "id": "ml:MLB80581648",
-      "store": "ml",
-      "title": "Caixa De Som Bluetooth6.0 Sabala Dr500 46H 500w 81000mah Tws 3 Mais Estéreo Portátil App ipx6 Potente Hifi EQ 35hz - 20khz cor preto",
-      "price": 2287,
-      "originalPrice": 3999,
-      "discount": 43,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_954903-MLA117929295066_102026-AB.webp",
-      "link": "https://meli.la/2Z8wiDT",
-      "postedAt": 1798233068258
     }
   ]
 }
