@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T16:19:35.754Z",
+  "updatedAt": "2026-12-27T16:39:35.840Z",
   "offers": [
+    {
+      "id": "ml:MLB4277171251",
+      "store": "ml",
+      "title": "Cabo Flexivel 2,5mm Rolo Com 100 Metros 750v Fio Unipolar",
+      "price": 50,
+      "originalPrice": 124.9,
+      "discount": 60,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_929160-MLB97631893148_112025-AB-cabo-flexivel-25mm-rolo-com-100-metros-750v-fio-unipolar.webp",
+      "link": "https://meli.la/2HvjPRy",
+      "postedAt": 1798389340674
+    },
     {
       "id": "amazon:B098JNR2PD",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/71a+5LPb9EL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B08FXYKYLW?tag=garimpodeo0b2-20",
       "postedAt": 1798282807774
-    },
-    {
-      "id": "shopee:58206143243",
-      "store": "shopee",
-      "title": "Garrafa 1200ml Térmica Estampa Floral Capinha Silicone Na Base + Tampa Para Canudo",
-      "price": 46.99,
-      "originalPrice": 79.64,
-      "discount": 41,
-      "image": "https://cf.shopee.com.br/file/br-11134201-820la-mqyn4d7l95ac0a",
-      "link": "https://s.shopee.com.br/3VmsrTM1g5",
-      "postedAt": 1798245872195
     }
   ]
 }
