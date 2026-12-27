@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T18:39:36.299Z",
+  "updatedAt": "2026-12-27T19:19:36.486Z",
   "offers": [
+    {
+      "id": "amazon:B0050J4DOU",
+      "store": "amazon",
+      "title": "Impressora Multifuncional HP Smart Tank 583 Tanque de Tinta Colorida Wi-Fi com autorreparo, USB - Impressora, Copiadora e Scanner Cor: ‎Branco (4A8D8A)",
+      "price": 786,
+      "originalPrice": 999,
+      "discount": 21,
+      "image": "https://m.media-amazon.com/images/I/71ZmCxdw0hL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0050J4DOU?tag=garimpodeo0b2-20",
+      "postedAt": 1798398486455
+    },
     {
       "id": "shopee:58268341942",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/71VrdcxqTXL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B008S5ICJ0?tag=garimpodeo0b2-20",
       "postedAt": 1798291954173
-    },
-    {
-      "id": "shopee:22094301885",
-      "store": "shopee",
-      "title": "Macaquinho Fitness Alcinha Costas Abertas Zero Transparencia",
-      "price": 29.99,
-      "originalPrice": 230.69,
-      "discount": 87,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mmj2atq4ltdz52",
-      "link": "https://s.shopee.com.br/7KzbQW7QuD",
-      "postedAt": 1798290124054
     }
   ]
 }
