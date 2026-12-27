@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T15:19:35.492Z",
+  "updatedAt": "2026-12-27T15:39:35.603Z",
   "offers": [
+    {
+      "id": "shopee:19099590678",
+      "store": "shopee",
+      "title": "Almofada para Pescoço Bebe Conforto fofinha Apoio de Cabeça 100% Algodão",
+      "price": 28.02,
+      "originalPrice": 56.04,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2jacf0qwox2f",
+      "link": "https://s.shopee.com.br/9KkinLQC6c",
+      "postedAt": 1798385676170
+    },
     {
       "id": "ml:MLB5408593708",
       "store": "ml",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_784663-MLA117801956087_092026-AB.webp",
       "link": "https://meli.la/1Z5tJYm",
       "postedAt": 1798244055093
-    },
-    {
-      "id": "amazon:B0DRPMCBTD",
-      "store": "amazon",
-      "title": "Whisky Ballantine's Sunshine Abacaxi - 700 ml",
-      "price": 54.9,
-      "originalPrice": 84.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/51GBs8JmtsL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DRPMCBTD?tag=garimpodeo0b2-20",
-      "postedAt": 1798242213072
     }
   ]
 }
