@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T11:03:10.335Z",
+  "updatedAt": "2026-12-28T11:43:10.491Z",
   "offers": [
+    {
+      "id": "ml:MLB75625924",
+      "store": "ml",
+      "title": "Mochila sem gênero, impermeável, reforçada, com capacidade ampliada de 30-42L, adequada para portátil, viagens diárias, cor preta",
+      "price": 65.6,
+      "originalPrice": 216,
+      "discount": 70,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-AB.webp",
+      "link": "https://meli.la/28TWwXC",
+      "postedAt": 1798457447970
+    },
     {
       "id": "amazon:B07L63Y3PT",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf5mmi1k1n9g03",
       "link": "https://s.shopee.com.br/2LavTKQT2k",
       "postedAt": 1798315746434
-    },
-    {
-      "id": "ml:MLB67530059",
-      "store": "ml",
-      "title": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 45 Litros Climatizador Evaporativo Silencioso E Econômico Para Ambientes 127v Branco/cinza - Softinox",
-      "price": 1115,
-      "originalPrice": 2500,
-      "discount": 55,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_989452-MLA112545096292_062026-AB.webp",
-      "link": "https://meli.la/1d1ABvA",
-      "postedAt": 1798313923077
     }
   ]
 }
