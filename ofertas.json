@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T11:43:10.491Z",
+  "updatedAt": "2026-12-28T12:03:10.545Z",
   "offers": [
+    {
+      "id": "shopee:23892498189",
+      "store": "shopee",
+      "title": "Ajuste Para Cinto De Segurança Protege Pescoço Infantil. ENVIO IMEDIATO.",
+      "price": 17.94,
+      "originalPrice": 29.9,
+      "discount": 40,
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lptz8woj7ztz20",
+      "link": "https://s.shopee.com.br/1gLHrp4Hk6",
+      "postedAt": 1798459271135,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB75625924",
       "store": "ml",
@@ -434,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/51eCGAT1e6L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07L4VJV1G?tag=garimpodeo0b2-20",
       "postedAt": 1798317575846
-    },
-    {
-      "id": "shopee:22194468461",
-      "store": "shopee",
-      "title": "jogo de 15 potes herméticos acrílico 4GRANDES 8MÉDIOS e 3PEQUENOS",
-      "price": 160.93,
-      "originalPrice": 229.9,
-      "discount": 30,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf5mmi1k1n9g03",
-      "link": "https://s.shopee.com.br/2LavTKQT2k",
-      "postedAt": 1798315746434
     }
   ]
 }
