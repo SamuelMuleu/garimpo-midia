@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T16:43:41.605Z",
+  "updatedAt": "2026-12-28T17:23:41.781Z",
   "offers": [
+    {
+      "id": "amazon:B0977SH2WT",
+      "store": "amazon",
+      "title": "NexGard SPECTRA Antipulgas e Vermífugo para Cães de 30,1 a 60kg - 1 tablete",
+      "price": 96.77,
+      "originalPrice": 190,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/61QSedOZ-2L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0977SH2WT?tag=garimpodeo0b2-20",
+      "postedAt": 1798477571728
+    },
     {
       "id": "shopee:9718065122",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/81C5cBDBPqL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DQR35QBH?tag=garimpodeo0b2-20",
       "postedAt": 1798371039667
-    },
-    {
-      "id": "ml:MLB73186589",
-      "store": "ml",
-      "title": "Sérum Facial Anti-idade Peptídeo Cobre Zencial 30ml Todo Tipo De Pele Dia/noite",
-      "price": 147.9,
-      "originalPrice": 399,
-      "discount": 63,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_742433-MLA116412953906_092026-AB.webp",
-      "link": "https://meli.la/2peQFtc",
-      "postedAt": 1798369218372
     }
   ]
 }
