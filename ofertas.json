@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T21:23:42.704Z",
+  "updatedAt": "2026-12-28T21:43:42.795Z",
   "offers": [
+    {
+      "id": "amazon:B0G43WNX6Q",
+      "store": "amazon",
+      "title": "Pista de Corrida Hot Wheels Sprint F1, A partir de 4 anos",
+      "price": 219.99,
+      "originalPrice": 599.99,
+      "discount": 63,
+      "image": "https://m.media-amazon.com/images/I/81btVeYqagL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0G43WNX6Q?tag=garimpodeo0b2-20",
+      "postedAt": 1798494045623
+    },
     {
       "id": "shopee:50814677005",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/61I1g04-sKL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B098JNR2PD?tag=garimpodeo0b2-20",
       "postedAt": 1798387505689
-    },
-    {
-      "id": "shopee:19099590678",
-      "store": "shopee",
-      "title": "Almofada para Pescoço Bebe Conforto fofinha Apoio de Cabeça 100% Algodão",
-      "price": 28.02,
-      "originalPrice": 56.04,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2jacf0qwox2f",
-      "link": "https://s.shopee.com.br/9KkinLQC6c",
-      "postedAt": 1798385676170
     }
   ]
 }
