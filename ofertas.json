@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T15:23:41.338Z",
+  "updatedAt": "2026-12-28T15:43:41.384Z",
   "offers": [
+    {
+      "id": "amazon:B0BD641B52",
+      "store": "amazon",
+      "title": "Micro-ondas de Embutir Tramontina Inox 60 25 L em Aço Inox com Acabamento Acetinado 8 Funções",
+      "price": 2814.5,
+      "originalPrice": 5629,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/41JXn1nkYLL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BD641B52?tag=garimpodeo0b2-20",
+      "postedAt": 1798472083929
+    },
     {
       "id": "shopee:58215800426",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhd3gtgx6o322",
       "link": "https://s.shopee.com.br/115ZgGmpja",
       "postedAt": 1798330381364
-    },
-    {
-      "id": "ml:MLB65114795",
-      "store": "ml",
-      "title": "Celular Samsung Galaxy A17, 128gb, 4gb Ram - Preto",
-      "price": 920.55,
-      "originalPrice": 1499,
-      "discount": 39,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_868127-MLA118013296557_092026-AB.webp",
-      "link": "https://meli.la/2TWxndw",
-      "postedAt": 1798328555552
     }
   ]
 }
