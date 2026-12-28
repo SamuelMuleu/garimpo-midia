@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T14:03:18.425Z",
+  "updatedAt": "2026-12-28T14:43:41.163Z",
   "offers": [
+    {
+      "id": "ml:MLB60073309",
+      "store": "ml",
+      "title": "Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60Hrs IPX6 ANC Fone Bluetooth Gancho Estére Para Iphone Auricula Branco",
+      "price": 77.17,
+      "originalPrice": 233.87,
+      "discount": 67,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_992324-MLA111684484647_052026-AB.webp",
+      "link": "https://meli.la/1egdRVE",
+      "postedAt": 1798468434149
+    },
     {
       "id": "amazon:B0CYTCQZQC",
       "store": "amazon",
@@ -434,18 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/41W+6ympVgL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HJTHSTWH?tag=garimpodeo0b2-20",
       "postedAt": 1798326721080
-    },
-    {
-      "id": "shopee:48865600019",
-      "store": "shopee",
-      "title": "Caixa Caixinha De Som Bluetooth Pendrive Fm Sd Portátil 50w Preto Ipx4",
-      "price": 59.9,
-      "originalPrice": 89.4,
-      "discount": 33,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mrkjuicep53b42",
-      "link": "https://s.shopee.com.br/BWSgjq0QL",
-      "postedAt": 1798324890920,
-      "priceFrom": true
     }
   ]
 }
