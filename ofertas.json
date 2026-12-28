@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T00:23:07.743Z",
+  "updatedAt": "2026-12-28T01:03:07.916Z",
   "offers": [
+    {
+      "id": "shopee:22198020270",
+      "store": "shopee",
+      "title": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
+      "price": 24.99,
+      "originalPrice": 43.09,
+      "discount": 42,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
+      "link": "https://s.shopee.com.br/4VfTF1tUzP",
+      "postedAt": 1798418618423,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB34140594",
       "store": "ml",
@@ -433,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/61xF9EnxyoL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0GY4H64Y1?tag=garimpodeo0b2-20",
       "postedAt": 1798312088198
-    },
-    {
-      "id": "shopee:23996045145",
-      "store": "shopee",
-      "title": "2 Spray Pulverizador Vidro Borrifador Azeite Vinagreessenciais De Cozinha Promoções",
-      "price": 17.99,
-      "originalPrice": 35.98,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259n-mx0j9a1ukkr6c3",
-      "link": "https://s.shopee.com.br/4qIGRvGwyT",
-      "postedAt": 1798310255333
     }
   ]
 }
