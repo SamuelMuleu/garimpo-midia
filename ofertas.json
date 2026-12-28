@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T23:23:43.186Z",
+  "updatedAt": "2026-12-28T23:43:43.256Z",
   "offers": [
+    {
+      "id": "ml:MLB65319819",
+      "store": "ml",
+      "title": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 120hz, Ultrarresistente - Chumbo",
+      "price": 1598,
+      "originalPrice": 3299,
+      "discount": 52,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_859554-MLA106048223542_022026-AB.webp",
+      "link": "https://meli.la/2p5LMqM",
+      "postedAt": 1798501370868
+    },
     {
       "id": "amazon:B0DQY6MFGF",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_692277-MLA97684426532_112025-AB.webp",
       "link": "https://meli.la/2KzemEz",
       "postedAt": 1798394833460
-    },
-    {
-      "id": "amazon:B0FF676FXT",
-      "store": "amazon",
-      "title": "SMART TV SAMSUNG LED 43\" FHD LS43F6000FGXZD 2025 FHD PLATAFORMA TIZEN MOBILE TO TV SOUND MIRRORING",
-      "price": 1649,
-      "originalPrice": 2079,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/61XR0F6v9xL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FF676FXT?tag=garimpodeo0b2-20",
-      "postedAt": 1798392998964
     }
   ]
 }
