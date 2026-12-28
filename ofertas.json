@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T12:43:10.727Z",
+  "updatedAt": "2026-12-28T13:03:10.775Z",
   "offers": [
+    {
+      "id": "ml:MLB25336599",
+      "store": "ml",
+      "title": "Ração Quatree Life Gatos Ad Salmão 10,1kg (sem Transgênicos)",
+      "price": 114.9,
+      "originalPrice": 277.9,
+      "discount": 59,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_930342-MLA99833216367_112025-AB.webp",
+      "link": "https://meli.la/2w6GmUu",
+      "postedAt": 1798462935356
+    },
     {
       "id": "amazon:B0GL1M8WF8",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/71IpLVbmo-L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07D38HKCS?tag=garimpodeo0b2-20",
       "postedAt": 1798321238686
-    },
-    {
-      "id": "ml:MLB24591748",
-      "store": "ml",
-      "title": "Sofirn SP35T 3800 lm 280 m Cor Preto 6000 K luz",
-      "price": 174.99,
-      "originalPrice": 339,
-      "discount": 48,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_618675-MLA113240189753_062026-AB.webp",
-      "link": "https://meli.la/2uP8JhE",
-      "postedAt": 1798319410459
     }
   ]
 }
