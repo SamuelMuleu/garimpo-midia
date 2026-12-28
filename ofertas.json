@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T15:43:41.384Z",
+  "updatedAt": "2026-12-28T16:23:41.558Z",
   "offers": [
+    {
+      "id": "ml:MLB7173653756",
+      "store": "ml",
+      "title": "Jogo 19 Peças Facas Concha Colher Silicone Organizador Tábua",
+      "price": 86.67,
+      "originalPrice": 200,
+      "discount": 57,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_719159-MLB121945698285_112026-AB-jogo-19-pecas-facas-concha-colher-silicone-organizador-tabua-preto.webp",
+      "link": "https://meli.la/1c7NhX6",
+      "postedAt": 1798473916116
+    },
     {
       "id": "amazon:B0BD641B52",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/61NrhHoVFgL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DMTQYWW8?tag=garimpodeo0b2-20",
       "postedAt": 1798332217106
-    },
-    {
-      "id": "shopee:23694320879",
-      "store": "shopee",
-      "title": "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025",
-      "price": 51.9,
-      "originalPrice": 70.14,
-      "discount": 26,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhd3gtgx6o322",
-      "link": "https://s.shopee.com.br/115ZgGmpja",
-      "postedAt": 1798330381364
     }
   ]
 }
