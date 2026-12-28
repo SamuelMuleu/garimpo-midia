@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T17:43:41.856Z",
+  "updatedAt": "2026-12-28T18:23:41.999Z",
   "offers": [
+    {
+      "id": "shopee:47306090214",
+      "store": "shopee",
+      "title": "Almofada para Pescoço Bebe Conforto com Faixa Apoio de Cabeça Super Confortável",
+      "price": 30.9,
+      "originalPrice": 56.18,
+      "discount": 45,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81zua-ml5asyq93m6f6c",
+      "link": "https://s.shopee.com.br/115b4b6p5m",
+      "postedAt": 1798481232546
+    },
     {
       "id": "ml:MLB53871179",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259f-msgkvfvn2sju02",
       "link": "https://s.shopee.com.br/4LLzr0IqzK",
       "postedAt": 1798374694856
-    },
-    {
-      "id": "ml:MLB68609492",
-      "store": "ml",
-      "title": "Cadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico Com Apoio De Pes Cor Preta Vincere Brasil",
-      "price": 409.06,
-      "originalPrice": 886.8,
-      "discount": 54,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_772208-MLA109984612452_042026-AB.webp",
-      "link": "https://meli.la/2oo3BUb",
-      "postedAt": 1798372869782
     }
   ]
 }
