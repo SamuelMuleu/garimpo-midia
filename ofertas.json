@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T23:42:40.194Z",
+  "updatedAt": "2026-12-28T00:23:07.743Z",
   "offers": [
+    {
+      "id": "ml:MLB34140594",
+      "store": "ml",
+      "title": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
+      "price": 188,
+      "originalPrice": 397.89,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_802647-MLA99864314199_112025-AB.webp",
+      "link": "https://meli.la/1qzAbNZ",
+      "postedAt": 1798416800899
+    },
     {
       "id": "amazon:B08JXHPBTX",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259n-mx0j9a1ukkr6c3",
       "link": "https://s.shopee.com.br/4qIGRvGwyT",
       "postedAt": 1798310255333
-    },
-    {
-      "id": "ml:MLB4689433023",
-      "store": "ml",
-      "title": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
-      "price": 58.53,
-      "originalPrice": 99.99,
-      "discount": 41,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.webp",
-      "link": "https://meli.la/1VZ3BJa",
-      "postedAt": 1798308429504
     }
   ]
 }
