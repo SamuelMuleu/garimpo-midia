@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T19:23:42.224Z",
+  "updatedAt": "2026-12-28T19:43:42.331Z",
   "offers": [
+    {
+      "id": "shopee:51455915596",
+      "store": "shopee",
+      "title": "Almofada Carro para Viagens Formato H com Travesseiro Passante Cinto de Segurança",
+      "price": 79.99,
+      "originalPrice": 126.97,
+      "discount": 37,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztd-ml5asyq8xzwnbc",
+      "link": "https://s.shopee.com.br/907sbIcMra",
+      "postedAt": 1798486722310
+    },
     {
       "id": "ml:MLB67809777",
       "store": "ml",
@@ -434,17 +445,6 @@
       "link": "https://s.shopee.com.br/gSjHeo6PU",
       "postedAt": 1798380185217,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB23520454",
-      "store": "ml",
-      "title": "Ombrelone Guarda Sol Star C/ Base 3x3m Metros Piscina Jardim Cor Bege",
-      "price": 749.99,
-      "originalPrice": 1462,
-      "discount": 49,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_896439-MLB122292202547_112026-AB.webp",
-      "link": "https://meli.la/27bTaWy",
-      "postedAt": 1798378359769
     }
   ]
 }
