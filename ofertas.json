@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T18:43:42.103Z",
+  "updatedAt": "2026-12-28T19:23:42.224Z",
   "offers": [
+    {
+      "id": "ml:MLB67809777",
+      "store": "ml",
+      "title": "Jogo da vida - Brunet, Tiago - Editora Planeta - Capa Mole",
+      "price": 34.04,
+      "originalPrice": 58.89,
+      "discount": 42,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_822579-MLA109405305980_042026-AB.webp",
+      "link": "https://meli.la/1HQF4di",
+      "postedAt": 1798484896766
+    },
     {
       "id": "amazon:B0F8R67B8J",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_896439-MLB122292202547_112026-AB.webp",
       "link": "https://meli.la/27bTaWy",
       "postedAt": 1798378359769
-    },
-    {
-      "id": "amazon:B0F1HLLKSL",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Hi Wall Inverter Samsung WindFree AI 12000 BTU/h Frio AR12DYFAAWKNAZ – 220 Volts",
-      "price": 2159.46,
-      "originalPrice": 2999,
-      "discount": 28,
-      "image": "https://m.media-amazon.com/images/I/51sXdJFcJgL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0F1HLLKSL?tag=garimpodeo0b2-20",
-      "postedAt": 1798376524974
     }
   ]
 }
