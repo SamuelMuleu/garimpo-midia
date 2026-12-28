@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T16:23:41.558Z",
+  "updatedAt": "2026-12-28T16:43:41.605Z",
   "offers": [
+    {
+      "id": "shopee:9718065122",
+      "store": "shopee",
+      "title": "Colchonete Redutor De Bebê Conforto E Carrinho Super Macio",
+      "price": 39.9,
+      "originalPrice": 49.87,
+      "discount": 20,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mekes9yq4nwh0a",
+      "link": "https://s.shopee.com.br/3qPno2Y1pN",
+      "postedAt": 1798475741588
+    },
     {
       "id": "ml:MLB7173653756",
       "store": "ml",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_742433-MLA116412953906_092026-AB.webp",
       "link": "https://meli.la/2peQFtc",
       "postedAt": 1798369218372
-    },
-    {
-      "id": "amazon:B0DMTQYWW8",
-      "store": "amazon",
-      "title": "Oster Passadeira a Vapor Portátil Power 127V",
-      "price": 144.3,
-      "originalPrice": 299.9,
-      "discount": 52,
-      "image": "https://m.media-amazon.com/images/I/61NrhHoVFgL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DMTQYWW8?tag=garimpodeo0b2-20",
-      "postedAt": 1798332217106
     }
   ]
 }
