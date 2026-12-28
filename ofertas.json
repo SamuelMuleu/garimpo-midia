@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T22:43:43.025Z",
+  "updatedAt": "2026-12-28T23:23:43.186Z",
   "offers": [
+    {
+      "id": "amazon:B0DQY6MFGF",
+      "store": "amazon",
+      "title": "Mattel Brick Shop Elite Carrinha Chevy de 1962 Personalizada",
+      "price": 191.99,
+      "originalPrice": 499.99,
+      "discount": 62,
+      "image": "https://m.media-amazon.com/images/I/91MNlMds9JL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DQY6MFGF?tag=garimpodeo0b2-20",
+      "postedAt": 1798499533135
+    },
     {
       "id": "shopee:56619141652",
       "store": "shopee",
@@ -434,18 +445,6 @@
       "image": "https://m.media-amazon.com/images/I/61XR0F6v9xL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FF676FXT?tag=garimpodeo0b2-20",
       "postedAt": 1798392998964
-    },
-    {
-      "id": "shopee:23892744687",
-      "store": "shopee",
-      "title": "Almofada Apoio de Pescoço Para Criança e Adulto Ideal Para Carro e Passeios",
-      "price": 48.99,
-      "originalPrice": 79.02,
-      "discount": 38,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81zuj-mkmhsb379u6bcd",
-      "link": "https://s.shopee.com.br/9pgzOGOI5h",
-      "postedAt": 1798391165941,
-      "priceFrom": true
     }
   ]
 }
