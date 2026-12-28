@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T17:23:41.781Z",
+  "updatedAt": "2026-12-28T17:43:41.856Z",
   "offers": [
+    {
+      "id": "ml:MLB53871179",
+      "store": "ml",
+      "title": "Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller",
+      "price": 127.8,
+      "originalPrice": 250,
+      "discount": 49,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_650618-MLA114740989652_082026-AB.webp",
+      "link": "https://meli.la/1wHQsLg",
+      "postedAt": 1798479409758
+    },
     {
       "id": "amazon:B0977SH2WT",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_772208-MLA109984612452_042026-AB.webp",
       "link": "https://meli.la/2oo3BUb",
       "postedAt": 1798372869782
-    },
-    {
-      "id": "amazon:B0DQR35QBH",
-      "store": "amazon",
-      "title": "Gopro Hero Bundle - Kit Câmera de Ação Compacta 4K Com Acessórios, 12Mp, Estabilização Hypersmooth, À Prova D'Água",
-      "price": 1499,
-      "originalPrice": 2299.9,
-      "discount": 35,
-      "image": "https://m.media-amazon.com/images/I/81C5cBDBPqL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DQR35QBH?tag=garimpodeo0b2-20",
-      "postedAt": 1798371039667
     }
   ]
 }
