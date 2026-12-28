@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T20:23:42.467Z",
+  "updatedAt": "2026-12-28T20:43:42.570Z",
   "offers": [
+    {
+      "id": "ml:MLB4656853177",
+      "store": "ml",
+      "title": "Tênis Asics Revelation Original Couro Leve Treino academia",
+      "price": 99.9,
+      "originalPrice": 333,
+      "discount": 70,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_708752-MLB105969578030_022026-AB-tnis-asics-revelation-original-couro-leve-treinoacademia.webp",
+      "link": "https://meli.la/1o2PWrh",
+      "postedAt": 1798490390430
+    },
     {
       "id": "amazon:B081DK89PF",
       "store": "amazon",
@@ -433,17 +444,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
       "link": "https://meli.la/1SESZu4",
       "postedAt": 1798383853079
-    },
-    {
-      "id": "amazon:B0FLDZMBHY",
-      "store": "amazon",
-      "title": "Aliança Casamento Noivado Ouro 18K Banhada Original - Avulsa",
-      "price": 19,
-      "originalPrice": 59,
-      "discount": 68,
-      "image": "https://m.media-amazon.com/images/I/51kr+yi-4lL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FLDZMBHY?tag=garimpodeo0b2-20",
-      "postedAt": 1798382018043
     }
   ]
 }
