@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T19:43:42.331Z",
+  "updatedAt": "2026-12-28T20:23:42.467Z",
   "offers": [
+    {
+      "id": "amazon:B081DK89PF",
+      "store": "amazon",
+      "title": "Ar-Condicionado Split Piso Teto Inverter R-32 Gree G-Prime Compact 36.000 BTUs Só Frio 220V Monofásico",
+      "price": 7545,
+      "originalPrice": 9406.88,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51eToFkDbSL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B081DK89PF?tag=garimpodeo0b2-20",
+      "postedAt": 1798488552434
+    },
     {
       "id": "shopee:51455915596",
       "store": "shopee",
@@ -433,18 +444,6 @@
       "image": "https://m.media-amazon.com/images/I/51kr+yi-4lL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FLDZMBHY?tag=garimpodeo0b2-20",
       "postedAt": 1798382018043
-    },
-    {
-      "id": "shopee:9212570285",
-      "store": "shopee",
-      "title": "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition",
-      "price": 33.9,
-      "originalPrice": 130.38,
-      "discount": 74,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
-      "link": "https://s.shopee.com.br/gSjHeo6PU",
-      "postedAt": 1798380185217,
-      "priceFrom": true
     }
   ]
 }
