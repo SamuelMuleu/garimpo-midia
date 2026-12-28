@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T20:43:42.570Z",
+  "updatedAt": "2026-12-28T21:23:42.704Z",
   "offers": [
+    {
+      "id": "shopee:50814677005",
+      "store": "shopee",
+      "title": "Almofada de Pescoço Infantil para Carro Apoio de Cabeça Bebê Cadeirinha Travesseiro Confortável para Dormir em ViagensGR",
+      "price": 73,
+      "originalPrice": 100,
+      "discount": 27,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258v-mr0a3actgflx9d",
+      "link": "https://s.shopee.com.br/50blbJtreR",
+      "postedAt": 1798492213716,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB4656853177",
       "store": "ml",
@@ -433,17 +445,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2jacf0qwox2f",
       "link": "https://s.shopee.com.br/9KkinLQC6c",
       "postedAt": 1798385676170
-    },
-    {
-      "id": "ml:MLB5408593708",
-      "store": "ml",
-      "title": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-      "price": 78.9,
-      "originalPrice": 229.99,
-      "discount": 66,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.webp",
-      "link": "https://meli.la/1SESZu4",
-      "postedAt": 1798383853079
     }
   ]
 }
