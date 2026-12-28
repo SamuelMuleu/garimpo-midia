@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T01:03:07.916Z",
+  "updatedAt": "2026-12-28T11:03:10.335Z",
   "offers": [
+    {
+      "id": "amazon:B07L63Y3PT",
+      "store": "amazon",
+      "title": "Colgate Tripla Ação Menta Original Creme Dental, 6 x 90 g | Proteção Contra Cáries com Flúor, Ação Clareadora, Sabor Refrescante de Menta, Embalagem com 6 Tubos",
+      "price": 24.6,
+      "originalPrice": 36.77,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/81gvHGbsTHL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07L63Y3PT?tag=garimpodeo0b2-20",
+      "postedAt": 1798455613158
+    },
     {
       "id": "shopee:22198020270",
       "store": "shopee",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_989452-MLA112545096292_062026-AB.webp",
       "link": "https://meli.la/1d1ABvA",
       "postedAt": 1798313923077
-    },
-    {
-      "id": "amazon:B0GY4H64Y1",
-      "store": "amazon",
-      "title": "DREAME H60 GT Aspirador Vertical Sem Fio Seco e Úmido, 21kPa, Reclinável 180°, TangleCut Antienrosco, Borda Dupla, Autolimpeza com Lavagem e Secagem a 90°C, Água Fresca Contínua, 35 min, 127V",
-      "price": 2474,
-      "originalPrice": 3299,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/61xF9EnxyoL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0GY4H64Y1?tag=garimpodeo0b2-20",
-      "postedAt": 1798312088198
     }
   ]
 }
