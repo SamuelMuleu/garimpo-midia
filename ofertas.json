@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T19:24:47.884Z",
+  "updatedAt": "2026-12-29T19:44:47.985Z",
   "offers": [
+    {
+      "id": "amazon:B081DK4Y9S",
+      "store": "amazon",
+      "title": "Ar-Condicionado Split HW G-Side Auto Inverter Wi-Fi Gree 12.000 BTUs R-32 Só Frio R-32 220V",
+      "price": 2399,
+      "originalPrice": 2989.28,
+      "discount": 20,
+      "image": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=garimpodeo0b2-20",
+      "postedAt": 1798573127964
+    },
     {
       "id": "shopee:42356821250",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/61MhdAjJQWL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CYTCQZQC?tag=garimpodeo0b2-20",
       "postedAt": 1798466593929
-    },
-    {
-      "id": "shopee:18897796293",
-      "store": "shopee",
-      "title": "Almofada de Viagem H Para Carro Com Travesseiro Cinto De Segurança para Criança",
-      "price": 79.99,
-      "originalPrice": 166.65,
-      "discount": 52,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke8zmgbkoht1e",
-      "link": "https://s.shopee.com.br/8KsBo4euDW",
-      "postedAt": 1798464760938
     }
   ]
 }
