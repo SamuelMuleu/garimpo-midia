@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T17:24:47.459Z",
+  "updatedAt": "2026-12-29T17:44:47.529Z",
   "offers": [
+    {
+      "id": "shopee:23698786124",
+      "store": "shopee",
+      "title": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
+      "price": 31.99,
+      "originalPrice": 69.54,
+      "discount": 54,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
+      "link": "https://s.shopee.com.br/80FNApiRZY",
+      "postedAt": 1798565808022,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB66055148",
       "store": "ml",
@@ -435,17 +447,6 @@
       "link": "https://s.shopee.com.br/1gLHrp4Hk6",
       "postedAt": 1798459271135,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB75625924",
-      "store": "ml",
-      "title": "Mochila sem gênero, impermeável, reforçada, com capacidade ampliada de 30-42L, adequada para portátil, viagens diárias, cor preta",
-      "price": 65.6,
-      "originalPrice": 216,
-      "discount": 70,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-AB.webp",
-      "link": "https://meli.la/28TWwXC",
-      "postedAt": 1798457447970
     }
   ]
 }
