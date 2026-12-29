@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T20:44:48.204Z",
+  "updatedAt": "2026-12-29T21:24:48.345Z",
   "offers": [
+    {
+      "id": "amazon:B0FPBR8V26",
+      "store": "amazon",
+      "title": "PHILIPS, Smart TV Ambilight 50\" 4K, Titan OS, 50PUG8100/78, Comando de Voz, HDR10+/Dolby Atmos, VRR/ALLM, Bluetooth",
+      "price": 2188.89,
+      "originalPrice": 2899,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FPBR8V26?tag=garimpodeo0b2-20",
+      "postedAt": 1798578620832
+    },
     {
       "id": "shopee:23995046606",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/41JXn1nkYLL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BD641B52?tag=garimpodeo0b2-20",
       "postedAt": 1798472083929
-    },
-    {
-      "id": "shopee:58215800426",
-      "store": "shopee",
-      "title": "Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco",
-      "price": 19.71,
-      "originalPrice": 65.7,
-      "discount": 70,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
-      "link": "https://s.shopee.com.br/4VfT2Siau9",
-      "postedAt": 1798470252187
     }
   ]
 }
