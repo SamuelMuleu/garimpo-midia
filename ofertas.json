@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T22:44:48.637Z",
+  "updatedAt": "2026-12-29T23:24:48.804Z",
   "offers": [
+    {
+      "id": "ml:MLB5173616898",
+      "store": "ml",
+      "title": "Kit 6 Pares Meias Puma De Cano Médio Sport Original Algodão",
+      "price": 49.99,
+      "originalPrice": 156.63,
+      "discount": 68,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_906506-MLB109961520833_042026-AB-kit-6-pares-meias-puma-de-cano-medio-sport-original-algodo.webp",
+      "link": "https://meli.la/17uPWVP",
+      "postedAt": 1798585951764
+    },
     {
       "id": "amazon:B07K986YLL",
       "store": "amazon",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_650618-MLA114740989652_082026-AB.webp",
       "link": "https://meli.la/1wHQsLg",
       "postedAt": 1798479409758
-    },
-    {
-      "id": "amazon:B0977SH2WT",
-      "store": "amazon",
-      "title": "NexGard SPECTRA Antipulgas e Vermífugo para Cães de 30,1 a 60kg - 1 tablete",
-      "price": 96.77,
-      "originalPrice": 190,
-      "discount": 49,
-      "image": "https://m.media-amazon.com/images/I/61QSedOZ-2L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0977SH2WT?tag=garimpodeo0b2-20",
-      "postedAt": 1798477571728
     }
   ]
 }
