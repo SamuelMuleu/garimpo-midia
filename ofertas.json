@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T16:44:47.287Z",
+  "updatedAt": "2026-12-29T17:24:47.459Z",
   "offers": [
+    {
+      "id": "ml:MLB66055148",
+      "store": "ml",
+      "title": "Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb",
+      "price": 917.1,
+      "originalPrice": 1999,
+      "discount": 54,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_778452-MLA107805437109_022026-AB.webp",
+      "link": "https://meli.la/2W823hc",
+      "postedAt": 1798563985454
+    },
     {
       "id": "amazon:B0FQJYVN8J",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_764106-MLB122149406355_112026-AB.webp",
       "link": "https://meli.la/28TWwXC",
       "postedAt": 1798457447970
-    },
-    {
-      "id": "amazon:B07L63Y3PT",
-      "store": "amazon",
-      "title": "Colgate Tripla Ação Menta Original Creme Dental, 6 x 90 g | Proteção Contra Cáries com Flúor, Ação Clareadora, Sabor Refrescante de Menta, Embalagem com 6 Tubos",
-      "price": 24.6,
-      "originalPrice": 36.77,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/81gvHGbsTHL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B07L63Y3PT?tag=garimpodeo0b2-20",
-      "postedAt": 1798455613158
     }
   ]
 }
