@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T14:44:16.850Z",
+  "updatedAt": "2026-12-29T15:04:23.325Z",
   "offers": [
+    {
+      "id": "amazon:B0CQNSVCX4",
+      "store": "amazon",
+      "title": "Bicicleta ergométrica com monitor LCDD Z-006",
+      "price": 595.62,
+      "originalPrice": 839,
+      "discount": 29,
+      "image": "https://m.media-amazon.com/images/I/61sVh-5E1sL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0CQNSVCX4?tag=garimpodeo0b2-20",
+      "postedAt": 1798556660163
+    },
     {
       "id": "shopee:58219283002",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/41Z-lBJNJJL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B08JXHPBTX?tag=garimpodeo0b2-20",
       "postedAt": 1798414957546
-    },
-    {
-      "id": "shopee:58267719064",
-      "store": "shopee",
-      "title": "22M Cordão de Luz Solar LED Natal Estrela Floco de Neve Árvore Decoração para Jardim e Varanda",
-      "price": 79,
-      "originalPrice": 158,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mb-msv7hhk4hds754",
-      "link": "https://s.shopee.com.br/2VuOrM173D",
-      "postedAt": 1798413127452
     }
   ]
 }
