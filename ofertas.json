@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T23:24:48.804Z",
+  "updatedAt": "2026-12-29T23:44:48.857Z",
   "offers": [
+    {
+      "id": "shopee:58200675660",
+      "store": "shopee",
+      "title": "Kit 2 Organizador de Entressangrias para Carro - Preto e Branco - Maximize o Espaço no Seu Veículo",
+      "price": 28.66,
+      "originalPrice": 47.77,
+      "discount": 40,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5jgvhvq96tf5",
+      "link": "https://s.shopee.com.br/5VY3xbtP7e",
+      "postedAt": 1798587770663
+    },
     {
       "id": "ml:MLB5173616898",
       "store": "ml",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81zua-ml5asyq93m6f6c",
       "link": "https://s.shopee.com.br/115b4b6p5m",
       "postedAt": 1798481232546
-    },
-    {
-      "id": "ml:MLB53871179",
-      "store": "ml",
-      "title": "Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller",
-      "price": 127.8,
-      "originalPrice": 250,
-      "discount": 49,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_650618-MLA114740989652_082026-AB.webp",
-      "link": "https://meli.la/1wHQsLg",
-      "postedAt": 1798479409758
     }
   ]
 }
