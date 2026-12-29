@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T13:44:16.624Z",
+  "updatedAt": "2026-12-29T14:04:16.684Z",
   "offers": [
+    {
+      "id": "ml:MLB77311415",
+      "store": "ml",
+      "title": "Pistola Fixação Finca Pino Grampeador E Pregador Para Concreto Aço Drywal Gesso Parede Com Maleta Com Acessorios E Oculos Epi",
+      "price": 56.69,
+      "originalPrice": 199.99,
+      "discount": 72,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900397-MLA124099579569_122026-AB.webp",
+      "link": "https://meli.la/1mv6Unv",
+      "postedAt": 1798553004798
+    },
     {
       "id": "amazon:B0H63NKGQZ",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_823026-MLA109460078637_032026-AB.webp",
       "link": "https://meli.la/1s7z7V4",
       "postedAt": 1798411302231
-    },
-    {
-      "id": "amazon:B096ZSTRJC",
-      "store": "amazon",
-      "title": "Tira-Manchas em Pó para Roupas Brancas Vanish Oxi Action, 2,5kg | Crystal White, Refil, Sem Cloro, Com Percarbonato, Remove Manchas Difíceis",
-      "price": 66,
-      "originalPrice": 141.9,
-      "discount": 53,
-      "image": "https://m.media-amazon.com/images/I/81nBp9NoWeL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B096ZSTRJC?tag=garimpodeo0b2-20",
-      "postedAt": 1798409470472
     }
   ]
 }
