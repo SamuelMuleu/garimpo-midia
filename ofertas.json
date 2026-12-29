@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T15:44:47.074Z",
+  "updatedAt": "2026-12-29T16:24:47.238Z",
   "offers": [
+    {
+      "id": "shopee:23899265637",
+      "store": "shopee",
+      "title": "Assento de Segurança Infantil Portátil para Bebês, Adequado para Uso no Carro, Almofada para Idade 2 A 6 ANOS",
+      "price": 88.5,
+      "originalPrice": 140.48,
+      "discount": 37,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjeaff61b18ja4",
+      "link": "https://s.shopee.com.br/A00SVbdOzj",
+      "postedAt": 1798560317172,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB43353591",
       "store": "ml",
@@ -435,17 +447,6 @@
       "link": "https://s.shopee.com.br/4VfTF1tUzP",
       "postedAt": 1798418618423,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB34140594",
-      "store": "ml",
-      "title": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
-      "price": 188,
-      "originalPrice": 397.89,
-      "discount": 53,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_802647-MLA99864314199_112025-AB.webp",
-      "link": "https://meli.la/1qzAbNZ",
-      "postedAt": 1798416800899
     }
   ]
 }
