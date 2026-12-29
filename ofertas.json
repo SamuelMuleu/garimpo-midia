@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T21:44:48.418Z",
+  "updatedAt": "2026-12-29T22:24:48.569Z",
   "offers": [
+    {
+      "id": "shopee:23897069192",
+      "store": "shopee",
+      "title": "Almofada Protetor Cinto Segurança Infantil Descanso Conforto para cabeça pescoço Antialérgico",
+      "price": 24.89,
+      "originalPrice": 49.78,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mu9cvs8w36kg09",
+      "link": "https://s.shopee.com.br/30qhDe1Ti7",
+      "postedAt": 1798582278512,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB2631911771",
       "store": "ml",
@@ -436,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mekes9yq4nwh0a",
       "link": "https://s.shopee.com.br/3qPno2Y1pN",
       "postedAt": 1798475741588
-    },
-    {
-      "id": "ml:MLB7173653756",
-      "store": "ml",
-      "title": "Jogo 19 Peças Facas Concha Colher Silicone Organizador Tábua",
-      "price": 86.67,
-      "originalPrice": 200,
-      "discount": 57,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_719159-MLB121945698285_112026-AB-jogo-19-pecas-facas-concha-colher-silicone-organizador-tabua-preto.webp",
-      "link": "https://meli.la/1c7NhX6",
-      "postedAt": 1798473916116
     }
   ]
 }
