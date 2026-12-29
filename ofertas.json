@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T12:04:16.220Z",
+  "updatedAt": "2026-12-29T12:44:16.398Z",
   "offers": [
+    {
+      "id": "ml:MLB73554992",
+      "store": "ml",
+      "title": "Umidificador de Ar 2,5L Elétrico Difusor Ambiente Ultrassônico Bivolt Branco Importway Iwele063br",
+      "price": 59.9,
+      "originalPrice": 149.9,
+      "discount": 60,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_616463-MLA112061118650_062026-AB.webp",
+      "link": "https://meli.la/1WwPKnz",
+      "postedAt": 1798547510708
+    },
     {
       "id": "amazon:B0FX65C59X",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_945436-MLA100025553119_122025-AB.webp",
       "link": "https://meli.la/2nFPQ9q",
       "postedAt": 1798405814533
-    },
-    {
-      "id": "amazon:B07SN4BQTB",
-      "store": "amazon",
-      "title": "Máscara Capilar Kérastase Discipline Oléo-Relax, 200ml | Reparação da Fibra por até 24h, Ação Antivolume, Fios Indisciplinados, Cacheados, Ondulados e Secos, Toque Macio",
-      "price": 269.9,
-      "originalPrice": 339,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/61oWIKowCsL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B07SN4BQTB?tag=garimpodeo0b2-20",
-      "postedAt": 1798403980010
     }
   ]
 }
