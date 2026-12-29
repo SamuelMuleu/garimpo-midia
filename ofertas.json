@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T16:24:47.238Z",
+  "updatedAt": "2026-12-29T16:44:47.287Z",
   "offers": [
+    {
+      "id": "amazon:B0FQJYVN8J",
+      "store": "amazon",
+      "title": "Drone DJI Mini 5 Pro Fly More Combo (Com tela) BR - DJI067 | Drone 4K para iniciantes: detecção omnidirecional de obstáculos, ActiveTrack em 360°, giro do gimbal de 225°, 3 baterias",
+      "price": 8149.99,
+      "originalPrice": 10990,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/619qinYOArL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FQJYVN8J?tag=garimpodeo0b2-20",
+      "postedAt": 1798562147272
+    },
     {
       "id": "shopee:23899265637",
       "store": "shopee",
@@ -435,18 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/81gvHGbsTHL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07L63Y3PT?tag=garimpodeo0b2-20",
       "postedAt": 1798455613158
-    },
-    {
-      "id": "shopee:22198020270",
-      "store": "shopee",
-      "title": "Árvore de Natal Pinheiro Verde 60cm ou 120 cm  com 50 e 100 Galhos",
-      "price": 24.99,
-      "originalPrice": 43.09,
-      "discount": 42,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mtfhcncjw7b61e",
-      "link": "https://s.shopee.com.br/4VfTF1tUzP",
-      "postedAt": 1798418618423,
-      "priceFrom": true
     }
   ]
 }
