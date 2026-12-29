@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T00:43:50.082Z",
+  "updatedAt": "2026-12-29T11:04:16.005Z",
   "offers": [
+    {
+      "id": "ml:MLB66400142",
+      "store": "ml",
+      "title": "Compressor De Ar Compacto 150 Psi Para Pneus De Portátil Leves Air Pump Auxiliar De Partida Veículos E Powerbank",
+      "price": 157.99,
+      "originalPrice": 449.98,
+      "discount": 65,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_851100-MLA110753267688_052026-AB.webp",
+      "link": "https://meli.la/2VCf8oB",
+      "postedAt": 1798542028742
+    },
     {
       "id": "amazon:B0G3XB3GJF",
       "store": "amazon",
@@ -434,17 +445,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_929681-MLA99450771766_112025-AB.webp",
       "link": "https://meli.la/1Nbo8Wp",
       "postedAt": 1798400321381
-    },
-    {
-      "id": "amazon:B0050J4DOU",
-      "store": "amazon",
-      "title": "Impressora Multifuncional HP Smart Tank 583 Tanque de Tinta Colorida Wi-Fi com autorreparo, USB - Impressora, Copiadora e Scanner Cor: ‎Branco (4A8D8A)",
-      "price": 786,
-      "originalPrice": 999,
-      "discount": 21,
-      "image": "https://m.media-amazon.com/images/I/71ZmCxdw0hL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0050J4DOU?tag=garimpodeo0b2-20",
-      "postedAt": 1798398486455
     }
   ]
 }
