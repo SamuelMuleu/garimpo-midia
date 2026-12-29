@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T11:44:16.165Z",
+  "updatedAt": "2026-12-29T12:04:16.220Z",
   "offers": [
+    {
+      "id": "amazon:B0FX65C59X",
+      "store": "amazon",
+      "title": "Barbie Signature Boneca de Coleção Marilyn Monroe 6Y+",
+      "price": 281.99,
+      "originalPrice": 699.99,
+      "discount": 60,
+      "image": "https://m.media-amazon.com/images/I/71YEVBWXpaL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FX65C59X?tag=garimpodeo0b2-20",
+      "postedAt": 1798545678942
+    },
     {
       "id": "shopee:58202717262",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/61oWIKowCsL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07SN4BQTB?tag=garimpodeo0b2-20",
       "postedAt": 1798403980010
-    },
-    {
-      "id": "shopee:19598318228",
-      "store": "shopee",
-      "title": "Bola Decorativa De Natal Temática Led Bolinha Natalina Iluminada Para Árvore Decoração",
-      "price": 21.58,
-      "originalPrice": 59.94,
-      "discount": 64,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825bc-mtl4cmxvl1xfc1",
-      "link": "https://s.shopee.com.br/9ARInbbjWd",
-      "postedAt": 1798402146702
     }
   ]
 }
