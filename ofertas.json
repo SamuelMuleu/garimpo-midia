@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T18:44:47.756Z",
+  "updatedAt": "2026-12-29T19:24:47.884Z",
   "offers": [
+    {
+      "id": "shopee:42356821250",
+      "store": "shopee",
+      "title": "Babuche Infantil Sandálias infantis Meninos Meninas Bebê Desenhos Animados EVA Leve Antiderrapante chinelos Banheiro",
+      "price": 39,
+      "originalPrice": 72.22,
+      "discount": 46,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mb10wp701cx89c",
+      "link": "https://s.shopee.com.br/LpwzqECbW",
+      "postedAt": 1798571297870,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB66637233",
       "store": "ml",
@@ -435,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mke8zmgbkoht1e",
       "link": "https://s.shopee.com.br/8KsBo4euDW",
       "postedAt": 1798464760938
-    },
-    {
-      "id": "ml:MLB25336599",
-      "store": "ml",
-      "title": "Ração Quatree Life Gatos Ad Salmão 10,1kg (sem Transgênicos)",
-      "price": 114.9,
-      "originalPrice": 277.9,
-      "discount": 59,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_930342-MLA99833216367_112025-AB.webp",
-      "link": "https://meli.la/2w6GmUu",
-      "postedAt": 1798462935356
     }
   ]
 }
