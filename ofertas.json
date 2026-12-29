@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T23:43:43.256Z",
+  "updatedAt": "2026-12-29T00:23:43.429Z",
   "offers": [
+    {
+      "id": "shopee:21198286873",
+      "store": "shopee",
+      "title": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
+      "price": 27.3,
+      "originalPrice": 39,
+      "discount": 30,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
+      "link": "https://s.shopee.com.br/AAJrkoaCAv",
+      "postedAt": 1798503194179,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB65319819",
       "store": "ml",
@@ -434,17 +446,6 @@
       "link": "https://s.shopee.com.br/8AYlblfXYT",
       "postedAt": 1798396656854,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB62101338",
-      "store": "ml",
-      "title": "Kit Amend Seca Sem Frizz + Acidificante O Queridinho",
-      "price": 59.99,
-      "originalPrice": 125.27,
-      "discount": 52,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_692277-MLA97684426532_112025-AB.webp",
-      "link": "https://meli.la/2KzemEz",
-      "postedAt": 1798394833460
     }
   ]
 }
