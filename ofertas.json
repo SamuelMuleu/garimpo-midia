@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T13:04:16.443Z",
+  "updatedAt": "2026-12-29T13:44:16.624Z",
   "offers": [
+    {
+      "id": "amazon:B0H63NKGQZ",
+      "store": "amazon",
+      "title": "Ventilador de Coluna Turbo 10P 40cm Preto/Prata 220V 150W, Ventilsol",
+      "price": 175.58,
+      "originalPrice": 279.9,
+      "discount": 37,
+      "image": "https://m.media-amazon.com/images/I/51FNvklh9AL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0H63NKGQZ?tag=garimpodeo0b2-20",
+      "postedAt": 1798551166588
+    },
     {
       "id": "shopee:48216232287",
       "store": "shopee",
@@ -435,17 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/81nBp9NoWeL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B096ZSTRJC?tag=garimpodeo0b2-20",
       "postedAt": 1798409470472
-    },
-    {
-      "id": "shopee:58269172813",
-      "store": "shopee",
-      "title": "MACAQUINHO FEMININO FITNESS ACADEMIA BLOGUERA CURTO POLIAMIDA ZERO TRANSPARENCIA MODA FASHION TREINO CORRIDA BLOGUEIRA",
-      "price": 44.99,
-      "originalPrice": 93.73,
-      "discount": 52,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mth2f7uwg3yb35",
-      "link": "https://s.shopee.com.br/4qIJddsEJN",
-      "postedAt": 1798407637770
     }
   ]
 }
