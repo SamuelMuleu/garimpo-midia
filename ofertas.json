@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T13:04:51.978Z",
+  "updatedAt": "2026-12-30T13:44:52.138Z",
   "offers": [
+    {
+      "id": "ml:MLB82644897",
+      "store": "ml",
+      "title": "Cadeira Gamer Couro Sintético Ergonômica Estofado Reclinável Altura Ajustável Com Apoio Para Cabeça Lombar e Pés Sweet Studio Cor Preto Gamer",
+      "price": 432.77,
+      "originalPrice": 980,
+      "discount": 56,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_639530-MLA121765001889_112026-AB.webp",
+      "link": "https://meli.la/2KRQYtz",
+      "postedAt": 1798637576637
+    },
     {
       "id": "amazon:B0FH7LY3R4",
       "store": "amazon",
@@ -437,17 +448,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_658115-MLA118603152228_102026-AB.webp",
       "link": "https://meli.la/1Gyu5Lq",
       "postedAt": 1798495878173
-    },
-    {
-      "id": "amazon:B0G43WNX6Q",
-      "store": "amazon",
-      "title": "Pista de Corrida Hot Wheels Sprint F1, A partir de 4 anos",
-      "price": 219.99,
-      "originalPrice": 599.99,
-      "discount": 63,
-      "image": "https://m.media-amazon.com/images/I/81btVeYqagL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0G43WNX6Q?tag=garimpodeo0b2-20",
-      "postedAt": 1798494045623
     }
   ]
 }
