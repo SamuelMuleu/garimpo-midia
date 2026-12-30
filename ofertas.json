@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T21:44:53.998Z",
+  "updatedAt": "2026-12-30T22:24:54.158Z",
   "offers": [
+    {
+      "id": "amazon:B0GY5JL5TD",
+      "store": "amazon",
+      "title": "Freezer Horizontal Electrolux Inverter Tripla Ação 197 Litros Hb200 Branco - Bivolt",
+      "price": 1678.93,
+      "originalPrice": 2230.1,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/31ADoXyJtrL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0GY5JL5TD?tag=garimpodeo0b2-20",
+      "postedAt": 1798668688528
+    },
     {
       "id": "shopee:22098878065",
       "store": "shopee",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/619qinYOArL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FQJYVN8J?tag=garimpodeo0b2-20",
       "postedAt": 1798562147272
-    },
-    {
-      "id": "shopee:23899265637",
-      "store": "shopee",
-      "title": "Assento de Segurança Infantil Portátil para Bebês, Adequado para Uso no Carro, Almofada para Idade 2 A 6 ANOS",
-      "price": 88.5,
-      "originalPrice": 140.48,
-      "discount": 37,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjeaff61b18ja4",
-      "link": "https://s.shopee.com.br/A00SVbdOzj",
-      "postedAt": 1798560317172,
-      "priceFrom": true
     }
   ]
 }
