@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T00:44:49.072Z",
+  "updatedAt": "2026-12-30T11:04:51.525Z",
   "offers": [
+    {
+      "id": "shopee:49955513711",
+      "store": "shopee",
+      "title": "Almofadinha de Pescoço Baby para Viagem Apoio de Cabeça em Algodão",
+      "price": 29.9,
+      "originalPrice": 56.42,
+      "discount": 47,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mldjuo1or30lc1",
+      "link": "https://s.shopee.com.br/7fcZI7YuDZ",
+      "postedAt": 1798628422082
+    },
     {
       "id": "ml:MLB25929487",
       "store": "ml",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81ztd-ml5asyq8xzwnbc",
       "link": "https://s.shopee.com.br/907sbIcMra",
       "postedAt": 1798486722310
-    },
-    {
-      "id": "ml:MLB67809777",
-      "store": "ml",
-      "title": "Jogo da vida - Brunet, Tiago - Editora Planeta - Capa Mole",
-      "price": 34.04,
-      "originalPrice": 58.89,
-      "discount": 42,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_822579-MLA109405305980_042026-AB.webp",
-      "link": "https://meli.la/1HQF4di",
-      "postedAt": 1798484896766
     }
   ]
 }
