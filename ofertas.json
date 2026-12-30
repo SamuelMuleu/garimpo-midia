@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T17:44:53.036Z",
+  "updatedAt": "2026-12-30T18:24:53.202Z",
   "offers": [
+    {
+      "id": "ml:MLB7619525298",
+      "store": "ml",
+      "title": "Jogo De Facas 5 Peças Aço Inox Cabo Preto Tramontina",
+      "price": 55.9,
+      "originalPrice": 92.15,
+      "discount": 39,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_969592-MLB116001741872_092026-AB-jogo-de-facas-5-pecas-aco-inox-cabo-preto-tramontina-preto.webp",
+      "link": "https://meli.la/128PW4i",
+      "postedAt": 1798654050989
+    },
     {
       "id": "amazon:B0HGGNZY3Y",
       "store": "amazon",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_616463-MLA112061118650_062026-AB.webp",
       "link": "https://meli.la/1WwPKnz",
       "postedAt": 1798547510708
-    },
-    {
-      "id": "amazon:B0FX65C59X",
-      "store": "amazon",
-      "title": "Barbie Signature Boneca de Coleção Marilyn Monroe 6Y+",
-      "price": 281.99,
-      "originalPrice": 699.99,
-      "discount": 60,
-      "image": "https://m.media-amazon.com/images/I/71YEVBWXpaL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FX65C59X?tag=garimpodeo0b2-20",
-      "postedAt": 1798545678942
     }
   ]
 }
