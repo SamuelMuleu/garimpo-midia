@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T15:04:52.409Z",
+  "updatedAt": "2026-12-30T15:44:52.585Z",
   "offers": [
+    {
+      "id": "shopee:58222477447",
+      "store": "shopee",
+      "title": "Balão De Água Kit 111/222/333/444/555 Bexiga Guerra Splash Ball Enche Rápido Verão Piscina Festa Infantil",
+      "price": 15.9,
+      "originalPrice": 26.07,
+      "discount": 39,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mv9125w2g2rkc0",
+      "link": "https://s.shopee.com.br/9KknHBSYqF",
+      "postedAt": 1798644892561,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB7024923410",
       "store": "ml",
@@ -436,17 +448,6 @@
       "link": "https://s.shopee.com.br/AAJrkoaCAv",
       "postedAt": 1798503194179,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB65319819",
-      "store": "ml",
-      "title": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 120hz, Ultrarresistente - Chumbo",
-      "price": 1598,
-      "originalPrice": 3299,
-      "discount": 52,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_859554-MLA106048223542_022026-AB.webp",
-      "link": "https://meli.la/2p5LMqM",
-      "postedAt": 1798501370868
     }
   ]
 }
