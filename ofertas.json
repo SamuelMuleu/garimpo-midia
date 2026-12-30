@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T19:24:53.420Z",
+  "updatedAt": "2026-12-30T19:44:53.527Z",
   "offers": [
+    {
+      "id": "ml:MLB66224096",
+      "store": "ml",
+      "title": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
+      "price": 3592,
+      "originalPrice": 5799,
+      "discount": 38,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_862202-MLA113250060952_072026-AB.webp",
+      "link": "https://meli.la/1s2Xz8S",
+      "postedAt": 1798659538926
+    },
     {
       "id": "amazon:B0DZFHTWW2",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_900397-MLA124099579569_122026-AB.webp",
       "link": "https://meli.la/1mv6Unv",
       "postedAt": 1798553004798
-    },
-    {
-      "id": "amazon:B0H63NKGQZ",
-      "store": "amazon",
-      "title": "Ventilador de Coluna Turbo 10P 40cm Preto/Prata 220V 150W, Ventilsol",
-      "price": 175.58,
-      "originalPrice": 279.9,
-      "discount": 37,
-      "image": "https://m.media-amazon.com/images/I/51FNvklh9AL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0H63NKGQZ?tag=garimpodeo0b2-20",
-      "postedAt": 1798551166588
     }
   ]
 }
