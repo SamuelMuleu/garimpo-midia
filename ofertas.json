@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T23:24:54.392Z",
+  "updatedAt": "2026-12-30T23:44:54.441Z",
   "offers": [
+    {
+      "id": "amazon:B0H5MJ9KY8",
+      "store": "amazon",
+      "title": "Micro-ondas Philco 20L Pintura Limpa Fácil PMO24S 127v | Pintura Limpa Fácil, Função Descongelar, Prato Giratório, Painel com Botões",
+      "price": 479,
+      "originalPrice": 635,
+      "discount": 25,
+      "image": "https://m.media-amazon.com/images/I/61PBBx22sGL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0H5MJ9KY8?tag=garimpodeo0b2-20",
+      "postedAt": 1798674174446
+    },
     {
       "id": "shopee:58206209035",
       "store": "shopee",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/31Hbd0v9ANL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CVR1JLN4?tag=garimpodeo0b2-20",
       "postedAt": 1798567640444
-    },
-    {
-      "id": "shopee:23698786124",
-      "store": "shopee",
-      "title": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
-      "price": 31.99,
-      "originalPrice": 69.54,
-      "discount": 54,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
-      "link": "https://s.shopee.com.br/80FNApiRZY",
-      "postedAt": 1798565808022,
-      "priceFrom": true
     }
   ]
 }
