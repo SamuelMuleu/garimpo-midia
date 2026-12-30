@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T15:44:52.585Z",
+  "updatedAt": "2026-12-30T16:24:52.753Z",
   "offers": [
+    {
+      "id": "amazon:B001P4WGGQ",
+      "store": "amazon",
+      "title": "Whisky Chivas Regal 18 anos Escocês - 750 ml",
+      "price": 345,
+      "originalPrice": 664.9,
+      "discount": 48,
+      "image": "https://m.media-amazon.com/images/I/513znrzg3AL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B001P4WGGQ?tag=garimpodeo0b2-20",
+      "postedAt": 1798646725895
+    },
     {
       "id": "shopee:58222477447",
       "store": "shopee",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/61oBDeGhx7L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0G3XB3GJF?tag=garimpodeo0b2-20",
       "postedAt": 1798505027024
-    },
-    {
-      "id": "shopee:21198286873",
-      "store": "shopee",
-      "title": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
-      "price": 27.3,
-      "originalPrice": 39,
-      "discount": 30,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
-      "link": "https://s.shopee.com.br/AAJrkoaCAv",
-      "postedAt": 1798503194179,
-      "priceFrom": true
     }
   ]
 }
