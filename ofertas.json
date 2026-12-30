@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T16:44:52.806Z",
+  "updatedAt": "2026-12-30T17:24:52.981Z",
   "offers": [
+    {
+      "id": "shopee:22698530691",
+      "store": "shopee",
+      "title": "Almofada para Carro Formato H com Cinto de Segurança + BRINDE TRAVESSEIRO",
+      "price": 79.99,
+      "originalPrice": 156.84,
+      "discount": 49,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mek5jgx2qi2qf5",
+      "link": "https://s.shopee.com.br/BWYlTRFlx",
+      "postedAt": 1798650383543
+    },
     {
       "id": "ml:MLB5806556998",
       "store": "ml",
@@ -436,17 +447,6 @@
       "link": "https://s.shopee.com.br/8fV4v9iThL",
       "postedAt": 1798543846913,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB66400142",
-      "store": "ml",
-      "title": "Compressor De Ar Compacto 150 Psi Para Pneus De Portátil Leves Air Pump Auxiliar De Partida Veículos E Powerbank",
-      "price": 157.99,
-      "originalPrice": 449.98,
-      "discount": 65,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_851100-MLA110753267688_052026-AB.webp",
-      "link": "https://meli.la/2VCf8oB",
-      "postedAt": 1798542028742
     }
   ]
 }
