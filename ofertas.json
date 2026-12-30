@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T12:44:51.907Z",
+  "updatedAt": "2026-12-30T13:04:51.978Z",
   "offers": [
+    {
+      "id": "amazon:B0FH7LY3R4",
+      "store": "amazon",
+      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com Alexa, Siri e Google",
+      "price": 249.9,
+      "originalPrice": 399.9,
+      "discount": 38,
+      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=garimpodeo0b2-20",
+      "postedAt": 1798635741976
+    },
     {
       "id": "shopee:42060933352",
       "store": "shopee",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/81btVeYqagL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0G43WNX6Q?tag=garimpodeo0b2-20",
       "postedAt": 1798494045623
-    },
-    {
-      "id": "shopee:50814677005",
-      "store": "shopee",
-      "title": "Almofada de Pescoço Infantil para Carro Apoio de Cabeça Bebê Cadeirinha Travesseiro Confortável para Dormir em ViagensGR",
-      "price": 73,
-      "originalPrice": 100,
-      "discount": 27,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258v-mr0a3actgflx9d",
-      "link": "https://s.shopee.com.br/50blbJtreR",
-      "postedAt": 1798492213716,
-      "priceFrom": true
     }
   ]
 }
