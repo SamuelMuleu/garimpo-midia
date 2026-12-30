@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T22:44:54.231Z",
+  "updatedAt": "2026-12-30T23:24:54.392Z",
   "offers": [
+    {
+      "id": "shopee:58206209035",
+      "store": "shopee",
+      "title": "Espelho Verona Oval Base Reta Corpo Inteiro Com Moldura em Couro Premium 120x50 Sala Quarto",
+      "price": 99.9,
+      "originalPrice": 322.26,
+      "discount": 69,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mvyy79o01v5vbb",
+      "link": "https://s.shopee.com.br/7VJ9nntUVu",
+      "postedAt": 1798672344346,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB31064407",
       "store": "ml",
@@ -436,17 +448,6 @@
       "link": "https://s.shopee.com.br/80FNApiRZY",
       "postedAt": 1798565808022,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB66055148",
-      "store": "ml",
-      "title": "Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb",
-      "price": 917.1,
-      "originalPrice": 1999,
-      "discount": 54,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_778452-MLA107805437109_022026-AB.webp",
-      "link": "https://meli.la/2W823hc",
-      "postedAt": 1798563985454
     }
   ]
 }
