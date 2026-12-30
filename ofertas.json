@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T12:04:51.750Z",
+  "updatedAt": "2026-12-30T12:44:51.907Z",
   "offers": [
+    {
+      "id": "shopee:42060933352",
+      "store": "shopee",
+      "title": "Babuche Infantil Sandálias Infantis Meninos Meninas Material EVA Sapatos infantis de desenho animado",
+      "price": 29.15,
+      "originalPrice": 72.87,
+      "discount": 60,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mb0tild2ykrw9a",
+      "link": "https://s.shopee.com.br/AAJtWBbdeM",
+      "postedAt": 1798633911837,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB54396974",
       "store": "ml",
@@ -437,17 +449,6 @@
       "link": "https://s.shopee.com.br/50blbJtreR",
       "postedAt": 1798492213716,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB4656853177",
-      "store": "ml",
-      "title": "Tênis Asics Revelation Original Couro Leve Treino academia",
-      "price": 99.9,
-      "originalPrice": 333,
-      "discount": 70,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_708752-MLB105969578030_022026-AB-tnis-asics-revelation-original-couro-leve-treinoacademia.webp",
-      "link": "https://meli.la/1o2PWrh",
-      "postedAt": 1798490390430
     }
   ]
 }
