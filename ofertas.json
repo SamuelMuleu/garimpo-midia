@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T16:24:52.753Z",
+  "updatedAt": "2026-12-30T16:44:52.806Z",
   "offers": [
+    {
+      "id": "ml:MLB5806556998",
+      "store": "ml",
+      "title": "Kit 3un Gelo 500ml Reutilizável Para Cooler Gel Artificial",
+      "price": 21.9,
+      "originalPrice": 39.97,
+      "discount": 45,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_696967-MLB95227754287_102025-AB-kit-3un-gelo-500ml-reutilizavel-para-cooler-gel-artificial-azul.webp",
+      "link": "https://meli.la/32L5UdM",
+      "postedAt": 1798648557599
+    },
     {
       "id": "amazon:B001P4WGGQ",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_851100-MLA110753267688_052026-AB.webp",
       "link": "https://meli.la/2VCf8oB",
       "postedAt": 1798542028742
-    },
-    {
-      "id": "amazon:B0G3XB3GJF",
-      "store": "amazon",
-      "title": "Kit de Construção Hot Wheels Brick Shop, Speed Lamborghini Huracan Sterrato, Acabamentos Realistas, Acompanhas Itens para Personalização, para Crianças a Partir de 10 Anos",
-      "price": 90.99,
-      "originalPrice": 239.99,
-      "discount": 62,
-      "image": "https://m.media-amazon.com/images/I/61oBDeGhx7L._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0G3XB3GJF?tag=garimpodeo0b2-20",
-      "postedAt": 1798505027024
     }
   ]
 }
