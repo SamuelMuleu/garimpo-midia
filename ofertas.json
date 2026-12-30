@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T20:44:53.757Z",
+  "updatedAt": "2026-12-30T21:24:53.912Z",
   "offers": [
+    {
+      "id": "ml:MLB65374941",
+      "store": "ml",
+      "title": "Balança Corporal Bioimpedância Inteligente Bluetooth Com App Tela Lcd Vidro Temperado 180kg Preto Epsilon",
+      "price": 23.89,
+      "originalPrice": 59.99,
+      "discount": 60,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_941738-MLA106814881195_022026-AB.webp",
+      "link": "https://meli.la/2R1B5TQ",
+      "postedAt": 1798665033239
+    },
     {
       "id": "amazon:B0GL78BKT7",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_792236-MLA99401874936_112025-AB.webp",
       "link": "https://meli.la/1utBheT",
       "postedAt": 1798558491202
-    },
-    {
-      "id": "amazon:B0CQNSVCX4",
-      "store": "amazon",
-      "title": "Bicicleta ergométrica com monitor LCDD Z-006",
-      "price": 595.62,
-      "originalPrice": 839,
-      "discount": 29,
-      "image": "https://m.media-amazon.com/images/I/61sVh-5E1sL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0CQNSVCX4?tag=garimpodeo0b2-20",
-      "postedAt": 1798556660163
     }
   ]
 }
