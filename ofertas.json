@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T19:44:53.527Z",
+  "updatedAt": "2026-12-30T20:24:53.673Z",
   "offers": [
+    {
+      "id": "shopee:23095807562",
+      "store": "shopee",
+      "title": "Piscina Playground Infantil Aventura na Floresta 493 Litros Mais 57 Litros Intex",
+      "price": 569.9,
+      "originalPrice": 802.68,
+      "discount": 29,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7qve0-lh83z0np6qlf07",
+      "link": "https://s.shopee.com.br/4VfXvRAkyh",
+      "postedAt": 1798661364191
+    },
     {
       "id": "ml:MLB66224096",
       "store": "ml",
@@ -436,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
       "link": "https://s.shopee.com.br/2gDqp22kO1",
       "postedAt": 1798554827476
-    },
-    {
-      "id": "ml:MLB77311415",
-      "store": "ml",
-      "title": "Pistola Fixação Finca Pino Grampeador E Pregador Para Concreto Aço Drywal Gesso Parede Com Maleta Com Acessorios E Oculos Epi",
-      "price": 56.69,
-      "originalPrice": 199.99,
-      "discount": 72,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900397-MLA124099579569_122026-AB.webp",
-      "link": "https://meli.la/1mv6Unv",
-      "postedAt": 1798553004798
     }
   ]
 }
