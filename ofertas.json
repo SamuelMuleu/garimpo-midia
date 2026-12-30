@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T13:44:52.138Z",
+  "updatedAt": "2026-12-30T14:04:52.194Z",
   "offers": [
+    {
+      "id": "shopee:40579805420",
+      "store": "shopee",
+      "title": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
+      "price": 22.9,
+      "originalPrice": 49.78,
+      "discount": 54,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec",
+      "link": "https://s.shopee.com.br/907w82g50z",
+      "postedAt": 1798639402753
+    },
     {
       "id": "ml:MLB82644897",
       "store": "ml",
@@ -437,17 +448,6 @@
       "link": "https://s.shopee.com.br/6AnizSpQI1",
       "postedAt": 1798497703025,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB81060058",
-      "store": "ml",
-      "title": "Cadeira Escritório Presidente Ergonômica Sweet Studio Preta 507 com Apoio Lombar e Encosto Mesh Premium",
-      "price": 278.73,
-      "originalPrice": 782,
-      "discount": 64,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_658115-MLA118603152228_102026-AB.webp",
-      "link": "https://meli.la/1Gyu5Lq",
-      "postedAt": 1798495878173
     }
   ]
 }
