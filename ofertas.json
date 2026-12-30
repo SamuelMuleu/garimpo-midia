@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T20:24:53.673Z",
+  "updatedAt": "2026-12-30T20:44:53.757Z",
   "offers": [
+    {
+      "id": "amazon:B0GL78BKT7",
+      "store": "amazon",
+      "title": "Depilador a Laser IPL Ulike ME, Resfriamento em Safira, ANVISA, Bivolt | Depilação Rápida e Indolor em Casa, 4 Modos, Até 21 J, Disparo Automático 3x/s, Ice Cooling, Corporal e Facial, Unissex",
+      "price": 2579,
+      "originalPrice": 3499.99,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/61Mla-3gafL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0GL78BKT7?tag=garimpodeo0b2-20",
+      "postedAt": 1798663193748
+    },
     {
       "id": "shopee:23095807562",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/61sVh-5E1sL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CQNSVCX4?tag=garimpodeo0b2-20",
       "postedAt": 1798556660163
-    },
-    {
-      "id": "shopee:58219283002",
-      "store": "shopee",
-      "title": "Almofadas Retangular Laço Natal Decoração Super Elegante",
-      "price": 48.9,
-      "originalPrice": 90.56,
-      "discount": 46,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf",
-      "link": "https://s.shopee.com.br/2gDqp22kO1",
-      "postedAt": 1798554827476
     }
   ]
 }
