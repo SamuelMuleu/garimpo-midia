@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-30T18:24:53.202Z",
+  "updatedAt": "2026-12-30T18:44:53.285Z",
   "offers": [
+    {
+      "id": "shopee:43308102879",
+      "store": "shopee",
+      "title": "Almofada de Viagem Infantil de Pelúcia, Modelos de Bichinhos",
+      "price": 89.4,
+      "originalPrice": 149,
+      "discount": 40,
+      "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvznku5n239j14",
+      "link": "https://s.shopee.com.br/qmFYhOiQ9",
+      "postedAt": 1798655873248,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB7619525298",
       "store": "ml",
@@ -435,17 +447,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-8259o-ms09o3e32qyw6d",
       "link": "https://s.shopee.com.br/4qILP0uUzM",
       "postedAt": 1798549336445
-    },
-    {
-      "id": "ml:MLB73554992",
-      "store": "ml",
-      "title": "Umidificador de Ar 2,5L Elétrico Difusor Ambiente Ultrassônico Bivolt Branco Importway Iwele063br",
-      "price": 59.9,
-      "originalPrice": 149.9,
-      "discount": 60,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_616463-MLA112061118650_062026-AB.webp",
-      "link": "https://meli.la/1WwPKnz",
-      "postedAt": 1798547510708
     }
   ]
 }
