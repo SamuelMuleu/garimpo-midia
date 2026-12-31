@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T00:44:54.687Z",
+  "updatedAt": "2026-12-31T11:04:58.286Z",
   "offers": [
+    {
+      "id": "ml:MLB77018845",
+      "store": "ml",
+      "title": "Smart TV Semp 43\" Full HD Roku TV S42R",
+      "price": 1440,
+      "originalPrice": 6000,
+      "discount": 76,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_675412-MLA114638238378_082026-AB.webp",
+      "link": "https://meli.la/2WqFsCV",
+      "postedAt": 1798714836634
+    },
     {
       "id": "amazon:B0B8KWNK12",
       "store": "amazon",
@@ -435,18 +446,6 @@
       "image": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=garimpodeo0b2-20",
       "postedAt": 1798573127964
-    },
-    {
-      "id": "shopee:42356821250",
-      "store": "shopee",
-      "title": "Babuche Infantil Sandálias infantis Meninos Meninas Bebê Desenhos Animados EVA Leve Antiderrapante chinelos Banheiro",
-      "price": 39,
-      "originalPrice": 72.22,
-      "discount": 46,
-      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mb10wp701cx89c",
-      "link": "https://s.shopee.com.br/LpwzqECbW",
-      "postedAt": 1798571297870,
-      "priceFrom": true
     }
   ]
 }
