@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T20:45:00.584Z",
+  "updatedAt": "2026-12-31T21:25:00.763Z",
   "offers": [
+    {
+      "id": "shopee:22698545578",
+      "store": "shopee",
+      "title": "Almofada Travesseiro De Pescoço Protetor Cervical Descanso Viagem Confortável",
+      "price": 29.87,
+      "originalPrice": 57.44,
+      "discount": 48,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mwqebtjfxh4ze9",
+      "link": "https://s.shopee.com.br/70MuhUzScQ",
+      "postedAt": 1798751430720,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB7174005544",
       "store": "ml",
@@ -438,17 +450,6 @@
       "link": "https://s.shopee.com.br/9KknHBSYqF",
       "postedAt": 1798644892561,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB7024923410",
-      "store": "ml",
-      "title": "Jogo De Xícaras Com Pires 12 Peças 220ml Perola Cafe Cha",
-      "price": 59.49,
-      "originalPrice": 114.8,
-      "discount": 48,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_822618-MLB121675298885_112026-AB-jogo-de-xicaras-com-pires-12-pecas-220ml-perola-cafe-cha.webp",
-      "link": "https://meli.la/2pMt5RV",
-      "postedAt": 1798643070502
     }
   ]
 }
