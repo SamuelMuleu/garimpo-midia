@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T17:24:59.737Z",
+  "updatedAt": "2026-12-31T17:44:59.823Z",
   "offers": [
+    {
+      "id": "amazon:B0D7D6RKV9",
+      "store": "amazon",
+      "title": "Cerveja Stella Artois, Pure Gold, Lata 350ml, Pack com 8 unidades",
+      "price": 38.32,
+      "originalPrice": 55.92,
+      "discount": 31,
+      "image": "https://m.media-amazon.com/images/I/51Ib2PtFQHL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0D7D6RKV9?tag=garimpodeo0b2-20",
+      "postedAt": 1798738619803
+    },
     {
       "id": "shopee:58219981801",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_959802-MLA108910546882_032026-AB.webp",
       "link": "https://meli.la/2ZW4NRo",
       "postedAt": 1798632094947
-    },
-    {
-      "id": "amazon:B0HJ6LNY43",
-      "store": "amazon",
-      "title": "Ar Condicionado Split Hi-Wall Hisense Eco Plus 18000 BTUs Frio Inverter 220",
-      "price": 2698.99,
-      "originalPrice": 4599,
-      "discount": 41,
-      "image": "https://m.media-amazon.com/images/I/51qxQpVw0JL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HJ6LNY43?tag=garimpodeo0b2-20",
-      "postedAt": 1798630254302
     }
   ]
 }
