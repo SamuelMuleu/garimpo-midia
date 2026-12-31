@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T17:44:59.823Z",
+  "updatedAt": "2026-12-31T18:24:59.980Z",
   "offers": [
+    {
+      "id": "ml:MLB18724527",
+      "store": "ml",
+      "title": "Whey Protein Fort 3W Vitafor 900g Sabor Chocolate",
+      "price": 177,
+      "originalPrice": 373,
+      "discount": 53,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_683095-MLA116188539817_082026-AB.webp",
+      "link": "https://meli.la/2HDpML6",
+      "postedAt": 1798740457628
+    },
     {
       "id": "amazon:B0D7D6RKV9",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/AAJtWBbdeM",
       "postedAt": 1798633911837,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB54396974",
-      "store": "ml",
-      "title": "Controle Mine Pro Bluetooth Preto Warrior - Js0093",
-      "price": 49.5,
-      "originalPrice": 199.9,
-      "discount": 75,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_959802-MLA108910546882_032026-AB.webp",
-      "link": "https://meli.la/2ZW4NRo",
-      "postedAt": 1798632094947
     }
   ]
 }
