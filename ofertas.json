@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T19:45:00.351Z",
+  "updatedAt": "2026-12-31T20:25:00.531Z",
   "offers": [
+    {
+      "id": "amazon:B0H7T6Z3G2",
+      "store": "amazon",
+      "title": "JBL Xtreme 5 Caixa de Som Bluetooth Portátil com IA Preta | Bluetooth, USB-C, Auracast, Powerbank Integrado, Até 28h de Bateria, App JBL Portable",
+      "price": 1349.91,
+      "originalPrice": 2245.63,
+      "discount": 40,
+      "image": "https://m.media-amazon.com/images/I/71ozC6iVvJL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0H7T6Z3G2?tag=garimpodeo0b2-20",
+      "postedAt": 1798747772022
+    },
     {
       "id": "ml:MLB46220740",
       "store": "ml",
@@ -438,17 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/61BeWvIzemL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B095JL2PNK?tag=garimpodeo0b2-20",
       "postedAt": 1798641235127
-    },
-    {
-      "id": "shopee:40579805420",
-      "store": "shopee",
-      "title": "Tapete Infantil de Água Inflável para Bebê Sensorial Coordenação Motora Brinquedo Educativo",
-      "price": 22.9,
-      "originalPrice": 49.78,
-      "discount": 54,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec",
-      "link": "https://s.shopee.com.br/907w82g50z",
-      "postedAt": 1798639402753
     }
   ]
 }
