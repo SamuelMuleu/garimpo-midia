@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T19:25:00.297Z",
+  "updatedAt": "2026-12-31T19:45:00.351Z",
   "offers": [
+    {
+      "id": "ml:MLB46220740",
+      "store": "ml",
+      "title": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh",
+      "price": 456.88,
+      "originalPrice": 906.53,
+      "discount": 50,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764756-MLA96570589252_112025-AB.webp",
+      "link": "https://meli.la/2qVDhhr",
+      "postedAt": 1798745945649
+    },
     {
       "id": "amazon:B0BT4X3MJR",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec",
       "link": "https://s.shopee.com.br/907w82g50z",
       "postedAt": 1798639402753
-    },
-    {
-      "id": "ml:MLB82644897",
-      "store": "ml",
-      "title": "Cadeira Gamer Couro Sintético Ergonômica Estofado Reclinável Altura Ajustável Com Apoio Para Cabeça Lombar e Pés Sweet Studio Cor Preto Gamer",
-      "price": 432.77,
-      "originalPrice": 980,
-      "discount": 56,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_639530-MLA121765001889_112026-AB.webp",
-      "link": "https://meli.la/2KRQYtz",
-      "postedAt": 1798637576637
     }
   ]
 }
