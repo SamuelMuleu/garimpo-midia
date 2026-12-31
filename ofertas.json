@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T13:44:58.876Z",
+  "updatedAt": "2026-12-31T14:04:58.983Z",
   "offers": [
+    {
+      "id": "ml:MLB87025281",
+      "store": "ml",
+      "title": "Ventilador Torre Silencioso Sem Hélice Controle Remoto Display LED 5 Velocidades 4 Modos Oscilação 90° Ar Refrescante Verão Portátil Para Quarto Sala Escritório",
+      "price": 409.88,
+      "originalPrice": 1050,
+      "discount": 61,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_781763-MLA121545160144_122026-AB.webp",
+      "link": "https://meli.la/1FQryzp",
+      "postedAt": 1798725822388
+    },
     {
       "id": "amazon:B088Z64C82",
       "store": "amazon",
@@ -436,18 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/61-6uAf8soL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07K986YLL?tag=garimpodeo0b2-20",
       "postedAt": 1798584112052
-    },
-    {
-      "id": "shopee:23897069192",
-      "store": "shopee",
-      "title": "Almofada Protetor Cinto Segurança Infantil Descanso Conforto para cabeça pescoço Antialérgico",
-      "price": 24.89,
-      "originalPrice": 49.78,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mu9cvs8w36kg09",
-      "link": "https://s.shopee.com.br/30qhDe1Ti7",
-      "postedAt": 1798582278512,
-      "priceFrom": true
     }
   ]
 }
