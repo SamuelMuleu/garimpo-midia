@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T18:24:59.980Z",
+  "updatedAt": "2026-12-31T18:45:00.105Z",
   "offers": [
+    {
+      "id": "shopee:58219196530",
+      "store": "shopee",
+      "title": "Mini Jesus Decorativo Trono e Cruz Minimalista Decoração Perfeita de Natal Enfeite para Mesa Aparador e Sala",
+      "price": 17.73,
+      "originalPrice": 42.21,
+      "discount": 58,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mu2kf7yoqmf411",
+      "link": "https://s.shopee.com.br/1D9tJCXGC",
+      "postedAt": 1798742280095,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB18724527",
       "store": "ml",
@@ -437,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=garimpodeo0b2-20",
       "postedAt": 1798635741976
-    },
-    {
-      "id": "shopee:42060933352",
-      "store": "shopee",
-      "title": "Babuche Infantil Sandálias Infantis Meninos Meninas Material EVA Sapatos infantis de desenho animado",
-      "price": 29.15,
-      "originalPrice": 72.87,
-      "discount": 60,
-      "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mb0tild2ykrw9a",
-      "link": "https://s.shopee.com.br/AAJtWBbdeM",
-      "postedAt": 1798633911837,
-      "priceFrom": true
     }
   ]
 }
