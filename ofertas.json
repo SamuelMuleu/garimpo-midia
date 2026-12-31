@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T23:44:54.441Z",
+  "updatedAt": "2026-12-31T00:24:54.620Z",
   "offers": [
+    {
+      "id": "ml:MLB26683686",
+      "store": "ml",
+      "title": "Whey Fort 3w Cookies & Cream 900g Vitafor",
+      "price": 186,
+      "originalPrice": 373,
+      "discount": 50,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_608528-MLA118257241223_092026-AB.webp",
+      "link": "https://meli.la/1cn3i4m",
+      "postedAt": 1798676017751
+    },
     {
       "id": "amazon:B0H5MJ9KY8",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_870227-MLA116260093488_092026-AB.webp",
       "link": "https://meli.la/1WPVGmC",
       "postedAt": 1798569471991
-    },
-    {
-      "id": "amazon:B0CVR1JLN4",
-      "store": "amazon",
-      "title": "Samsung Geladeira Duplex Evolution SmartThings RT42 415L Bivolt Inox",
-      "price": 3568.42,
-      "originalPrice": 4735.79,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31Hbd0v9ANL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0CVR1JLN4?tag=garimpodeo0b2-20",
-      "postedAt": 1798567640444
     }
   ]
 }
