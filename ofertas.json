@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T22:25:00.989Z",
+  "updatedAt": "2026-12-31T22:45:01.086Z",
   "offers": [
+    {
+      "id": "shopee:23199020709",
+      "store": "shopee",
+      "title": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
+      "price": 30.98,
+      "originalPrice": 99.94,
+      "discount": 69,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
+      "link": "https://s.shopee.com.br/W9QUEAdFL",
+      "postedAt": 1798756921083,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB63065118",
       "store": "ml",
@@ -438,17 +450,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mek5jgx2qi2qf5",
       "link": "https://s.shopee.com.br/BWYlTRFlx",
       "postedAt": 1798650383543
-    },
-    {
-      "id": "ml:MLB5806556998",
-      "store": "ml",
-      "title": "Kit 3un Gelo 500ml Reutilizável Para Cooler Gel Artificial",
-      "price": 21.9,
-      "originalPrice": 39.97,
-      "discount": 45,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_696967-MLB95227754287_102025-AB-kit-3un-gelo-500ml-reutilizavel-para-cooler-gel-artificial-azul.webp",
-      "link": "https://meli.la/32L5UdM",
-      "postedAt": 1798648557599
     }
   ]
 }
