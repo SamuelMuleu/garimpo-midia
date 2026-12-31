@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T21:45:00.840Z",
+  "updatedAt": "2026-12-31T22:25:00.989Z",
   "offers": [
+    {
+      "id": "ml:MLB63065118",
+      "store": "ml",
+      "title": "Bicicleta Ergométrica Fitness Para Cardio E Musculação Com Base Cor Preto E Verde 6kg Inercia Marca Sevenfit",
+      "price": 484.99,
+      "originalPrice": 1094,
+      "discount": 56,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_758140-MLA109785994579_032026-AB.webp",
+      "link": "https://meli.la/2QEUhFU",
+      "postedAt": 1798755098839
+    },
     {
       "id": "amazon:B0CSK8WX7L",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_696967-MLB95227754287_102025-AB-kit-3un-gelo-500ml-reutilizavel-para-cooler-gel-artificial-azul.webp",
       "link": "https://meli.la/32L5UdM",
       "postedAt": 1798648557599
-    },
-    {
-      "id": "amazon:B001P4WGGQ",
-      "store": "amazon",
-      "title": "Whisky Chivas Regal 18 anos Escocês - 750 ml",
-      "price": 345,
-      "originalPrice": 664.9,
-      "discount": 48,
-      "image": "https://m.media-amazon.com/images/I/513znrzg3AL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B001P4WGGQ?tag=garimpodeo0b2-20",
-      "postedAt": 1798646725895
     }
   ]
 }
