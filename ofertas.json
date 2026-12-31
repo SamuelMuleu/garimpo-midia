@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T12:04:58.515Z",
+  "updatedAt": "2026-12-31T12:44:58.667Z",
   "offers": [
+    {
+      "id": "ml:MLB52053574",
+      "store": "ml",
+      "title": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi",
+      "price": 945.52,
+      "originalPrice": 2999,
+      "discount": 68,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_948561-MLA99497292352_112025-AB.webp",
+      "link": "https://meli.la/1gAGXYH",
+      "postedAt": 1798720324112
+    },
     {
       "id": "amazon:B07J4J9XKZ",
       "store": "amazon",
@@ -436,17 +447,6 @@
       "image": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FPBR8V26?tag=garimpodeo0b2-20",
       "postedAt": 1798578620832
-    },
-    {
-      "id": "shopee:23995046606",
-      "store": "shopee",
-      "title": "Chinelo Slide Nuvem Unissex Leve Macio Confortável Casual",
-      "price": 29.99,
-      "originalPrice": 49.98,
-      "discount": 40,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825a7-mqc017gre5u44d",
-      "link": "https://s.shopee.com.br/3LTXcG0D2D",
-      "postedAt": 1798576788789
     }
   ]
 }
