@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T21:25:00.763Z",
+  "updatedAt": "2026-12-31T21:45:00.840Z",
   "offers": [
+    {
+      "id": "amazon:B0CSK8WX7L",
+      "store": "amazon",
+      "title": "TCL TABLET NXTPAPER 11 PLUS - Tela de 11,5\" NXTPAPER 2.4K - 256 ROM - 16Gb (8Gb + 8Gb RAM BOOST) -Octacore - 8000 mAh de Bateria - Capa e Caneta",
+      "price": 1854.94,
+      "originalPrice": 2649.59,
+      "discount": 30,
+      "image": "https://m.media-amazon.com/images/I/71+xUjQdsoL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0CSK8WX7L?tag=garimpodeo0b2-20",
+      "postedAt": 1798753260826
+    },
     {
       "id": "shopee:22698545578",
       "store": "shopee",
@@ -438,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/513znrzg3AL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B001P4WGGQ?tag=garimpodeo0b2-20",
       "postedAt": 1798646725895
-    },
-    {
-      "id": "shopee:58222477447",
-      "store": "shopee",
-      "title": "Balão De Água Kit 111/222/333/444/555 Bexiga Guerra Splash Ball Enche Rápido Verão Piscina Festa Infantil",
-      "price": 15.9,
-      "originalPrice": 26.07,
-      "discount": 39,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mv9125w2g2rkc0",
-      "link": "https://s.shopee.com.br/9KknHBSYqF",
-      "postedAt": 1798644892561,
-      "priceFrom": true
     }
   ]
 }
