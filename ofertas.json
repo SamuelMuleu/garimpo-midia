@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T23:25:01.237Z",
+  "updatedAt": "2026-12-31T23:45:01.360Z",
   "offers": [
+    {
+      "id": "ml:MLB19444510",
+      "store": "ml",
+      "title": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCIe 3.0 Desbloqueado Cooler Wraith Stealth Sem Vídeo Integrado",
+      "price": 583.65,
+      "originalPrice": 1220,
+      "discount": 52,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_956174-MLA122186941244_122026-AB.webp",
+      "link": "https://meli.la/19NovpS",
+      "postedAt": 1798760586220
+    },
     {
       "id": "amazon:B0D47Z9ZNW",
       "store": "amazon",
@@ -439,17 +450,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_969592-MLB116001741872_092026-AB-jogo-de-facas-5-pecas-aco-inox-cabo-preto-tramontina-preto.webp",
       "link": "https://meli.la/128PW4i",
       "postedAt": 1798654050989
-    },
-    {
-      "id": "amazon:B0HGGNZY3Y",
-      "store": "amazon",
-      "title": "EA Sports FC 27 - PlayStation 5",
-      "price": 249.9,
-      "originalPrice": 379.9,
-      "discount": 34,
-      "image": "https://m.media-amazon.com/images/I/613x3D832aL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=garimpodeo0b2-20",
-      "postedAt": 1798652213013
     }
   ]
 }
