@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T22:45:01.086Z",
+  "updatedAt": "2026-12-31T23:25:01.237Z",
   "offers": [
+    {
+      "id": "amazon:B0D47Z9ZNW",
+      "store": "amazon",
+      "title": "Cadeirinha Maxi-Cosi, Spinel Plus, com giro 360°, 0 a 36kg, Isofix, Haste Frontal, Painel Eletrônico, Authentic Black",
+      "price": 2754.05,
+      "originalPrice": 3699,
+      "discount": 26,
+      "image": "https://m.media-amazon.com/images/I/51lZa7T0BAL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0D47Z9ZNW?tag=garimpodeo0b2-20",
+      "postedAt": 1798758752422
+    },
     {
       "id": "shopee:23199020709",
       "store": "shopee",
@@ -439,17 +450,6 @@
       "image": "https://m.media-amazon.com/images/I/613x3D832aL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0HGGNZY3Y?tag=garimpodeo0b2-20",
       "postedAt": 1798652213013
-    },
-    {
-      "id": "shopee:22698530691",
-      "store": "shopee",
-      "title": "Almofada para Carro Formato H com Cinto de Segurança + BRINDE TRAVESSEIRO",
-      "price": 79.99,
-      "originalPrice": 156.84,
-      "discount": 49,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mek5jgx2qi2qf5",
-      "link": "https://s.shopee.com.br/BWYlTRFlx",
-      "postedAt": 1798650383543
     }
   ]
 }
