@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T18:45:00.105Z",
+  "updatedAt": "2026-12-31T19:25:00.297Z",
   "offers": [
+    {
+      "id": "amazon:B0BT4X3MJR",
+      "store": "amazon",
+      "title": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+      "price": 189.9,
+      "originalPrice": 349.9,
+      "discount": 46,
+      "image": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0BT4X3MJR?tag=garimpodeo0b2-20",
+      "postedAt": 1798744111733
+    },
     {
       "id": "shopee:58219196530",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_639530-MLA121765001889_112026-AB.webp",
       "link": "https://meli.la/2KRQYtz",
       "postedAt": 1798637576637
-    },
-    {
-      "id": "amazon:B0FH7LY3R4",
-      "store": "amazon",
-      "title": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com Alexa, Siri e Google",
-      "price": 249.9,
-      "originalPrice": 399.9,
-      "discount": 38,
-      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=garimpodeo0b2-20",
-      "postedAt": 1798635741976
     }
   ]
 }
