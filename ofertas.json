@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T14:44:59.124Z",
+  "updatedAt": "2026-12-31T15:04:59.215Z",
   "offers": [
+    {
+      "id": "amazon:B0CPFJMNZB",
+      "store": "amazon",
+      "title": "Aperitivo Bitter Campari 748ml",
+      "price": 39.9,
+      "originalPrice": 59.9,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/71a8-9BtUVL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=garimpodeo0b2-20",
+      "postedAt": 1798729470513
+    },
     {
       "id": "shopee:58213823955",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5jgvhvq96tf5",
       "link": "https://s.shopee.com.br/5VY3xbtP7e",
       "postedAt": 1798587770663
-    },
-    {
-      "id": "ml:MLB5173616898",
-      "store": "ml",
-      "title": "Kit 6 Pares Meias Puma De Cano Médio Sport Original Algodão",
-      "price": 49.99,
-      "originalPrice": 156.63,
-      "discount": 68,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_906506-MLB109961520833_042026-AB-kit-6-pares-meias-puma-de-cano-medio-sport-original-algodo.webp",
-      "link": "https://meli.la/17uPWVP",
-      "postedAt": 1798585951764
     }
   ]
 }
