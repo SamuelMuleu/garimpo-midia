@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T00:24:54.620Z",
+  "updatedAt": "2026-12-31T00:44:54.687Z",
   "offers": [
+    {
+      "id": "amazon:B0B8KWNK12",
+      "store": "amazon",
+      "title": "Micro-ondas Electrolux 23L Branco Efficient com Descongelamento Assistido (ME23B) 127V",
+      "price": 459,
+      "originalPrice": 602.15,
+      "discount": 24,
+      "image": "https://m.media-amazon.com/images/I/51DO1BIOzcL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0B8KWNK12?tag=garimpodeo0b2-20",
+      "postedAt": 1798677839380
+    },
     {
       "id": "ml:MLB26683686",
       "store": "ml",
@@ -436,17 +447,6 @@
       "link": "https://s.shopee.com.br/LpwzqECbW",
       "postedAt": 1798571297870,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB66637233",
-      "store": "ml",
-      "title": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 500g",
-      "price": 59.99,
-      "originalPrice": 104.9,
-      "discount": 43,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_870227-MLA116260093488_092026-AB.webp",
-      "link": "https://meli.la/1WPVGmC",
-      "postedAt": 1798569471991
     }
   ]
 }
