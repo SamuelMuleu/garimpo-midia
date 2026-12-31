@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-31T11:04:58.286Z",
+  "updatedAt": "2026-12-31T11:44:58.455Z",
   "offers": [
+    {
+      "id": "shopee:22398292925",
+      "store": "shopee",
+      "title": "Almofada Para Pescoço Com Apoio de Cabeça para Bebe Cadeirinha e Bebê Conforto Passeio",
+      "price": 17.45,
+      "originalPrice": 34.9,
+      "discount": 50,
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcl6ddlh3b465",
+      "link": "https://s.shopee.com.br/6L7DKf9R0v",
+      "postedAt": 1798716659002,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB77018845",
       "store": "ml",
@@ -435,17 +447,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_932505-MLA112629935132_062026-AB.webp",
       "link": "https://meli.la/1P8LURk",
       "postedAt": 1798574965886
-    },
-    {
-      "id": "amazon:B081DK4Y9S",
-      "store": "amazon",
-      "title": "Ar-Condicionado Split HW G-Side Auto Inverter Wi-Fi Gree 12.000 BTUs R-32 Só Frio R-32 220V",
-      "price": 2399,
-      "originalPrice": 2989.28,
-      "discount": 20,
-      "image": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=garimpodeo0b2-20",
-      "postedAt": 1798573127964
     }
   ]
 }
