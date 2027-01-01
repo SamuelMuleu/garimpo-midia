@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T19:45:36.424Z",
+  "updatedAt": "2027-01-01T20:25:36.573Z",
   "offers": [
+    {
+      "id": "amazon:B07XF8W5VS",
+      "store": "amazon",
+      "title": "Ventisol Turbo 6 Ventilador de Coluna, Marrom (Bronze), 40 cm, 127 V | 80W 1500RPM",
+      "price": 210.25,
+      "originalPrice": 363.09,
+      "discount": 42,
+      "image": "https://m.media-amazon.com/images/I/51j-6Bhm0IL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B07XF8W5VS?tag=garimpodeo0b2-20",
+      "postedAt": 1798834147771
+    },
     {
       "id": "shopee:58268863717",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/3LTbrQzqUF",
       "postedAt": 1798727639073,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB87025281",
-      "store": "ml",
-      "title": "Ventilador Torre Silencioso Sem Hélice Controle Remoto Display LED 5 Velocidades 4 Modos Oscilação 90° Ar Refrescante Verão Portátil Para Quarto Sala Escritório",
-      "price": 409.88,
-      "originalPrice": 1050,
-      "discount": 61,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_781763-MLA121545160144_122026-AB.webp",
-      "link": "https://meli.la/1FQryzp",
-      "postedAt": 1798725822388
     }
   ]
 }
