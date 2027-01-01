@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T12:45:04.754Z",
+  "updatedAt": "2027-01-01T13:05:04.856Z",
   "offers": [
+    {
+      "id": "ml:MLB67490678",
+      "store": "ml",
+      "title": "Ventilador de Teto com Controle, 42\" e Luz LED para Ambientes Internos",
+      "price": 229.99,
+      "originalPrice": 499,
+      "discount": 54,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_682514-MLA109160110978_042026-AB.webp",
+      "link": "https://meli.la/22cEBX4",
+      "postedAt": 1798808529410
+    },
     {
       "id": "amazon:B0FZCT7GGZ",
       "store": "amazon",
@@ -439,17 +450,6 @@
       "link": "https://s.shopee.com.br/8AYqb1qxAE",
       "postedAt": 1798666855345,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB65374941",
-      "store": "ml",
-      "title": "Balança Corporal Bioimpedância Inteligente Bluetooth Com App Tela Lcd Vidro Temperado 180kg Preto Epsilon",
-      "price": 23.89,
-      "originalPrice": 59.99,
-      "discount": 60,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_941738-MLA106814881195_022026-AB.webp",
-      "link": "https://meli.la/2R1B5TQ",
-      "postedAt": 1798665033239
     }
   ]
 }
