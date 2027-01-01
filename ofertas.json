@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T00:45:01.633Z",
+  "updatedAt": "2027-01-01T11:05:04.359Z",
   "offers": [
+    {
+      "id": "amazon:B008SBKTLI",
+      "store": "amazon",
+      "title": "Lancôme, La Vie est Belle EDP, Perfume Feminino",
+      "price": 463.31,
+      "originalPrice": 809,
+      "discount": 43,
+      "image": "https://m.media-amazon.com/images/I/71EoeGFUpHL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B008SBKTLI?tag=garimpodeo0b2-20",
+      "postedAt": 1798801207739
+    },
     {
       "id": "ml:MLB19769630",
       "store": "ml",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_862202-MLA113250060952_072026-AB.webp",
       "link": "https://meli.la/1s2Xz8S",
       "postedAt": 1798659538926
-    },
-    {
-      "id": "amazon:B0DZFHTWW2",
-      "store": "amazon",
-      "title": "Climatizador Evaporativo Residencial 70 Litros Ventisol CLI 70 PRO 110V",
-      "price": 1065.9,
-      "originalPrice": 1599,
-      "discount": 33,
-      "image": "https://m.media-amazon.com/images/I/51DORRkocXL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0DZFHTWW2?tag=garimpodeo0b2-20",
-      "postedAt": 1798657705991
     }
   ]
 }
