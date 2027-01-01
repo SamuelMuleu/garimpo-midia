@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2027-01-01T14:45:05.252Z",
+  "updatedAt": "2027-01-01T15:05:05.325Z",
   "offers": [
+    {
+      "id": "shopee:57569545151",
+      "store": "shopee",
+      "title": "Kit 1/2/3/4 ALTOMEX Cabo de Carregamento Rápido 1.8m 4 em 1 USB-A USB-C Lightning com Adaptador Duplo, Até 65W/27W",
+      "price": 23.9,
+      "originalPrice": 39.18,
+      "discount": 39,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mun68dzwdkap80",
+      "link": "https://s.shopee.com.br/5AvHm2zZnF",
+      "postedAt": 1798815847279,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB5325422870",
       "store": "ml",
@@ -437,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/61PBBx22sGL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0H5MJ9KY8?tag=garimpodeo0b2-20",
       "postedAt": 1798674174446
-    },
-    {
-      "id": "shopee:58206209035",
-      "store": "shopee",
-      "title": "Espelho Verona Oval Base Reta Corpo Inteiro Com Moldura em Couro Premium 120x50 Sala Quarto",
-      "price": 99.9,
-      "originalPrice": 322.26,
-      "discount": 69,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mvyy79o01v5vbb",
-      "link": "https://s.shopee.com.br/7VJ9nntUVu",
-      "postedAt": 1798672344346,
-      "priceFrom": true
     }
   ]
 }
