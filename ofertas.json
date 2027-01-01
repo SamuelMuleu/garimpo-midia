@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T16:45:35.733Z",
+  "updatedAt": "2027-01-01T17:25:35.890Z",
   "offers": [
+    {
+      "id": "amazon:B09BJYXL27",
+      "store": "amazon",
+      "title": "Cafeteira Espresso Nespresso CitiZ Preta 220V",
+      "price": 636.48,
+      "originalPrice": 1239,
+      "discount": 49,
+      "image": "https://m.media-amazon.com/images/I/51PfPllBUML._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09BJYXL27?tag=garimpodeo0b2-20",
+      "postedAt": 1798823167064
+    },
     {
       "id": "shopee:23694163227",
       "store": "shopee",
@@ -439,17 +450,6 @@
       "link": "https://s.shopee.com.br/6L7DKf9R0v",
       "postedAt": 1798716659002,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB77018845",
-      "store": "ml",
-      "title": "Smart TV Semp 43\" Full HD Roku TV S42R",
-      "price": 1440,
-      "originalPrice": 6000,
-      "discount": 76,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_675412-MLA114638238378_082026-AB.webp",
-      "link": "https://meli.la/2WqFsCV",
-      "postedAt": 1798714836634
     }
   ]
 }
