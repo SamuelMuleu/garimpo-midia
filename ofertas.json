@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T18:45:36.158Z",
+  "updatedAt": "2027-01-01T19:25:36.349Z",
   "offers": [
+    {
+      "id": "ml:MLB55829716",
+      "store": "ml",
+      "title": "Kit 10 Pote De Vidro Marmita Hermético 640ml Freezer Fitness Borossilicato 4 Travas Micro-ondas Azul-Escuro",
+      "price": 97.37,
+      "originalPrice": 164.8,
+      "discount": 41,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_628438-MLA116953128816_092026-AB.webp",
+      "link": "https://meli.la/1AwTbzw",
+      "postedAt": 1798830490868
+    },
     {
       "id": "amazon:B0GJGLNDYX",
       "store": "amazon",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/71bR8jBRL7L._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B088Z64C82?tag=garimpodeo0b2-20",
       "postedAt": 1798723978859
-    },
-    {
-      "id": "shopee:58221676555",
-      "store": "shopee",
-      "title": "Suporte Posicionador Ajustador Cinto Segurança Infantil Para Conforto Viagens Carro",
-      "price": 15.99,
-      "originalPrice": 59.22,
-      "discount": 73,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258f-muuvjo6wt6vba6",
-      "link": "https://s.shopee.com.br/8AYrcJhRgX",
-      "postedAt": 1798722149863,
-      "priceFrom": true
     }
   ]
 }
