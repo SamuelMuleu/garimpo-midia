@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2027-01-01T11:45:04.541Z",
+  "updatedAt": "2027-01-01T12:05:04.606Z",
   "offers": [
+    {
+      "id": "shopee:54967954522",
+      "store": "shopee",
+      "title": "Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol Universal para Todos Modelos de Carro",
+      "price": 27.9,
+      "originalPrice": 44.29,
+      "discount": 37,
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825a3-mt7yygnxqpds3f",
+      "link": "https://s.shopee.com.br/1gLPKrEd4m",
+      "postedAt": 1798804864593,
+      "priceFrom": true
+    },
     {
       "id": "ml:MLB27935510",
       "store": "ml",
@@ -438,17 +450,6 @@
       "image": "https://m.media-amazon.com/images/I/61Mla-3gafL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0GL78BKT7?tag=garimpodeo0b2-20",
       "postedAt": 1798663193748
-    },
-    {
-      "id": "shopee:23095807562",
-      "store": "shopee",
-      "title": "Piscina Playground Infantil Aventura na Floresta 493 Litros Mais 57 Litros Intex",
-      "price": 569.9,
-      "originalPrice": 802.68,
-      "discount": 29,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7qve0-lh83z0np6qlf07",
-      "link": "https://s.shopee.com.br/4VfXvRAkyh",
-      "postedAt": 1798661364191
     }
   ]
 }
