@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T20:25:36.573Z",
+  "updatedAt": "2027-01-01T20:45:36.671Z",
   "offers": [
+    {
+      "id": "ml:MLB13917083",
+      "store": "ml",
+      "title": "Piscina Inflável 1000L Redonda Azul Sun Way 1,68m x 51cm",
+      "price": 154.9,
+      "originalPrice": 255.9,
+      "discount": 39,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_861373-MLA119410001338_112026-AB.webp",
+      "link": "https://meli.la/211yUsh",
+      "postedAt": 1798835984611
+    },
     {
       "id": "amazon:B07XF8W5VS",
       "store": "amazon",
@@ -437,18 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/71a8-9BtUVL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CPFJMNZB?tag=garimpodeo0b2-20",
       "postedAt": 1798729470513
-    },
-    {
-      "id": "shopee:58213823955",
-      "store": "shopee",
-      "title": "Cadeira Infantil Veicular Assento para Carro Segurança e Conforto Infantil Bebê 3 Meses- 2 Anos",
-      "price": 79.99,
-      "originalPrice": 228.54,
-      "discount": 65,
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mqdc4jmwkirm48",
-      "link": "https://s.shopee.com.br/3LTbrQzqUF",
-      "postedAt": 1798727639073,
-      "priceFrom": true
     }
   ]
 }
