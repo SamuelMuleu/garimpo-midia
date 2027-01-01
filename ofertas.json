@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T13:05:04.856Z",
+  "updatedAt": "2027-01-01T13:45:05.001Z",
   "offers": [
+    {
+      "id": "shopee:58272106847",
+      "store": "shopee",
+      "title": "Trio Capas Cilindros + Painel Tema Ano Novo Veste Fácil",
+      "price": 77.9,
+      "originalPrice": 111.29,
+      "discount": 30,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mv1q7pbx41z6f4",
+      "link": "https://s.shopee.com.br/2qXMj0ABhO",
+      "postedAt": 1798810354957
+    },
     {
       "id": "ml:MLB67490678",
       "store": "ml",
@@ -438,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/31ADoXyJtrL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0GY5JL5TD?tag=garimpodeo0b2-20",
       "postedAt": 1798668688528
-    },
-    {
-      "id": "shopee:22098878065",
-      "store": "shopee",
-      "title": "Chinelo Bandeirinha Original Sandalia De Dedo Unissex Verão. Presente para o Dia dos Pais",
-      "price": 19.9,
-      "originalPrice": 24.87,
-      "discount": 20,
-      "image": "https://cf.shopee.com.br/file/sg-11134201-824hw-me1mqqajx1c73f",
-      "link": "https://s.shopee.com.br/8AYqb1qxAE",
-      "postedAt": 1798666855345,
-      "priceFrom": true
     }
   ]
 }
