@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T23:45:01.360Z",
+  "updatedAt": "2027-01-01T00:25:01.530Z",
   "offers": [
+    {
+      "id": "amazon:B00I41BNGW",
+      "store": "amazon",
+      "title": "Panasonic Máquina de Lavar 19kg Branca 127v NA-F190A1W",
+      "price": 2184.05,
+      "originalPrice": 2849,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/416G2XeYmKL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B00I41BNGW?tag=garimpodeo0b2-20",
+      "postedAt": 1798762412933
+    },
     {
       "id": "ml:MLB19444510",
       "store": "ml",
@@ -439,17 +450,6 @@
       "link": "https://s.shopee.com.br/qmFYhOiQ9",
       "postedAt": 1798655873248,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB7619525298",
-      "store": "ml",
-      "title": "Jogo De Facas 5 Peças Aço Inox Cabo Preto Tramontina",
-      "price": 55.9,
-      "originalPrice": 92.15,
-      "discount": 39,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_969592-MLB116001741872_092026-AB-jogo-de-facas-5-pecas-aco-inox-cabo-preto-tramontina-preto.webp",
-      "link": "https://meli.la/128PW4i",
-      "postedAt": 1798654050989
     }
   ]
 }
