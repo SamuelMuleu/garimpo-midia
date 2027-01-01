@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T22:25:37.063Z",
+  "updatedAt": "2027-01-01T22:45:37.150Z",
   "offers": [
+    {
+      "id": "amazon:B0FZXTYQ3V",
+      "store": "amazon",
+      "title": "JBL Cinema SB595 Soundbar 3.1.2 Canais com Subwoofer Sem Fio Preta | Dolby Atmos, Subwoofer de 6,5\", HDMI eARC, Bluetooth, PureVoice",
+      "price": 1457.58,
+      "originalPrice": 1999,
+      "discount": 27,
+      "image": "https://m.media-amazon.com/images/I/51n1AK9rmdL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FZXTYQ3V?tag=garimpodeo0b2-20",
+      "postedAt": 1798843298684
+    },
     {
       "id": "ml:MLB8123322528",
       "store": "ml",
@@ -437,17 +448,6 @@
       "link": "https://s.shopee.com.br/2qXLGW1kVC",
       "postedAt": 1798736789665,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB1046217031",
-      "store": "ml",
-      "title": "iPhone 16e (128 GB) - Branco - Distribuidor Autorizado",
-      "price": 3130,
-      "originalPrice": 5799,
-      "discount": 46,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_938094-MLA96869129517_102025-AB.webp",
-      "link": "https://meli.la/1sQMti6",
-      "postedAt": 1798734965674
     }
   ]
 }
