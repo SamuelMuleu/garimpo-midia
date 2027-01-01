@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T21:25:36.810Z",
+  "updatedAt": "2027-01-01T21:45:36.911Z",
   "offers": [
+    {
+      "id": "amazon:B0HF1F4224",
+      "store": "amazon",
+      "title": "Bicicleta Caloi Aspen Aro 29, 24 Marchas Shimano, Freio a Disco Hidráulico, Suspensão 80mm com Trava, Quadro Alumínio 6061, Cabeamento Interno, Cidade e Lazer",
+      "price": 1299.9,
+      "originalPrice": 1799.9,
+      "discount": 28,
+      "image": "https://m.media-amazon.com/images/I/71oygmZcTJL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HF1F4224?tag=garimpodeo0b2-20",
+      "postedAt": 1798839636904
+    },
     {
       "id": "shopee:23194876617",
       "store": "shopee",
@@ -437,17 +448,6 @@
       "image": "https://m.media-amazon.com/images/I/71TkSsM2ZHL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B0G3QKGRHH?tag=garimpodeo0b2-20",
       "postedAt": 1798733131251
-    },
-    {
-      "id": "ml:MLB69983495",
-      "store": "ml",
-      "title": "Samsung Galaxy A57 256 gb e 8 Ram Dual Sim Lilás",
-      "price": 2093,
-      "originalPrice": 4299,
-      "discount": 51,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_953261-MLA114603178675_072026-AB.webp",
-      "link": "https://meli.la/2XDuNXY",
-      "postedAt": 1798731305062
     }
   ]
 }
