@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T18:25:36.115Z",
+  "updatedAt": "2027-01-01T18:45:36.158Z",
   "offers": [
+    {
+      "id": "amazon:B0GJGLNDYX",
+      "store": "amazon",
+      "title": "Bold Barra de Proteína Caixa Mista (12 Unid) 40G com 14g de Proteína",
+      "price": 84.9,
+      "originalPrice": 139,
+      "discount": 39,
+      "image": "https://m.media-amazon.com/images/I/61XNIo18vUL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0GJGLNDYX?tag=garimpodeo0b2-20",
+      "postedAt": 1798828656156
+    },
     {
       "id": "shopee:28643304579",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "link": "https://s.shopee.com.br/8AYrcJhRgX",
       "postedAt": 1798722149863,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB52053574",
-      "store": "ml",
-      "title": "Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi",
-      "price": 945.52,
-      "originalPrice": 2999,
-      "discount": 68,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_948561-MLA99497292352_112025-AB.webp",
-      "link": "https://meli.la/1gAGXYH",
-      "postedAt": 1798720324112
     }
   ]
 }
