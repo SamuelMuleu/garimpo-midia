@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T15:05:05.325Z",
+  "updatedAt": "2027-01-01T15:45:05.490Z",
   "offers": [
+    {
+      "id": "amazon:B076WXRLB1",
+      "store": "amazon",
+      "title": "Mor - Cadeira Reclinável 8 Posições Aço Azul",
+      "price": 93.09,
+      "originalPrice": 169.9,
+      "discount": 45,
+      "image": "https://m.media-amazon.com/images/I/511jn4zTQDL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B076WXRLB1?tag=garimpodeo0b2-20",
+      "postedAt": 1798817675447
+    },
     {
       "id": "shopee:57569545151",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_608528-MLA118257241223_092026-AB.webp",
       "link": "https://meli.la/1cn3i4m",
       "postedAt": 1798676017751
-    },
-    {
-      "id": "amazon:B0H5MJ9KY8",
-      "store": "amazon",
-      "title": "Micro-ondas Philco 20L Pintura Limpa Fácil PMO24S 127v | Pintura Limpa Fácil, Função Descongelar, Prato Giratório, Painel com Botões",
-      "price": 479,
-      "originalPrice": 635,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/61PBBx22sGL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0H5MJ9KY8?tag=garimpodeo0b2-20",
-      "postedAt": 1798674174446
     }
   ]
 }
