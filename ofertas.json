@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T12:05:04.606Z",
+  "updatedAt": "2027-01-01T12:45:04.754Z",
   "offers": [
+    {
+      "id": "amazon:B0FZCT7GGZ",
+      "store": "amazon",
+      "title": "Umidificador Master Connect 6L Midea Bivolt-Difusor de aromas, três opções luzes, desligamento automático,wifi integrado e comando de voz, conectado com o Ar condicionado Midea AI Ecomaster",
+      "price": 299,
+      "originalPrice": 449,
+      "discount": 33,
+      "image": "https://m.media-amazon.com/images/I/61cYNu3Jr6L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FZCT7GGZ?tag=garimpodeo0b2-20",
+      "postedAt": 1798806694732
+    },
     {
       "id": "shopee:54967954522",
       "store": "shopee",
@@ -439,17 +450,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_941738-MLA106814881195_022026-AB.webp",
       "link": "https://meli.la/2R1B5TQ",
       "postedAt": 1798665033239
-    },
-    {
-      "id": "amazon:B0GL78BKT7",
-      "store": "amazon",
-      "title": "Depilador a Laser IPL Ulike ME, Resfriamento em Safira, ANVISA, Bivolt | Depilação Rápida e Indolor em Casa, 4 Modos, Até 21 J, Disparo Automático 3x/s, Ice Cooling, Corporal e Facial, Unissex",
-      "price": 2579,
-      "originalPrice": 3499.99,
-      "discount": 26,
-      "image": "https://m.media-amazon.com/images/I/61Mla-3gafL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0GL78BKT7?tag=garimpodeo0b2-20",
-      "postedAt": 1798663193748
     }
   ]
 }
