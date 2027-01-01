@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T17:45:35.945Z",
+  "updatedAt": "2027-01-01T18:25:36.115Z",
   "offers": [
+    {
+      "id": "shopee:28643304579",
+      "store": "shopee",
+      "title": "Câmera De Impressão Instantânea Para Crianças Vídeo Fotografia Digital Fotográfica Infantil Mini Impressora Térmica",
+      "price": 77.9,
+      "originalPrice": 177.05,
+      "discount": 56,
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mnq7o9spm6m97a",
+      "link": "https://s.shopee.com.br/9fNhKsowvJ",
+      "postedAt": 1798826826583
+    },
     {
       "id": "ml:MLB75829112",
       "store": "ml",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_948561-MLA99497292352_112025-AB.webp",
       "link": "https://meli.la/1gAGXYH",
       "postedAt": 1798720324112
-    },
-    {
-      "id": "amazon:B07J4J9XKZ",
-      "store": "amazon",
-      "title": "Bravecto® 250mg Antipulgas e Carrapatos para Cães de 4,5 a 10kg – 1 Comprimido Mastigável",
-      "price": 128.25,
-      "originalPrice": 238.5,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/51ngRrc8nmL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B07J4J9XKZ?tag=garimpodeo0b2-20",
-      "postedAt": 1798718491613
     }
   ]
 }
