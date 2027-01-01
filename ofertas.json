@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T11:05:04.359Z",
+  "updatedAt": "2027-01-01T11:45:04.541Z",
   "offers": [
+    {
+      "id": "ml:MLB27935510",
+      "store": "ml",
+      "title": "Bicicleta Ergométrica Spinning 20kg Wct Fitness Cor Preto/Verde",
+      "price": 1126,
+      "originalPrice": 2600,
+      "discount": 57,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_676846-MLA115544278104_082026-AB.webp",
+      "link": "https://meli.la/1bP2Ya4",
+      "postedAt": 1798803046970
+    },
     {
       "id": "amazon:B008SBKTLI",
       "store": "amazon",
@@ -438,17 +449,6 @@
       "image": "https://cf.shopee.com.br/file/sg-11134201-7qve0-lh83z0np6qlf07",
       "link": "https://s.shopee.com.br/4VfXvRAkyh",
       "postedAt": 1798661364191
-    },
-    {
-      "id": "ml:MLB66224096",
-      "store": "ml",
-      "title": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
-      "price": 3592,
-      "originalPrice": 5799,
-      "discount": 38,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_862202-MLA113250060952_072026-AB.webp",
-      "link": "https://meli.la/1s2Xz8S",
-      "postedAt": 1798659538926
     }
   ]
 }
