@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T17:25:35.890Z",
+  "updatedAt": "2027-01-01T17:45:35.945Z",
   "offers": [
+    {
+      "id": "ml:MLB75829112",
+      "store": "ml",
+      "title": "Tenda Personalizada Gazebo 3x3 Tenda Articulada Sanfonada Reforçada Resistente Eps-2543 Barraca Praia Impermeável Epsilon Azul",
+      "price": 399.9,
+      "originalPrice": 699.9,
+      "discount": 43,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_939410-MLA115238959603_072026-AB.webp",
+      "link": "https://meli.la/1JXywXi",
+      "postedAt": 1798825003556
+    },
     {
       "id": "amazon:B09BJYXL27",
       "store": "amazon",
@@ -438,18 +449,6 @@
       "image": "https://m.media-amazon.com/images/I/51ngRrc8nmL._AC_SL1000_.jpg",
       "link": "https://www.amazon.com.br/dp/B07J4J9XKZ?tag=garimpodeo0b2-20",
       "postedAt": 1798718491613
-    },
-    {
-      "id": "shopee:22398292925",
-      "store": "shopee",
-      "title": "Almofada Para Pescoço Com Apoio de Cabeça para Bebe Cadeirinha e Bebê Conforto Passeio",
-      "price": 17.45,
-      "originalPrice": 34.9,
-      "discount": 50,
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcl6ddlh3b465",
-      "link": "https://s.shopee.com.br/6L7DKf9R0v",
-      "postedAt": 1798716659002,
-      "priceFrom": true
     }
   ]
 }
