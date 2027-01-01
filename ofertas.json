@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T13:45:05.001Z",
+  "updatedAt": "2027-01-01T14:05:05.097Z",
   "offers": [
+    {
+      "id": "amazon:B09Q4N49F8",
+      "store": "amazon",
+      "title": "Beats Fit Pro – Autênticos fones de ouvido sem fio com cancelamento de ruído – Cancelamento ativo de ruído, fones de ouvido resistentes ao suor, compatível com Apple e Android – Branco Beats",
+      "price": 1074.5,
+      "originalPrice": 2149,
+      "discount": 50,
+      "image": "https://m.media-amazon.com/images/I/519+B9kGfrL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09Q4N49F8?tag=garimpodeo0b2-20",
+      "postedAt": 1798812186335
+    },
     {
       "id": "shopee:58272106847",
       "store": "shopee",
@@ -438,17 +449,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_901691-MLA108028330346_032026-AB.webp",
       "link": "https://meli.la/2UMzagF",
       "postedAt": 1798670519494
-    },
-    {
-      "id": "amazon:B0GY5JL5TD",
-      "store": "amazon",
-      "title": "Freezer Horizontal Electrolux Inverter Tripla Ação 197 Litros Hb200 Branco - Bivolt",
-      "price": 1678.93,
-      "originalPrice": 2230.1,
-      "discount": 25,
-      "image": "https://m.media-amazon.com/images/I/31ADoXyJtrL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0GY5JL5TD?tag=garimpodeo0b2-20",
-      "postedAt": 1798668688528
     }
   ]
 }
