@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-02T00:45:37.599Z",
+  "updatedAt": "2027-01-02T11:05:40.148Z",
   "offers": [
+    {
+      "id": "amazon:B074LVMLNG",
+      "store": "amazon",
+      "title": "Tônico Capilar Rapunzel Lola Cosmetics, 230ml | Fortalece a raiz, versão rapunzel",
+      "price": 29.79,
+      "originalPrice": 69.9,
+      "discount": 57,
+      "image": "https://m.media-amazon.com/images/I/71E7coyfT1L._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B074LVMLNG?tag=garimpodeo0b2-20",
+      "postedAt": 1798887614780
+    },
     {
       "id": "ml:MLB62816576",
       "store": "ml",
@@ -435,17 +446,6 @@
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_764756-MLA96570589252_112025-AB.webp",
       "link": "https://meli.la/2qVDhhr",
       "postedAt": 1798745945649
-    },
-    {
-      "id": "amazon:B0BT4X3MJR",
-      "store": "amazon",
-      "title": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
-      "price": 189.9,
-      "originalPrice": 349.9,
-      "discount": 46,
-      "image": "https://m.media-amazon.com/images/I/71orDpb9gXL._AC_SL1000_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0BT4X3MJR?tag=garimpodeo0b2-20",
-      "postedAt": 1798744111733
     }
   ]
 }
