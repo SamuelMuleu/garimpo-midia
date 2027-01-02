@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T23:45:37.380Z",
+  "updatedAt": "2027-01-02T00:25:37.556Z",
   "offers": [
+    {
+      "id": "amazon:B09Z78CWXY",
+      "store": "amazon",
+      "title": "Bicicleta Spinning com roda de inércia de 13kg WCT Fitness",
+      "price": 1080.99,
+      "originalPrice": 1399.99,
+      "discount": 23,
+      "image": "https://m.media-amazon.com/images/I/61zKXOc8LxL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B09Z78CWXY?tag=garimpodeo0b2-20",
+      "postedAt": 1798848788781
+    },
     {
       "id": "shopee:22199220609",
       "store": "shopee",
@@ -436,17 +447,6 @@
       "link": "https://s.shopee.com.br/1D9tJCXGC",
       "postedAt": 1798742280095,
       "priceFrom": true
-    },
-    {
-      "id": "ml:MLB18724527",
-      "store": "ml",
-      "title": "Whey Protein Fort 3W Vitafor 900g Sabor Chocolate",
-      "price": 177,
-      "originalPrice": 373,
-      "discount": 53,
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_683095-MLA116188539817_082026-AB.webp",
-      "link": "https://meli.la/2HDpML6",
-      "postedAt": 1798740457628
     }
   ]
 }
